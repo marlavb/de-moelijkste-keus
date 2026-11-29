@@ -12,10 +12,10 @@ Repo: `de-moelijkste-keus`. De blokken tussen `AUTO`-markers hieronder
 worden automatisch bijgewerkt (zie [Automatisch bijgewerkt](#automatisch-bijgewerkt)).
 
 <!-- AUTO:aantallen:start -->
-- Theaters: **81** (60 ok, 6 terugval, 14 gepauzeerd, 1 leeg)
-- Voorstellingen (titel per theater): **6270**
-- Speeldata: **8674**
-- Laatste refresh: **28 november 2026, 05:40** (Amsterdamse tijd)
+- Theaters: **81** (3 terugval, 63 ok, 14 gepauzeerd, 1 leeg)
+- Voorstellingen (titel per theater): **6208**
+- Speeldata: **8588**
+- Laatste refresh: **29 november 2026, 05:40** (Amsterdamse tijd)
 <!-- AUTO:aantallen:end -->
 
 ## Functies
@@ -425,11 +425,11 @@ voorstellingen in de data). De app toont `ja` en `deels` als "Podiumpas",
 | Bostheater | Amstelveen | nee | ok |
 | De Landing | Amstelveen | deels | ok |
 | Schouwburg Amstelveen | Amstelveen | ja | ok |
-| Amsterdams Marionetten Theater | Amsterdam | ja | terugval |
+| Amsterdams Marionetten Theater | Amsterdam | ja | ok |
 | Bijlmer Parktheater | Amsterdam | ja | ok |
 | CC Amstel | Amsterdam | ja | ok |
 | De Kleine Komedie | Amsterdam | nee | ok |
-| DeLaMar | Amsterdam | ja | ok |
+| DeLaMar | Amsterdam | ja | terugval |
 | Frascati | Amsterdam | ja | ok |
 | Koninklijk Theater Carré | Amsterdam | nee | ok |
 | Muziekgebouw aan 't IJ | Amsterdam | ja | ok |
@@ -458,7 +458,7 @@ voorstellingen in de data). De app toont `ja` en `deels` als "Podiumpas",
 | Zaal 3 | Den Haag | – | gepauzeerd sinds 2026-11-07 |
 | Theater Ins Blau | Leiden | ja | ok |
 | Theater Koningshof | Maassluis | ja | ok |
-| De Muze | Noordwijk | deels | terugval |
+| De Muze | Noordwijk | deels | ok |
 | Maas theater en dans | Rotterdam | ja | ok |
 | Theater Rotterdam (TR25 Schouwburg) | Rotterdam | – | gepauzeerd sinds 2026-10-14 |
 | Theater Rotterdam (TR8 William Boothlaan) | Rotterdam | – | gepauzeerd sinds 2026-10-14 |
@@ -505,9 +505,9 @@ voorstellingen in de data). De app toont `ja` en `deels` als "Podiumpas",
 | Kattendans | Bergeijk | deels | ok |
 | Parktheater Eindhoven | Eindhoven | – | gepauzeerd sinds 2026-10-06 |
 | Het Speelhuis | Helmond | onbekend | ok |
-| De Link | Tilburg | ja | terugval |
+| De Link | Tilburg | ja | ok |
 | Paradox | Tilburg | deels | ok |
-| S.M.E.T. | Tilburg | ja | terugval |
+| S.M.E.T. | Tilburg | ja | ok |
 | Schouwburg Concertzaal | Tilburg | onbekend | ok |
 | Theater De Nieuwe Vorst | Tilburg | ja | ok |
 | Markant Theater Maashorst | Uden | deels | ok |
