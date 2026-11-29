@@ -461,25 +461,6 @@
     ]
    }
   },
-  "https://www.mimik.nl/agenda/brothertill-lisa-weeda": {
-   "opgehaaldOp": "2026-11-07T04:44:28.544Z",
-   "data": {
-    "categorie": "Woordkunst",
-    "kop": "BrotherTill & Lisa Weeda",
-    "onder": "Begin Again",
-    "eersteStart": "2026-11-07T20:00:00.0000000",
-    "speeldata": [
-     {
-      "datum": "2026-11-07",
-      "tijd": "20:00",
-      "zaal": "Theaterzaal",
-      "prijs": "€ 18,50",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10355840"
-     }
-    ]
-   }
-  },
   "https://www.mimik.nl/agenda/camembert-family-quiz": {
    "opgehaaldOp": "2026-11-24T04:48:54.058Z",
    "data": {
@@ -546,7 +527,7 @@
    }
   },
   "https://www.mimik.nl/agenda/circus-treurdier-die-bloemkool": {
-   "opgehaaldOp": "2026-11-22T04:39:20.477Z",
+   "opgehaaldOp": "2026-11-29T04:40:00.935Z",
    "data": {
     "categorie": "Muziektheater",
     "kop": "Circus Treurdier",
@@ -689,7 +670,7 @@
    }
   },
   "https://www.mimik.nl/agenda/collectief-plankton-de-mens": {
-   "opgehaaldOp": "2026-11-22T04:39:26.663Z",
+   "opgehaaldOp": "2026-11-29T04:40:07.283Z",
    "data": {
     "categorie": "Fysiek theater",
     "kop": "Collectief Plankton",
@@ -1037,7 +1018,7 @@
    }
   },
   "https://www.mimik.nl/agenda/dikkie-dik-en-de-verdwenen-knuffel-3": {
-   "opgehaaldOp": "2026-11-28T04:40:21.571Z",
+   "opgehaaldOp": "2026-11-29T04:39:52.880Z",
    "data": {
     "categorie": "Junior",
     "kop": "Dikkie Dik en de verdwenen knuffel (3+)",
@@ -1318,7 +1299,7 @@
    }
   },
   "https://www.mimik.nl/agenda/elfie-tromp-aai-poesje": {
-   "opgehaaldOp": "2026-11-28T04:40:24.113Z",
+   "opgehaaldOp": "2026-11-29T04:39:54.936Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Elfie Tromp",
@@ -2050,7 +2031,7 @@
    }
   },
   "https://www.mimik.nl/agenda/firma-mes": {
-   "opgehaaldOp": "2026-11-22T04:39:23.491Z",
+   "opgehaaldOp": "2026-11-29T04:40:03.934Z",
    "data": {
     "categorie": "Theater",
     "kop": "Firma Mes",
@@ -2126,7 +2107,7 @@
    }
   },
   "https://www.mimik.nl/agenda/freek-de-jonge": {
-   "opgehaaldOp": "2026-11-22T04:39:29.513Z",
+   "opgehaaldOp": "2026-11-29T04:40:09.935Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Freek de Jonge",
@@ -2138,8 +2119,8 @@
       "tijd": "20:00",
       "zaal": "Theaterzaal",
       "prijs": "€ 26,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10350469"
+      "knop": "Uitverkocht",
+      "href": null
      }
     ]
    }
@@ -2199,7 +2180,7 @@
    }
   },
   "https://www.mimik.nl/agenda/gershwin-bonevacia": {
-   "opgehaaldOp": "2026-11-22T04:39:24.602Z",
+   "opgehaaldOp": "2026-11-29T04:40:05.165Z",
    "data": {
     "categorie": "Muziektheater",
     "kop": "Gershwin Bonevacia",
@@ -2285,7 +2266,7 @@
    }
   },
   "https://www.mimik.nl/agenda/ijb-special-extra": {
-   "opgehaaldOp": "2026-11-28T04:40:26.274Z",
+   "opgehaaldOp": "2026-11-29T04:39:56.954Z",
    "data": {
     "categorie": "Special",
     "kop": "IJB-Special Extra",
@@ -2297,8 +2278,8 @@
       "tijd": "15:00",
       "zaal": "Filmzaal 3",
       "prijs": "€ 10,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10391010"
+      "knop": "Uitverkocht",
+      "href": null
      }
     ]
    }
@@ -2857,7 +2838,7 @@
    }
   },
   "https://www.mimik.nl/agenda/millennium-jazz-orchestra-januari-27": {
-   "opgehaaldOp": "2026-11-22T04:39:21.528Z",
+   "opgehaaldOp": "2026-11-29T04:40:01.936Z",
    "data": {
     "categorie": "Theaterconcert",
     "kop": "Millennium Jazz Orchestra | januari",
@@ -2876,7 +2857,7 @@
    }
   },
   "https://www.mimik.nl/agenda/millennium-jazz-orchestra-november-26": {
-   "opgehaaldOp": "2026-11-28T04:40:23.554Z",
+   "opgehaaldOp": "2026-11-29T04:39:54.136Z",
    "data": {
     "categorie": "Theaterconcert",
     "kop": "Millennium Jazz Orchestra | november",
@@ -3136,7 +3117,7 @@
    }
   },
   "https://www.mimik.nl/agenda/nazanin-taheri-george-tobal-producties": {
-   "opgehaaldOp": "2026-11-22T04:39:18.602Z",
+   "opgehaaldOp": "2026-11-29T04:39:58.933Z",
    "data": {
     "categorie": "Theater",
     "kop": "Nazanin Taheri & George Tobal Producties",
@@ -3293,7 +3274,7 @@
    }
   },
   "https://www.mimik.nl/agenda/patsy-kroonenberg": {
-   "opgehaaldOp": "2026-11-22T04:39:25.473Z",
+   "opgehaaldOp": "2026-11-29T04:40:06.228Z",
    "data": {
     "categorie": "Theater",
     "kop": "Patsy Kroonenberg",
@@ -3331,7 +3312,7 @@
    }
   },
   "https://www.mimik.nl/agenda/pieter-verelst": {
-   "opgehaaldOp": "2026-11-22T04:39:28.591Z",
+   "opgehaaldOp": "2026-11-29T04:40:09.040Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Pieter Verelst",
@@ -4140,7 +4121,7 @@
    }
   },
   "https://www.mimik.nl/agenda/sezgin-gulec-nieuw-programma": {
-   "opgehaaldOp": "2026-11-22T04:39:27.643Z",
+   "opgehaaldOp": "2026-11-29T04:40:08.174Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Sezgin Gülec",
@@ -4318,7 +4299,7 @@
    }
   },
   "https://www.mimik.nl/agenda/sugar-met-qa-amira-duynhouwer": {
-   "opgehaaldOp": "2026-10-29T04:43:47.320Z",
+   "opgehaaldOp": "2026-11-29T04:40:11.303Z",
    "data": {
     "categorie": "Met Q&A",
     "kop": "Sugar met Q&A Amira Duynhouwer",
@@ -4383,7 +4364,7 @@
    }
   },
   "https://www.mimik.nl/agenda/tent-van-het-oosten-maart": {
-   "opgehaaldOp": "2026-11-22T04:39:22.517Z",
+   "opgehaaldOp": "2026-11-29T04:40:02.934Z",
    "data": {
     "categorie": "Theaterconcert",
     "kop": "Tent van het Oosten | maart",
@@ -4779,7 +4760,7 @@
    }
   },
   "https://www.mimik.nl/agenda/theater-utrecht": {
-   "opgehaaldOp": "2026-11-28T04:40:25.319Z",
+   "opgehaaldOp": "2026-11-29T04:39:56.042Z",
    "data": {
     "categorie": "Theater",
     "kop": "Theater Utrecht",
@@ -4798,7 +4779,7 @@
    }
   },
   "https://www.mimik.nl/agenda/theatergroep-aluin-moeder-aarde": {
-   "opgehaaldOp": "2026-11-22T04:39:19.493Z",
+   "opgehaaldOp": "2026-11-29T04:39:59.933Z",
    "data": {
     "categorie": "Theater",
     "kop": "Theatergroep Aluin",
@@ -4969,7 +4950,7 @@
    }
   },
   "https://www.mimik.nl/agenda/via-rudolphi-producties-belangelozen": {
-   "opgehaaldOp": "2026-11-22T04:39:17.650Z",
+   "opgehaaldOp": "2026-11-29T04:39:57.936Z",
    "data": {
     "categorie": "Theater",
     "kop": "Via Rudolphi Producties",

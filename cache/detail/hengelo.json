@@ -1,32 +1,6 @@
 {
  "theaterId": "hengelo",
  "items": {
-  "https://www.schouwburghengelo.nl/cruise-control-muziektheatergroep-a-muse/12-11-2026-20-30": {
-   "opgehaaldOp": "2026-11-07T04:42:51.416Z",
-   "data": [
-    {
-     "regel": "Do 12 nov. 2026 - 20:30 uur - Middenzaal",
-     "prijs": "€ 18,50",
-     "knop": "Bestellen",
-     "bestel": "https://bestellen.schouwburghengelo.nl/bestel/10097",
-     "showid": "10097"
-    },
-    {
-     "regel": "Vr 13 nov. 2026 - 20:30 uur - Middenzaal",
-     "prijs": "€ 18,50",
-     "knop": "Bestellen",
-     "bestel": "https://bestellen.schouwburghengelo.nl/bestel/10098",
-     "showid": "10098"
-    },
-    {
-     "regel": "Za 14 nov. 2026 - 20:30 uur - Middenzaal",
-     "prijs": "€ 18,50",
-     "knop": "Bestellen",
-     "bestel": "https://bestellen.schouwburghengelo.nl/bestel/10099",
-     "showid": "10099"
-    }
-   ]
-  },
   "https://www.schouwburghengelo.nl/cruise-control-muziektheatergroep-a-muse/13-11-2026-20-30": {
    "opgehaaldOp": "2026-11-13T04:41:19.326Z",
    "data": [

@@ -194,7 +194,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/cem-adrian-2027": {
-   "opgehaaldOp": "2026-11-22T04:05:39.242Z",
+   "opgehaaldOp": "2026-11-29T04:06:43.325Z",
    "data": {
     "naam": "Cem Adrian",
     "events": [
@@ -210,7 +210,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/chris-de-burgh-2027": {
-   "opgehaaldOp": "2026-11-22T04:05:40.234Z",
+   "opgehaaldOp": "2026-11-29T04:06:44.345Z",
    "data": {
     "naam": "Chris de Burgh",
     "events": [
@@ -226,7 +226,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/claudia-de-breij-oudejaarsconference": {
-   "opgehaaldOp": "2026-11-28T04:06:21.768Z",
+   "opgehaaldOp": "2026-11-29T04:06:39.325Z",
    "data": {
     "naam": "Claudia de Breij",
     "events": [
@@ -442,7 +442,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/foil-arms-and-hog-smithereens": {
-   "opgehaaldOp": "2026-11-22T04:05:41.240Z",
+   "opgehaaldOp": "2026-11-29T04:06:45.331Z",
    "data": {
     "naam": "Foil Arms and Hog",
     "events": [
@@ -1162,7 +1162,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/joe-jackson-2026": {
-   "opgehaaldOp": "2026-11-28T04:06:18.766Z",
+   "opgehaaldOp": "2026-11-29T04:06:36.320Z",
    "data": {
     "naam": "Joe Jackson",
     "events": [
@@ -1298,7 +1298,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/lisa-ostermann-de-baas": {
-   "opgehaaldOp": "2026-11-22T04:05:37.240Z",
+   "opgehaaldOp": "2026-11-29T04:06:41.325Z",
    "data": {
     "naam": "Lisa Ostermann",
     "events": [
@@ -1322,7 +1322,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/loreena-mckennitt-the-mask-and-mirror-tour": {
-   "opgehaaldOp": "2026-11-22T04:05:38.230Z",
+   "opgehaaldOp": "2026-11-29T04:06:42.330Z",
    "data": {
     "naam": "Loreena McKennitt",
     "events": [
@@ -1506,7 +1506,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/patrick-laureij-kintsugi": {
-   "opgehaaldOp": "2026-11-28T04:06:17.784Z",
+   "opgehaaldOp": "2026-11-29T04:06:35.343Z",
    "data": {
     "naam": "Patrick Laureij",
     "events": [
@@ -1706,7 +1706,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/rufus-wainwright-metropole-orkest": {
-   "opgehaaldOp": "2026-11-22T04:05:36.231Z",
+   "opgehaaldOp": "2026-11-29T04:06:40.341Z",
    "data": {
     "naam": "Rufus Wainwright & Metropole Orkest",
     "events": [
@@ -1738,7 +1738,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/sara-kroos-prikkelarme-kermis": {
-   "opgehaaldOp": "2026-11-28T04:06:19.765Z",
+   "opgehaaldOp": "2026-11-29T04:06:37.319Z",
    "data": {
     "naam": "Sara Kroos",
     "events": [
@@ -1786,7 +1786,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/syml-metropole-orkest": {
-   "opgehaaldOp": "2026-11-28T04:06:20.772Z",
+   "opgehaaldOp": "2026-11-29T04:06:38.342Z",
    "data": {
     "naam": "Metropole Orkest met SYML",
     "events": [
@@ -1794,7 +1794,7 @@
       "id": "37125",
       "start": "2026-12-04T20:00:00+01:00",
       "salesStatus": "on_sale",
-      "statusID": "waiting_list",
+      "statusID": "last_chance",
       "soort": "Voorstelling",
       "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=37125&flow=return&oncompletion=return&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Forders.carre.nl%2Fhandle%3Ffrom_event%3D37125%26upsellids%3D37194%252C35830%252C35829%252C37195&saleschannelid=2&skinid=1&withauthentication=no&signature=d937e44ba7a8ab7543b7b8173fd6b29a87308a7e0c1083ba3fff32f0c2c93bd6"
      }
