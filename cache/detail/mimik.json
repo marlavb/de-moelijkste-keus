@@ -405,7 +405,7 @@
    }
   },
   "https://www.mimik.nl/agenda/andre-manuel": {
-   "opgehaaldOp": "2026-11-23T04:40:04.507Z",
+   "opgehaaldOp": "2026-11-30T04:39:59.021Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "André Manuel",
@@ -794,7 +794,7 @@
    }
   },
   "https://www.mimik.nl/agenda/dag-van-de-korte-film-kids-2026": {
-   "opgehaaldOp": "2026-11-28T04:40:28.333Z",
+   "opgehaaldOp": "2026-11-30T04:40:05.180Z",
    "data": {
     "categorie": "Special",
     "kop": "Europees kinderprogramma Dag van de Korte Film 2026 (4+)",
@@ -1018,21 +1018,13 @@
    }
   },
   "https://www.mimik.nl/agenda/dikkie-dik-en-de-verdwenen-knuffel-3": {
-   "opgehaaldOp": "2026-11-29T04:39:52.880Z",
+   "opgehaaldOp": "2026-11-30T04:39:46.999Z",
    "data": {
     "categorie": "Junior",
     "kop": "Dikkie Dik en de verdwenen knuffel (3+)",
     "onder": "Joost van den Bosch",
-    "eersteStart": "2026-11-29T11:00:00.0000000",
+    "eersteStart": "2026-12-02T15:00:00.0000000",
     "speeldata": [
-     {
-      "datum": "2026-11-29",
-      "tijd": "11:00",
-      "zaal": "Filmzaal 2",
-      "prijs": "€ 9,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10392656"
-     },
      {
       "datum": "2026-12-02",
       "tijd": "15:00",
@@ -1299,7 +1291,7 @@
    }
   },
   "https://www.mimik.nl/agenda/elfie-tromp-aai-poesje": {
-   "opgehaaldOp": "2026-11-29T04:39:54.936Z",
+   "opgehaaldOp": "2026-11-30T04:39:47.919Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Elfie Tromp",
@@ -2199,7 +2191,7 @@
    }
   },
   "https://www.mimik.nl/agenda/groen-en-van-lien": {
-   "opgehaaldOp": "2026-11-23T04:39:59.500Z",
+   "opgehaaldOp": "2026-11-30T04:39:55.060Z",
    "data": {
     "categorie": "Junior",
     "kop": "Groen en van Lien",
@@ -2266,7 +2258,7 @@
    }
   },
   "https://www.mimik.nl/agenda/ijb-special-extra": {
-   "opgehaaldOp": "2026-11-29T04:39:56.954Z",
+   "opgehaaldOp": "2026-11-30T04:39:49.915Z",
    "data": {
     "categorie": "Special",
     "kop": "IJB-Special Extra",
@@ -2350,7 +2342,7 @@
    }
   },
   "https://www.mimik.nl/agenda/jip-smit": {
-   "opgehaaldOp": "2026-11-23T04:40:06.634Z",
+   "opgehaaldOp": "2026-11-30T04:40:01.198Z",
    "data": {
     "categorie": "Theater",
     "kop": "Jip Smit",
@@ -2407,7 +2399,7 @@
    }
   },
   "https://www.mimik.nl/agenda/kees-prins": {
-   "opgehaaldOp": "2026-11-23T04:39:58.468Z",
+   "opgehaaldOp": "2026-11-30T04:39:54.035Z",
    "data": {
     "categorie": "Muziektheater",
     "kop": "Kees Prins",
@@ -2524,25 +2516,6 @@
       "prijs": "€ 10,00",
       "knop": "Tickets",
       "href": "https://www.mimik.nl/tickets?programId=10351214"
-     }
-    ]
-   }
-  },
-  "https://www.mimik.nl/agenda/knit-cinema-wicker": {
-   "opgehaaldOp": "2026-11-08T04:43:44.575Z",
-   "data": {
-    "categorie": "Special",
-    "kop": "Knit Cinema: Wicker",
-    "onder": "i.s.m. Dol-op-Wol",
-    "eersteStart": "2026-11-08T19:30:00.0000000",
-    "speeldata": [
-     {
-      "datum": "2026-11-08",
-      "tijd": "19:30",
-      "zaal": "Filmzaal 4",
-      "prijs": "€ 25,25",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10388094"
      }
     ]
    }
@@ -2670,7 +2643,7 @@
    }
   },
   "https://www.mimik.nl/agenda/louis-janssens": {
-   "opgehaaldOp": "2026-11-23T04:40:03.630Z",
+   "opgehaaldOp": "2026-11-30T04:39:58.039Z",
    "data": {
     "categorie": "Theater",
     "kop": "Louis Janssens",
@@ -2708,7 +2681,7 @@
    }
   },
   "https://www.mimik.nl/agenda/luuk-weggemans": {
-   "opgehaaldOp": "2026-11-23T04:39:57.509Z",
+   "opgehaaldOp": "2026-11-30T04:39:53.089Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Luuk Weggemans",
@@ -2727,7 +2700,7 @@
    }
   },
   "https://www.mimik.nl/agenda/marie-koet": {
-   "opgehaaldOp": "2026-11-23T04:40:05.581Z",
+   "opgehaaldOp": "2026-11-30T04:40:00.026Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Marie Koet",
@@ -2746,7 +2719,7 @@
    }
   },
   "https://www.mimik.nl/agenda/martijn-crins-kooiapen": {
-   "opgehaaldOp": "2026-11-23T04:40:01.546Z",
+   "opgehaaldOp": "2026-11-30T04:39:56.043Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Martijn Crins",
@@ -2876,7 +2849,7 @@
    }
   },
   "https://www.mimik.nl/agenda/mime-wave": {
-   "opgehaaldOp": "2026-11-23T04:40:07.502Z",
+   "opgehaaldOp": "2026-11-30T04:40:02.203Z",
    "data": {
     "categorie": "Junior",
     "kop": "Mime Wave",
@@ -2895,7 +2868,7 @@
    }
   },
   "https://www.mimik.nl/agenda/mimik-xs-april": {
-   "opgehaaldOp": "2026-11-23T04:40:08.378Z",
+   "opgehaaldOp": "2026-11-30T04:40:03.035Z",
    "data": {
     "categorie": "Theater",
     "kop": "MIMIK XS | april",
@@ -3217,7 +3190,7 @@
    }
   },
   "https://www.mimik.nl/agenda/oscar-smit": {
-   "opgehaaldOp": "2026-11-23T04:40:02.512Z",
+   "opgehaaldOp": "2026-11-30T04:39:57.029Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Oscar Smit",
@@ -3943,7 +3916,7 @@
    }
   },
   "https://www.mimik.nl/agenda/sadettin-k-kameleon": {
-   "opgehaaldOp": "2026-11-23T04:39:56.625Z",
+   "opgehaaldOp": "2026-11-30T04:39:52.040Z",
    "data": {
     "categorie": "Theater",
     "kop": "Sadettin K.",
@@ -4440,7 +4413,7 @@
    }
   },
   "https://www.mimik.nl/agenda/the-ambush-party-orchestra": {
-   "opgehaaldOp": "2026-11-23T04:39:55.511Z",
+   "opgehaaldOp": "2026-11-30T04:39:51.050Z",
    "data": {
     "categorie": "Theaterconcert",
     "kop": "The Ambush Party Orchestra",
@@ -4510,7 +4483,7 @@
    }
   },
   "https://www.mimik.nl/agenda/the-big-bike-film-night-2026": {
-   "opgehaaldOp": "2026-11-23T04:40:09.503Z",
+   "opgehaaldOp": "2026-11-30T04:40:04.051Z",
    "data": {
     "categorie": "Te gast",
     "kop": "The Big Bike Film Night",
@@ -4760,7 +4733,7 @@
    }
   },
   "https://www.mimik.nl/agenda/theater-utrecht": {
-   "opgehaaldOp": "2026-11-29T04:39:56.042Z",
+   "opgehaaldOp": "2026-11-30T04:39:49.191Z",
    "data": {
     "categorie": "Theater",
     "kop": "Theater Utrecht",
