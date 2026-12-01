@@ -12,10 +12,10 @@ Repo: `de-moelijkste-keus`. De blokken tussen `AUTO`-markers hieronder
 worden automatisch bijgewerkt (zie [Automatisch bijgewerkt](#automatisch-bijgewerkt)).
 
 <!-- AUTO:aantallen:start -->
-- Theaters: **81** (64 ok, 2 terugval, 14 gepauzeerd, 1 leeg)
-- Voorstellingen (titel per theater): **6144**
-- Speeldata: **8499**
-- Laatste refresh: **30 november 2026, 05:40** (Amsterdamse tijd)
+- Theaters: **81** (62 ok, 4 terugval, 14 gepauzeerd, 1 leeg)
+- Voorstellingen (titel per theater): **6176**
+- Speeldata: **8612**
+- Laatste refresh: **1 december 2026, 05:41** (Amsterdamse tijd)
 <!-- AUTO:aantallen:end -->
 
 ## Functies
@@ -505,9 +505,9 @@ voorstellingen in de data). De app toont `ja` en `deels` als "Podiumpas",
 | Kattendans | Bergeijk | deels | ok |
 | Parktheater Eindhoven | Eindhoven | – | gepauzeerd sinds 2026-10-06 |
 | Het Speelhuis | Helmond | onbekend | ok |
-| De Link | Tilburg | ja | ok |
+| De Link | Tilburg | ja | terugval |
 | Paradox | Tilburg | deels | ok |
-| S.M.E.T. | Tilburg | ja | ok |
+| S.M.E.T. | Tilburg | ja | terugval |
 | Schouwburg Concertzaal | Tilburg | onbekend | ok |
 | Theater De Nieuwe Vorst | Tilburg | ja | ok |
 | Markant Theater Maashorst | Uden | deels | ok |
