@@ -380,73 +380,6 @@
     ]
    }
   },
-  "https://www.mimik.nl/agenda/andiamo-a-bere-lultima": {
-   "opgehaaldOp": "2026-11-10T04:42:22.765Z",
-   "data": {
-    "categorie": "Film",
-    "kop": "Andiamo a bere l'ultima",
-    "onder": "Francesco Sossai",
-    "eersteStart": "2026-11-10T19:00:00.0000000",
-    "speeldata": [
-     {
-      "datum": "2026-11-10",
-      "tijd": "19:00",
-      "zaal": "Filmzaal 2",
-      "prijs": "€ 13,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10389343"
-     },
-     {
-      "datum": "2026-11-11",
-      "tijd": "19:00",
-      "zaal": "Filmzaal 2",
-      "prijs": "€ 13,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10389344"
-     },
-     {
-      "datum": "2026-11-13",
-      "tijd": "19:00",
-      "zaal": "Filmzaal 3",
-      "prijs": "€ 13,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10390598"
-     },
-     {
-      "datum": "2026-11-15",
-      "tijd": "17:00",
-      "zaal": "Filmzaal 2",
-      "prijs": "€ 13,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10390602"
-     },
-     {
-      "datum": "2026-11-16",
-      "tijd": "16:40",
-      "zaal": "Filmzaal 1",
-      "prijs": "€ 13,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10390599"
-     },
-     {
-      "datum": "2026-11-17",
-      "tijd": "16:20",
-      "zaal": "Theaterzaal",
-      "prijs": "€ 13,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10390600"
-     },
-     {
-      "datum": "2026-11-18",
-      "tijd": "16:40",
-      "zaal": "Filmzaal 3",
-      "prijs": "€ 13,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10390601"
-     }
-    ]
-   }
-  },
   "https://www.mimik.nl/agenda/andre-manuel": {
    "opgehaaldOp": "2026-11-30T04:39:59.021Z",
    "data": {
@@ -802,7 +735,7 @@
    }
   },
   "https://www.mimik.nl/agenda/dag-van-de-korte-film-2026": {
-   "opgehaaldOp": "2026-11-28T04:40:27.335Z",
+   "opgehaaldOp": "2026-12-02T04:38:36.835Z",
    "data": {
     "categorie": "Special",
     "kop": "Dag van de Korte Film 2026",
@@ -883,7 +816,7 @@
    }
   },
   "https://www.mimik.nl/agenda/de-dansers": {
-   "opgehaaldOp": "2026-11-25T04:42:49.069Z",
+   "opgehaaldOp": "2026-12-02T04:38:33.864Z",
    "data": {
     "categorie": "Dans",
     "kop": "De Dansers",
@@ -916,41 +849,6 @@
       "prijs": "€ 16,00",
       "knop": "Tickets",
       "href": "https://www.mimik.nl/tickets?programId=10350411"
-     }
-    ]
-   }
-  },
-  "https://www.mimik.nl/agenda/de-gaulle-liberte": {
-   "opgehaaldOp": "2026-11-10T04:42:25.170Z",
-   "data": {
-    "categorie": "Film",
-    "kop": "De Gaulle: Liberté",
-    "onder": "Antonin Baudry",
-    "eersteStart": "2026-11-11T12:50:00.0000000",
-    "speeldata": [
-     {
-      "datum": "2026-11-11",
-      "tijd": "12:50",
-      "zaal": "Filmzaal 4",
-      "prijs": "€ 13,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10389351"
-     },
-     {
-      "datum": "2026-11-16",
-      "tijd": "11:00",
-      "zaal": "Filmzaal 2",
-      "prijs": "€ 13,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10390620"
-     },
-     {
-      "datum": "2026-11-18",
-      "tijd": "10:40",
-      "zaal": "Filmzaal 4",
-      "prijs": "€ 13,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10390619"
      }
     ]
    }
@@ -1031,7 +929,7 @@
    }
   },
   "https://www.mimik.nl/agenda/de-ronde-deroo": {
-   "opgehaaldOp": "2026-11-25T04:42:47.100Z",
+   "opgehaaldOp": "2026-12-02T04:38:31.838Z",
    "data": {
     "categorie": "Theater",
     "kop": "De Ronde / Deroo",
@@ -1068,6 +966,25 @@
     ]
    }
   },
+  "https://www.mimik.nl/agenda/dial-q-filmquiz-2027": {
+   "opgehaaldOp": "2026-12-02T04:38:24.831Z",
+   "data": {
+    "categorie": "Quiz",
+    "kop": "Dial Q Filmquiz",
+    "onder": "DialQ Filmquiz",
+    "eersteStart": "2027-02-07T15:00:00.0000000",
+    "speeldata": [
+     {
+      "datum": "2027-02-07",
+      "tijd": "15:00",
+      "zaal": "Theaterzaal",
+      "prijs": "€ 18,50",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10390005"
+     }
+    ]
+   }
+  },
   "https://www.mimik.nl/agenda/dikkie-dik-3-dikkie-dik-krijgt-bezoek-3": {
    "opgehaaldOp": "2026-11-25T04:42:40.268Z",
    "data": {
@@ -1088,7 +1005,7 @@
    }
   },
   "https://www.mimik.nl/agenda/dikkie-dik-en-de-verdwenen-knuffel-3": {
-   "opgehaaldOp": "2026-12-01T04:40:38.655Z",
+   "opgehaaldOp": "2026-12-02T04:38:21.867Z",
    "data": {
     "categorie": "Junior",
     "kop": "Dikkie Dik en de verdwenen knuffel (3+)",
@@ -1369,7 +1286,7 @@
    }
   },
   "https://www.mimik.nl/agenda/elfie-tromp-aai-poesje": {
-   "opgehaaldOp": "2026-12-01T04:40:39.786Z",
+   "opgehaaldOp": "2026-12-02T04:38:22.950Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Elfie Tromp",
@@ -1510,7 +1427,7 @@
    }
   },
   "https://www.mimik.nl/agenda/eva-van-manen": {
-   "opgehaaldOp": "2026-11-25T04:42:50.057Z",
+   "opgehaaldOp": "2026-12-02T04:38:34.873Z",
    "data": {
     "categorie": "Theaterconcert",
     "kop": "Eva van Manen",
@@ -2049,6 +1966,25 @@
     ]
    }
   },
+  "https://www.mimik.nl/agenda/filmcursus-de-stijl": {
+   "opgehaaldOp": "2026-12-02T04:38:26.867Z",
+   "data": {
+    "categorie": "Filmcursus",
+    "kop": "Filmcursus: De stijl",
+    "onder": "door filmjournalist Kevin Toma",
+    "eersteStart": "2027-03-03T00:00:00.0000000",
+    "speeldata": [
+     {
+      "datum": "2027-03-03",
+      "tijd": null,
+      "zaal": null,
+      "prijs": null,
+      "knop": null,
+      "href": null
+     }
+    ]
+   }
+  },
   "https://www.mimik.nl/agenda/filmcursus-vrouwen-in-film": {
    "opgehaaldOp": "2026-11-16T04:38:33.400Z",
    "data": {
@@ -2214,41 +2150,6 @@
     ]
    }
   },
-  "https://www.mimik.nl/agenda/george-michael-the-faith-tour": {
-   "opgehaaldOp": "2026-11-10T04:42:00.627Z",
-   "data": {
-    "categorie": "Film",
-    "kop": "George Michael - The Faith Tour",
-    "onder": "David Austin",
-    "eersteStart": "2026-11-13T18:30:00.0000000",
-    "speeldata": [
-     {
-      "datum": "2026-11-13",
-      "tijd": "18:30",
-      "zaal": "Filmzaal 4",
-      "prijs": "€ 13,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10390623"
-     },
-     {
-      "datum": "2026-11-14",
-      "tijd": "16:00",
-      "zaal": "Filmzaal 4",
-      "prijs": "€ 13,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10390625"
-     },
-     {
-      "datum": "2026-11-15",
-      "tijd": "14:20",
-      "zaal": "Filmzaal 1",
-      "prijs": "€ 13,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10390624"
-     }
-    ]
-   }
-  },
   "https://www.mimik.nl/agenda/gershwin-bonevacia": {
    "opgehaaldOp": "2026-11-29T04:40:05.165Z",
    "data": {
@@ -2349,6 +2250,25 @@
       "zaal": "Filmzaal 3",
       "prijs": "€ 10,00",
       "knop": "Uitverkocht",
+      "href": null
+     }
+    ]
+   }
+  },
+  "https://www.mimik.nl/agenda/incendies-re-release": {
+   "opgehaaldOp": "2026-12-02T04:38:28.857Z",
+   "data": {
+    "categorie": "Klassieker",
+    "kop": "Incendies (re-release)",
+    "onder": "Denis Villeneuve",
+    "eersteStart": "2026-12-17T00:00:00.0000000",
+    "speeldata": [
+     {
+      "datum": "2026-12-17",
+      "tijd": null,
+      "zaal": null,
+      "prijs": null,
+      "knop": null,
       "href": null
      }
     ]
@@ -2523,7 +2443,7 @@
    }
   },
   "https://www.mimik.nl/agenda/kim-karssen-10044665": {
-   "opgehaaldOp": "2026-11-25T04:42:44.934Z",
+   "opgehaaldOp": "2026-12-02T04:38:29.884Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Kim Karssen",
@@ -2652,6 +2572,25 @@
     "onder": "LAATSTE WEEK",
     "eersteStart": "2026-12-08T14:00:00.0000000",
     "speeldata": []
+   }
+  },
+  "https://www.mimik.nl/agenda/la-la-land-10th-anniversary": {
+   "opgehaaldOp": "2026-12-02T04:38:27.760Z",
+   "data": {
+    "categorie": "Klassieker",
+    "kop": "La La Land (10th Anniversary)",
+    "onder": "Damien Chazelle",
+    "eersteStart": "2026-12-17T00:00:00.0000000",
+    "speeldata": [
+     {
+      "datum": "2026-12-17",
+      "tijd": null,
+      "zaal": null,
+      "prijs": null,
+      "knop": null,
+      "href": null
+     }
+    ]
    }
   },
   "https://www.mimik.nl/agenda/la-vie-dune-femme": {
@@ -2879,6 +2818,25 @@
     ]
    }
   },
+  "https://www.mimik.nl/agenda/metropolis-live-muzikaal-begeleid-door-kevin-toma": {
+   "opgehaaldOp": "2026-12-02T04:38:25.840Z",
+   "data": {
+    "categorie": "Film",
+    "kop": "Metropolis live muzikaal begeleid door Kevin Toma",
+    "onder": "Fritz Lang",
+    "eersteStart": "2027-03-26T00:00:00.0000000",
+    "speeldata": [
+     {
+      "datum": "2027-03-26",
+      "tijd": null,
+      "zaal": null,
+      "prijs": null,
+      "knop": null,
+      "href": null
+     }
+    ]
+   }
+  },
   "https://www.mimik.nl/agenda/millennium-jazz-orchestra-april-27": {
    "opgehaaldOp": "2026-11-26T04:41:02.943Z",
    "data": {
@@ -2975,7 +2933,7 @@
    }
   },
   "https://www.mimik.nl/agenda/mimik-xs-februari": {
-   "opgehaaldOp": "2026-11-25T04:42:51.023Z",
+   "opgehaaldOp": "2026-12-02T04:38:35.839Z",
    "data": {
     "categorie": "Theater",
     "kop": "MIMIK XS | februari",
@@ -4563,7 +4521,7 @@
    }
   },
   "https://www.mimik.nl/agenda/tg-tiefschnee": {
-   "opgehaaldOp": "2026-11-25T04:42:48.041Z",
+   "opgehaaldOp": "2026-12-02T04:38:32.756Z",
    "data": {
     "categorie": "Theater",
     "kop": "TG Tiefschnee",
@@ -4902,7 +4860,7 @@
    }
   },
   "https://www.mimik.nl/agenda/theater-utrecht": {
-   "opgehaaldOp": "2026-12-01T04:40:40.459Z",
+   "opgehaaldOp": "2026-12-02T04:38:23.942Z",
    "data": {
     "categorie": "Theater",
     "kop": "Theater Utrecht",
@@ -4997,7 +4955,7 @@
    }
   },
   "https://www.mimik.nl/agenda/van-die-mensen": {
-   "opgehaaldOp": "2026-11-25T04:42:46.044Z",
+   "opgehaaldOp": "2026-12-02T04:38:30.876Z",
    "data": {
     "categorie": "Muziektheater",
     "kop": "Van Die Mensen",
@@ -5011,25 +4969,6 @@
       "prijs": "€ 17,00",
       "knop": "Tickets",
       "href": "https://www.mimik.nl/tickets?programId=10350354"
-     }
-    ]
-   }
-  },
-  "https://www.mimik.nl/agenda/van-vleuten-en-van-muiswinkel-10-11": {
-   "opgehaaldOp": "2026-11-10T04:41:55.633Z",
-   "data": {
-    "categorie": "Cabaret",
-    "kop": "Van Vleuten en van Muiswinkel",
-    "onder": "Alles Onder Controle | try-out",
-    "eersteStart": "2026-11-10T20:00:00.0000000",
-    "speeldata": [
-     {
-      "datum": "2026-11-10",
-      "tijd": "20:00",
-      "zaal": "Theaterzaal",
-      "prijs": "€ 21,50",
-      "knop": "Uitverkocht",
-      "href": null
      }
     ]
    }
@@ -5519,25 +5458,6 @@
       "prijs": "€ 22,50",
       "knop": "Tickets",
       "href": "https://www.mimik.nl/tickets?programId=10350350"
-     }
-    ]
-   }
-  },
-  "https://www.mimik.nl/agenda/wolf-children-4k-restoration": {
-   "opgehaaldOp": "2026-11-10T04:42:27.661Z",
-   "data": {
-    "categorie": "MIMIK x Japan",
-    "kop": "Wolf Children (4K Restoration)",
-    "onder": "Mamoru Hosoda",
-    "eersteStart": "2026-11-12T20:30:00.0000000",
-    "speeldata": [
-     {
-      "datum": "2026-11-12",
-      "tijd": "20:30",
-      "zaal": "Filmzaal 4",
-      "prijs": "€ 13,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10379008"
      }
     ]
    }

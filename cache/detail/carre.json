@@ -89,6 +89,22 @@
     ]
    }
   },
+  "https://carre.nl/api/render/voorstelling/aziz-ansari": {
+   "opgehaaldOp": "2026-12-02T04:05:55.529Z",
+   "data": {
+    "naam": "Aziz Ansari",
+    "events": [
+     {
+      "id": "37203",
+      "start": "2027-02-13T19:00:00+01:00",
+      "salesStatus": "sales_not_started",
+      "statusID": null,
+      "soort": "Voorstelling",
+      "salesUrl": null
+     }
+    ]
+   }
+  },
   "https://carre.nl/api/render/voorstelling/bianca-del-rio-2027": {
    "opgehaaldOp": "2026-11-28T04:06:27.770Z",
    "data": {
@@ -138,7 +154,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/boudchart-2027": {
-   "opgehaaldOp": "2026-11-25T04:06:20.188Z",
+   "opgehaaldOp": "2026-12-02T04:05:54.529Z",
    "data": {
     "naam": "Boudchart",
     "events": [
@@ -210,7 +226,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/claudia-de-breij-oudejaarsconference": {
-   "opgehaaldOp": "2026-12-01T04:06:17.405Z",
+   "opgehaaldOp": "2026-12-02T04:05:52.542Z",
    "data": {
     "naam": "Claudia de Breij",
     "events": [
@@ -218,7 +234,7 @@
       "id": "37126",
       "start": "2026-12-05T20:00:00+01:00",
       "salesStatus": "on_sale",
-      "statusID": "waiting_list",
+      "statusID": "last_chance",
       "soort": "Voorstelling",
       "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=37126&flow=return&oncompletion=return&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Forders.carre.nl%2Fhandle%3Ffrom_event%3D37126%26upsellids%3D35757%252C35758%252C35756&saleschannelid=2&skinid=1&withauthentication=no&signature=f11758fd765c2c1102cb4c39bc48c936d65459a47ea5e95c9d146d21369e9c81"
      },
@@ -226,7 +242,7 @@
       "id": "35755",
       "start": "2026-12-06T15:00:00+01:00",
       "salesStatus": "on_sale",
-      "statusID": "waiting_list",
+      "statusID": "last_chance",
       "soort": "Voorstelling",
       "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=35755&flow=basketwithcheckout&oncompletion=return&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Fcarre.nl%2Fagenda&saleschannelid=2&skinid=1&withauthentication=no&signature=4ca679318ba8dbfc6dff601ac0cfcaaabb733b75bced14530bb5d46f605a06bc"
      },
@@ -234,7 +250,7 @@
       "id": "37127",
       "start": "2026-12-06T19:00:00+01:00",
       "salesStatus": "on_sale",
-      "statusID": "waiting_list",
+      "statusID": "last_chance",
       "soort": "Voorstelling",
       "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=37127&flow=return&oncompletion=return&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Forders.carre.nl%2Fhandle%3Ffrom_event%3D37127%26upsellids%3D35760%252C35761%252C35759&saleschannelid=2&skinid=1&withauthentication=no&signature=19e9fccd5c7d5722b6273ccdb01d94a4f896f11478b78879c70b1a0042938f13"
      }
@@ -242,7 +258,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/damien-rice-25th-anniversary-tour": {
-   "opgehaaldOp": "2026-11-25T04:06:24.192Z",
+   "opgehaaldOp": "2026-12-02T04:05:59.531Z",
    "data": {
     "naam": "Damien Rice",
     "events": [
@@ -354,7 +370,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/esther-perel-2027": {
-   "opgehaaldOp": "2026-11-25T04:06:21.195Z",
+   "opgehaaldOp": "2026-12-02T04:05:56.529Z",
    "data": {
     "naam": "Esther Perel",
     "events": [
@@ -362,7 +378,7 @@
       "id": "37069",
       "start": "2027-02-17T20:00:00+01:00",
       "salesStatus": "on_sale",
-      "statusID": "last_chance",
+      "statusID": "waiting_list",
       "soort": "Voorstelling",
       "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=37069&flow=return&oncompletion=return&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Forders.carre.nl%2Fhandle%3Ffrom_event%3D37069%26upsellids%3D37071%252C37070&saleschannelid=2&skinid=1&withauthentication=no&signature=46f8c9d21776bc54cf3fc3e25a76d81eda62703e8d17e2c170c92f9d0901e0fa"
      },
@@ -890,7 +906,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/herman-van-veen-vandaag": {
-   "opgehaaldOp": "2026-11-25T04:06:19.201Z",
+   "opgehaaldOp": "2026-12-02T04:05:53.551Z",
    "data": {
     "naam": "Herman van Veen",
     "events": [
@@ -978,7 +994,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/high-class-bitch": {
-   "opgehaaldOp": "2026-11-25T04:06:23.198Z",
+   "opgehaaldOp": "2026-12-02T04:05:58.531Z",
    "data": {
     "naam": "Daniël Arends - High Class Bitch",
     "events": [
@@ -1169,6 +1185,30 @@
     ]
    }
   },
+  "https://carre.nl/api/render/voorstelling/john-legend-muse-tour": {
+   "opgehaaldOp": "2026-12-02T04:06:00.536Z",
+   "data": {
+    "naam": "John Legend",
+    "events": [
+     {
+      "id": "37154",
+      "start": "2027-04-29T20:00:00+02:00",
+      "salesStatus": "sales_not_started",
+      "statusID": "last_chance",
+      "soort": "Voorstelling",
+      "salesUrl": null
+     },
+     {
+      "id": "37155",
+      "start": "2027-04-30T20:00:00+02:00",
+      "salesStatus": "sales_not_started",
+      "statusID": "last_chance",
+      "soort": "Voorstelling",
+      "salesUrl": null
+     }
+    ]
+   }
+  },
   "https://carre.nl/api/render/voorstelling/julien-clerc-une-vie": {
    "opgehaaldOp": "2026-12-01T04:06:18.402Z",
    "data": {
@@ -1186,7 +1226,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/kasper-van-der-laan-ruim": {
-   "opgehaaldOp": "2026-11-25T04:06:25.198Z",
+   "opgehaaldOp": "2026-12-02T04:06:01.539Z",
    "data": {
     "naam": "Kasper van der Laan",
     "events": [
@@ -1442,7 +1482,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/micha-wertheim-voor-iedereen": {
-   "opgehaaldOp": "2026-11-25T04:06:22.201Z",
+   "opgehaaldOp": "2026-12-02T04:05:57.544Z",
    "data": {
     "naam": "Micha Wertheim",
     "events": [
@@ -1722,7 +1762,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/sara-kroos-prikkelarme-kermis": {
-   "opgehaaldOp": "2026-12-01T04:06:15.412Z",
+   "opgehaaldOp": "2026-12-02T04:05:50.542Z",
    "data": {
     "naam": "Sara Kroos",
     "events": [
@@ -1770,7 +1810,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/syml-metropole-orkest": {
-   "opgehaaldOp": "2026-12-01T04:06:16.397Z",
+   "opgehaaldOp": "2026-12-02T04:05:51.538Z",
    "data": {
     "naam": "Metropole Orkest met SYML",
     "events": [
