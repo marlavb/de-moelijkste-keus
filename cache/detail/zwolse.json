@@ -1,47 +1,6 @@
 {
  "theaterId": "zwolse",
  "items": {
-  "https://www.zwolsetheaters.nl/programma/2026-2027/101-dalmatiers": {
-   "opgehaaldOp": "2026-11-11T04:42:49.270Z",
-   "data": {
-    "speeldata": [
-     {
-      "id": 72584,
-      "datum": "vr 13 nov '26",
-      "tijd": "19.30 uur",
-      "prijs": "Van € 40,- tot € 69,50",
-      "knop": "Bestellen",
-      "url": "https://apps.ticketmatic.com/widgets/zwolsetheaters/addtickets?edit=yes&event=72584&extraevents=72636%2c72639&flow=basketwithcheckout&oncompletion=orderdetail&panels=customer%2cdelivery%2cpayment%2cvoucher&reservemoretickets=yes&returnurl=https%3a%2f%2fwww.zwolsetheaters.nl%2fprogramma%2f2026-2027%2f101-dalmatiers&saleschannelid=10000&skinid=10000&withauthentication=no&accesskey=eeff706e435ec82af08cd751&signature=c5bbccdaae407ca3393da58b0caac3d5bb9c9f4ae240970d4352ae74cf3168d9&l=nl"
-     },
-     {
-      "id": 72585,
-      "datum": "za 14 nov '26",
-      "tijd": "14.00 uur",
-      "prijs": "Van € 40,- tot € 69,50",
-      "knop": "Bestellen",
-      "url": "https://apps.ticketmatic.com/widgets/zwolsetheaters/addtickets?edit=yes&event=72585&extraevents=72641%2c72637&flow=basketwithcheckout&oncompletion=orderdetail&panels=customer%2cdelivery%2cpayment%2cvoucher&reservemoretickets=yes&returnurl=https%3a%2f%2fwww.zwolsetheaters.nl%2fprogramma%2f2026-2027%2f101-dalmatiers&saleschannelid=10000&skinid=10000&withauthentication=no&accesskey=eeff706e435ec82af08cd751&signature=b9090922de606fa62e0e730dc7e8049ae0606c8c6466840b652a07804a6d8ca5&l=nl"
-     },
-     {
-      "id": 72586,
-      "datum": "za 14 nov '26",
-      "tijd": "19.30 uur",
-      "prijs": "Van € 40,- tot € 69,50",
-      "knop": "Bestellen",
-      "url": "https://apps.ticketmatic.com/widgets/zwolsetheaters/addtickets?edit=yes&event=72586&extraevents=72637%2c72640&flow=basketwithcheckout&oncompletion=orderdetail&panels=customer%2cdelivery%2cpayment%2cvoucher&reservemoretickets=yes&returnurl=https%3a%2f%2fwww.zwolsetheaters.nl%2fprogramma%2f2026-2027%2f101-dalmatiers&saleschannelid=10000&skinid=10000&withauthentication=no&accesskey=eeff706e435ec82af08cd751&signature=14f5d0413440254d6ca8cd86c52820fa6a3ceb36e7de334696f7ef2a1d46485e&l=nl"
-     },
-     {
-      "id": 72587,
-      "datum": "zo 15 nov '26",
-      "tijd": "12.00 uur",
-      "prijs": "Van € 40,- tot € 69,50",
-      "knop": "Bestellen",
-      "url": "https://apps.ticketmatic.com/widgets/zwolsetheaters/addtickets?edit=yes&event=72587&extraevents=72642&flow=basketwithcheckout&oncompletion=orderdetail&panels=customer%2cdelivery%2cpayment%2cvoucher&reservemoretickets=yes&returnurl=https%3a%2f%2fwww.zwolsetheaters.nl%2fprogramma%2f2026-2027%2f101-dalmatiers&saleschannelid=10000&skinid=10000&withauthentication=no&accesskey=eeff706e435ec82af08cd751&signature=2d12f85735003e6238a4646d957cff85d1386d288776fc5075292b9e3e927a3d&l=nl"
-     }
-    ],
-    "locatie": "Theater de Spiegel - Mateboerzaal",
-    "prijzen": "normaal: Van € 40,- tot € 69,50; CJP: € 55,-"
-   }
-  },
   "https://www.zwolsetheaters.nl/programma/2026-2027/achter-de-macht": {
    "opgehaaldOp": "2026-11-27T04:42:08.498Z",
    "data": {
@@ -119,7 +78,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/alex-ploeg": {
-   "opgehaaldOp": "2026-11-26T04:40:25.547Z",
+   "opgehaaldOp": "2026-12-03T02:47:08.819Z",
    "data": {
     "speeldata": [
      {
@@ -322,7 +281,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/artha": {
-   "opgehaaldOp": "2026-11-26T04:40:47.582Z",
+   "opgehaaldOp": "2026-12-03T02:47:30.839Z",
    "data": {
     "speeldata": [
      {
@@ -407,7 +366,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/barokopera-amsterdam-indian-queens-from-abya-yala": {
-   "opgehaaldOp": "2026-11-26T04:40:40.513Z",
+   "opgehaaldOp": "2026-12-03T02:47:23.794Z",
    "data": {
     "speeldata": [
      {
@@ -636,7 +595,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/bouke-rocks-elvis": {
-   "opgehaaldOp": "2026-11-26T04:40:30.555Z",
+   "opgehaaldOp": "2026-12-03T02:47:13.861Z",
    "data": {
     "speeldata": [
      {
@@ -687,7 +646,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/brothertill-lisa-weeda": {
-   "opgehaaldOp": "2026-11-26T04:40:26.579Z",
+   "opgehaaldOp": "2026-12-03T02:47:09.788Z",
    "data": {
     "speeldata": [
      {
@@ -704,7 +663,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/bugra-gedik": {
-   "opgehaaldOp": "2026-11-26T04:40:28.598Z",
+   "opgehaaldOp": "2026-12-03T02:47:11.842Z",
    "data": {
     "speeldata": [
      {
@@ -854,7 +813,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/celtic-steps": {
-   "opgehaaldOp": "2026-11-26T04:40:16.624Z",
+   "opgehaaldOp": "2026-12-03T02:47:00.887Z",
    "data": {
     "speeldata": [
      {
@@ -1040,23 +999,6 @@
     "prijzen": "normaal: Van € 20,50 tot € 31,-; CJP: € 26,50"
    }
   },
-  "https://www.zwolsetheaters.nl/programma/2026-2027/david-linszen": {
-   "opgehaaldOp": "2026-11-11T04:43:02.890Z",
-   "data": {
-    "speeldata": [
-     {
-      "id": 72569,
-      "datum": "za 14 nov '26",
-      "tijd": "20.00 uur",
-      "prijs": "Van € 14,50 tot € 22,-",
-      "knop": "Laatste kaarten",
-      "url": "https://apps.ticketmatic.com/widgets/zwolsetheaters/addtickets?edit=yes&event=72569&extraevents=72732%2c72934%2c73724&flow=basketwithcheckout&oncompletion=orderdetail&panels=customer%2cdelivery%2cpayment%2cvoucher&reservemoretickets=yes&returnurl=https%3a%2f%2fwww.zwolsetheaters.nl%2fprogramma%2f2026-2027%2fdavid-linszen&saleschannelid=10000&skinid=10000&withauthentication=no&accesskey=eeff706e435ec82af08cd751&signature=0d091cb7f13e9e4a3809f36f108303c5a5f79455632230b896683f74fc2d5d96&l=nl"
-     }
-    ],
-    "locatie": "Schouwburg Odeon - Hanzestrohmzaal",
-    "prijzen": "normaal: Van € 14,50 tot € 22,-; CJP: € 18,50"
-   }
-  },
   "https://www.zwolsetheaters.nl/programma/2026-2027/david-van-rosmalen": {
    "opgehaaldOp": "2026-11-30T04:39:30.636Z",
    "data": {
@@ -1109,7 +1051,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/de-cabaret-club": {
-   "opgehaaldOp": "2026-11-26T04:40:48.537Z",
+   "opgehaaldOp": "2026-12-03T02:47:31.829Z",
    "data": {
     "speeldata": [
      {
@@ -1143,7 +1085,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/de-doodsbange-discobal": {
-   "opgehaaldOp": "2026-11-26T04:40:04.539Z",
+   "opgehaaldOp": "2026-12-03T02:46:53.810Z",
    "data": {
     "speeldata": [
      {
@@ -1312,7 +1254,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/de-nog-grotere-slijmmusical": {
-   "opgehaaldOp": "2026-11-26T04:40:32.463Z",
+   "opgehaaldOp": "2026-12-03T02:47:15.714Z",
    "data": {
     "speeldata": [
      {
@@ -1455,7 +1397,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/de-vertellende-piano-assepoester-3plus": {
-   "opgehaaldOp": "2026-11-26T04:40:23.467Z",
+   "opgehaaldOp": "2026-12-03T02:47:06.752Z",
    "data": {
     "speeldata": [
      {
@@ -1522,7 +1464,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/descent-ascent-samir-calixto": {
-   "opgehaaldOp": "2026-11-26T04:40:33.593Z",
+   "opgehaaldOp": "2026-12-03T02:47:16.863Z",
    "data": {
     "speeldata": [
      {
@@ -1791,7 +1733,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/en-nou-gaan-we-even-helemaal-uit-onze-plaat-6plus": {
-   "opgehaaldOp": "2026-11-26T04:40:22.602Z",
+   "opgehaaldOp": "2026-12-03T02:47:05.867Z",
    "data": {
     "speeldata": [
      {
@@ -1876,7 +1818,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/firma-mes": {
-   "opgehaaldOp": "2026-11-26T04:40:31.598Z",
+   "opgehaaldOp": "2026-12-03T02:47:14.831Z",
    "data": {
     "speeldata": [
      {
@@ -2350,7 +2292,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/janne-schra": {
-   "opgehaaldOp": "2026-11-26T04:40:38.463Z",
+   "opgehaaldOp": "2026-12-03T02:47:21.719Z",
    "data": {
     "speeldata": [
      {
@@ -2469,14 +2411,14 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/jimmy-carr": {
-   "opgehaaldOp": "2026-11-26T04:40:02.724Z",
+   "opgehaaldOp": "2026-12-03T02:46:51.958Z",
    "data": {
     "speeldata": [
      {
       "id": 69909,
       "datum": "za 05 dec '26",
       "tijd": "19.00 uur",
-      "prijs": "Van € 50,- tot € 70,-",
+      "prijs": "Van € 29,50 tot € 70,-",
       "knop": "Wachtlijst",
       "url": "https://apps.ticketmatic.com/widgets/zwolsetheaters/addtickets?edit=yes&event=69909&extraevents=69910%2c69911&flow=basketwithcheckout&oncompletion=orderdetail&panels=customer%2cdelivery%2cpayment%2cvoucher&reservemoretickets=yes&returnurl=https%3a%2f%2fwww.zwolsetheaters.nl%2fprogramma%2f2026-2027%2fjimmy-carr&saleschannelid=10000&skinid=10000&withauthentication=no&accesskey=eeff706e435ec82af08cd751&signature=d10c56a07295f33e9c19b00cde174210a81892f9a1e7c8c89998baf78d5c8a3a&l=nl"
      },
@@ -2484,13 +2426,13 @@
       "id": 72021,
       "datum": "za 05 dec '26",
       "tijd": "21.30 uur",
-      "prijs": "Van € 50,- tot € 70,-",
+      "prijs": "Van € 29,50 tot € 70,-",
       "knop": "Wachtlijst",
       "url": "https://apps.ticketmatic.com/widgets/zwolsetheaters/addtickets?edit=yes&event=72021&extraevents=72032&flow=basketwithcheckout&oncompletion=orderdetail&panels=customer%2cdelivery%2cpayment%2cvoucher&reservemoretickets=yes&returnurl=https%3a%2f%2fwww.zwolsetheaters.nl%2fprogramma%2f2026-2027%2fjimmy-carr&saleschannelid=10000&skinid=10000&withauthentication=no&accesskey=eeff706e435ec82af08cd751&signature=7fa7f0c83f2a1f301e3b5735b296b56a1039a9217a7a33e769de81de8718f792&l=nl"
      }
     ],
     "locatie": "Theater de Spiegel - Mateboerzaal",
-    "prijzen": "normaal: Van € 50,- tot € 70,-; CJP: € 70,-"
+    "prijzen": "normaal: Van € 29,50 tot € 70,-; CJP: € 70,-"
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/jimmy-nelson": {
@@ -2562,7 +2504,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/judith-koch-band": {
-   "opgehaaldOp": "2026-11-26T04:40:42.571Z",
+   "opgehaaldOp": "2026-12-03T02:47:25.848Z",
    "data": {
     "speeldata": [
      {
@@ -2822,7 +2764,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/koffie-klassiek-black-pencil": {
-   "opgehaaldOp": "2026-11-26T04:40:19.458Z",
+   "opgehaaldOp": "2026-12-03T02:47:03.751Z",
    "data": {
     "speeldata": [
      {
@@ -2915,7 +2857,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/laura-van-dolron": {
-   "opgehaaldOp": "2026-12-01T04:40:13.123Z",
+   "opgehaaldOp": "2026-12-03T02:47:12.822Z",
    "data": {
     "speeldata": [
      {
@@ -2949,7 +2891,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/leids-cabaret-festival": {
-   "opgehaaldOp": "2026-11-26T04:40:46.532Z",
+   "opgehaaldOp": "2026-12-03T02:47:29.824Z",
    "data": {
     "speeldata": [
      {
@@ -2983,7 +2925,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/lift": {
-   "opgehaaldOp": "2026-11-26T04:40:45.532Z",
+   "opgehaaldOp": "2026-12-03T02:47:28.858Z",
    "data": {
     "speeldata": [
      {
@@ -3000,7 +2942,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/lil-ones-4plus": {
-   "opgehaaldOp": "2026-11-26T04:40:10.565Z",
+   "opgehaaldOp": "2026-12-03T02:46:58.828Z",
    "data": {
     "speeldata": [
      {
@@ -3263,7 +3205,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/marco-schuitmaker": {
-   "opgehaaldOp": "2026-11-26T04:40:36.521Z",
+   "opgehaaldOp": "2026-12-03T02:47:19.851Z",
    "data": {
     "speeldata": [
      {
@@ -3475,7 +3417,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/millennium-jazz-orchestra": {
-   "opgehaaldOp": "2026-11-26T04:40:35.522Z",
+   "opgehaaldOp": "2026-12-03T02:47:18.788Z",
    "data": {
     "speeldata": [
      {
@@ -3560,7 +3502,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/mus-kapitein-kwaadbaard": {
-   "opgehaaldOp": "2026-11-26T04:40:09.592Z",
+   "opgehaaldOp": "2026-12-03T02:46:57.840Z",
    "data": {
     "speeldata": [
      {
@@ -3763,7 +3705,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/nederlandse-bachvereniging-magnificat": {
-   "opgehaaldOp": "2026-11-26T04:40:17.558Z",
+   "opgehaaldOp": "2026-12-03T02:47:01.841Z",
    "data": {
     "speeldata": [
      {
@@ -3984,7 +3926,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/om-en-om-en-om": {
-   "opgehaaldOp": "2026-11-26T04:40:06.545Z",
+   "opgehaaldOp": "2026-12-03T02:46:54.813Z",
    "data": {
     "speeldata": [
      {
@@ -4236,7 +4178,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/pink-smoke": {
-   "opgehaaldOp": "2026-11-26T04:40:39.555Z",
+   "opgehaaldOp": "2026-12-03T02:47:22.826Z",
    "data": {
     "speeldata": [
      {
@@ -4397,7 +4339,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/ratatatata": {
-   "opgehaaldOp": "2026-11-26T04:40:07.635Z",
+   "opgehaaldOp": "2026-12-03T02:46:56.003Z",
    "data": {
     "speeldata": [
      {
@@ -4405,8 +4347,8 @@
       "datum": "do 25 mrt '27",
       "tijd": "20.00 uur",
       "prijs": "Van € 35,- tot € 49,50",
-      "knop": "Uitverkocht",
-      "url": ""
+      "knop": "Laatste kaarten",
+      "url": "https://apps.ticketmatic.com/widgets/zwolsetheaters/addtickets?edit=yes&event=72527&extraevents=72688&flow=basketwithcheckout&oncompletion=orderdetail&panels=customer%2cdelivery%2cpayment%2cvoucher&reservemoretickets=yes&returnurl=https%3a%2f%2fwww.zwolsetheaters.nl%2fprogramma%2f2026-2027%2fratatatata&saleschannelid=10000&skinid=10000&withauthentication=no&accesskey=eeff706e435ec82af08cd751&signature=03a056b377136253a6723947e2de37644c7bb89d5ce7c8bc7b26d614e15866b2&l=nl"
      },
      {
       "id": 72528,
@@ -4439,7 +4381,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/rayen-panday-friends": {
-   "opgehaaldOp": "2026-11-26T04:40:18.546Z",
+   "opgehaaldOp": "2026-12-03T02:47:02.841Z",
    "data": {
     "speeldata": [
      {
@@ -4490,7 +4432,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/remko-vrijdag": {
-   "opgehaaldOp": "2026-11-26T04:40:37.574Z",
+   "opgehaaldOp": "2026-12-03T02:47:20.884Z",
    "data": {
     "speeldata": [
      {
@@ -4541,7 +4483,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/richard-groenendijk": {
-   "opgehaaldOp": "2026-11-26T04:40:34.556Z",
+   "opgehaaldOp": "2026-12-03T02:47:17.814Z",
    "data": {
     "speeldata": [
      {
@@ -4643,7 +4585,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/robin-hood-4plus": {
-   "opgehaaldOp": "2026-11-26T04:40:21.565Z",
+   "opgehaaldOp": "2026-12-03T02:47:04.808Z",
    "data": {
     "speeldata": [
      {
@@ -4728,7 +4670,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/sabrina-starke": {
-   "opgehaaldOp": "2026-11-26T04:40:24.582Z",
+   "opgehaaldOp": "2026-12-03T02:47:07.820Z",
    "data": {
     "speeldata": [
      {
@@ -4796,7 +4738,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/sem-konijn-populisme": {
-   "opgehaaldOp": "2026-11-26T04:40:43.545Z",
+   "opgehaaldOp": "2026-12-03T02:47:26.863Z",
    "data": {
     "speeldata": [
      {
@@ -4813,7 +4755,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/sezgin-guelec": {
-   "opgehaaldOp": "2026-11-26T04:40:08.577Z",
+   "opgehaaldOp": "2026-12-03T02:46:56.866Z",
    "data": {
     "speeldata": [
      {
@@ -5169,7 +5111,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/stones-sessions": {
-   "opgehaaldOp": "2026-11-26T04:40:41.332Z",
+   "opgehaaldOp": "2026-12-03T02:47:24.614Z",
    "data": {
     "speeldata": [
      {
@@ -5245,7 +5187,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/tent-van-het-oosten-nawras-altaky-septet": {
-   "opgehaaldOp": "2026-11-26T04:40:27.460Z",
+   "opgehaaldOp": "2026-12-03T02:47:10.672Z",
    "data": {
     "speeldata": [
      {
@@ -5431,7 +5373,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/the-nextstreet-boys": {
-   "opgehaaldOp": "2026-11-26T04:40:49.460Z",
+   "opgehaaldOp": "2026-12-03T02:47:32.766Z",
    "data": {
     "speeldata": [
      {
@@ -5583,7 +5525,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/thjum-arts": {
-   "opgehaaldOp": "2026-11-26T04:40:44.530Z",
+   "opgehaaldOp": "2026-12-03T02:47:27.851Z",
    "data": {
     "speeldata": [
      {
@@ -5961,7 +5903,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/volkskerstsamenzang": {
-   "opgehaaldOp": "2026-11-26T04:40:03.648Z",
+   "opgehaaldOp": "2026-12-03T02:46:52.789Z",
    "data": {
     "speeldata": [
      {
@@ -5977,8 +5919,8 @@
       "datum": "zo 20 dec '26",
       "tijd": "15.30 uur",
       "prijs": "€ 3,50",
-      "knop": "Laatste kaarten",
-      "url": "https://apps.ticketmatic.com/widgets/zwolsetheaters/addtickets?edit=yes&event=73777&extraevents=&flow=basketwithcheckout&oncompletion=orderdetail&panels=customer%2cdelivery%2cpayment%2cvoucher&reservemoretickets=yes&returnurl=https%3a%2f%2fwww.zwolsetheaters.nl%2fprogramma%2f2026-2027%2fvolkskerstsamenzang&saleschannelid=10000&skinid=10000&withauthentication=no&accesskey=eeff706e435ec82af08cd751&signature=298f58ff56dc1c094ba90a32a61d74e1d859b3f943d2197ee7b52db20f1061ee&l=nl"
+      "knop": "Uitverkocht",
+      "url": ""
      },
      {
       "id": 73778,
@@ -6070,7 +6012,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/wat-we-doen-dope": {
-   "opgehaaldOp": "2026-11-26T04:40:15.602Z",
+   "opgehaaldOp": "2026-12-03T02:46:59.893Z",
    "data": {
     "speeldata": [
      {
@@ -6407,7 +6349,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2027-2028/brabo-leone-sarah-janneh": {
-   "opgehaaldOp": "2026-11-26T04:40:51.603Z",
+   "opgehaaldOp": "2026-12-03T02:47:33.851Z",
    "data": {
     "speeldata": [
      {

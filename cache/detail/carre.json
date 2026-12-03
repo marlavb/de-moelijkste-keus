@@ -226,7 +226,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/claudia-de-breij-oudejaarsconference": {
-   "opgehaaldOp": "2026-12-02T04:05:52.542Z",
+   "opgehaaldOp": "2026-12-03T02:14:32.456Z",
    "data": {
     "naam": "Claudia de Breij",
     "events": [
@@ -322,7 +322,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/dolf-jansen-schaamteloos": {
-   "opgehaaldOp": "2026-11-26T04:06:08.032Z",
+   "opgehaaldOp": "2026-12-03T02:14:33.437Z",
    "data": {
     "naam": "Dolf Jansen",
     "events": [
@@ -466,7 +466,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/had-ik-maar-nooit-zo-aardig-gedaan": {
-   "opgehaaldOp": "2026-11-26T04:06:11.059Z",
+   "opgehaaldOp": "2026-12-03T02:14:36.446Z",
    "data": {
     "naam": "Daniël Arends - Had ik maar nooit zo aardig gedaan",
     "events": [
@@ -1017,96 +1017,8 @@
     ]
    }
   },
-  "https://carre.nl/api/render/voorstelling/idfa-in-carre-2026": {
-   "opgehaaldOp": "2026-11-11T04:06:06.696Z",
-   "data": {
-    "naam": "IDFA 2026",
-    "events": [
-     {
-      "id": "37133",
-      "start": "2026-11-13T11:30:00+01:00",
-      "salesStatus": "on_sale",
-      "statusID": "last_chance",
-      "soort": "Voorstelling",
-      "salesUrl": "https://festival.idfa.nl/film/e64a0b19-15c4-4b15-9cf7-5c00eb61acd2/the-siege-of-paradise"
-     },
-     {
-      "id": "37134",
-      "start": "2026-11-13T14:00:00+01:00",
-      "salesStatus": "on_sale",
-      "statusID": "last_chance",
-      "soort": "Voorstelling",
-      "salesUrl": "https://festival.idfa.nl/film/99f4878d-139e-4eec-a7ce-373d92700e59/white-tiger-column-"
-     },
-     {
-      "id": "37132",
-      "start": "2026-11-13T17:30:00+01:00",
-      "salesStatus": "on_sale",
-      "statusID": "last_chance",
-      "soort": "Voorstelling",
-      "salesUrl": "https://festival.idfa.nl/film/30aaeb3c-70b5-4402-a637-1daddea78e84/the-mayor-halsema--amsterdam"
-     },
-     {
-      "id": "37135",
-      "start": "2026-11-13T20:30:00+01:00",
-      "salesStatus": "on_sale",
-      "statusID": "last_chance",
-      "soort": "Voorstelling",
-      "salesUrl": "https://festival.idfa.nl/film/715217e7-beea-4efa-b608-600b0caf2636/you-can-see-everything"
-     },
-     {
-      "id": "37131",
-      "start": "2026-11-14T09:45:00+01:00",
-      "salesStatus": "on_sale",
-      "statusID": "last_chance",
-      "soort": "Voorstelling",
-      "salesUrl": "https://festival.idfa.nl/composition/b5a35261-4afa-46f1-ad23-035af0d3a5ee/de-volkskrantdag"
-     },
-     {
-      "id": "37136",
-      "start": "2026-11-14T19:30:00+01:00",
-      "salesStatus": "on_sale",
-      "statusID": "last_chance",
-      "soort": "Voorstelling",
-      "salesUrl": "https://festival.idfa.nl/film/292ccaf2-a5d3-4090-bce5-965e3ce87003/musk/"
-     },
-     {
-      "id": "37137",
-      "start": "2026-11-15T10:15:00+01:00",
-      "salesStatus": "on_sale",
-      "statusID": "last_chance",
-      "soort": "Voorstelling",
-      "salesUrl": "https://festival.idfa.nl/film/41151639-3748-4943-a667-30b38acc5155/everybody-to-kenmure-street/"
-     },
-     {
-      "id": "37138",
-      "start": "2026-11-15T13:30:00+01:00",
-      "salesStatus": "on_sale",
-      "statusID": "last_chance",
-      "soort": "Voorstelling",
-      "salesUrl": "https://festival.idfa.nl/film/02f4634b-d7ee-4654-ba3d-7c09259ec34d/everest-the-other-side"
-     },
-     {
-      "id": "37139",
-      "start": "2026-11-15T17:00:00+01:00",
-      "salesStatus": "on_sale",
-      "statusID": "last_chance",
-      "soort": "Voorstelling",
-      "salesUrl": "https://festival.idfa.nl/film/202d0d5b-1c64-4bc5-a317-fa4dec1d7e51/how-much-longer"
-     },
-     {
-      "id": "37140",
-      "start": "2026-11-15T20:15:00+01:00",
-      "salesStatus": "on_sale",
-      "statusID": "last_chance",
-      "soort": "Voorstelling",
-      "salesUrl": "https://festival.idfa.nl/film/ec589c48-fff7-44e9-a4a0-60b70b593149/14th"
-     }
-    ]
-   }
-  },
   "https://carre.nl/api/render/voorstelling/jenny-arean": {
-   "opgehaaldOp": "2026-11-26T04:06:09.032Z",
+   "opgehaaldOp": "2026-12-03T02:14:34.442Z",
    "data": {
     "naam": "Jenny Arean",
     "events": [
@@ -1498,7 +1410,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/micky-overman-2027": {
-   "opgehaaldOp": "2026-11-26T04:06:10.047Z",
+   "opgehaaldOp": "2026-12-03T02:14:35.440Z",
    "data": {
     "naam": "Micky Overman",
     "events": [
@@ -1514,7 +1426,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/oh-wonder-2027": {
-   "opgehaaldOp": "2026-11-26T04:06:12.032Z",
+   "opgehaaldOp": "2026-12-03T02:14:38.441Z",
    "data": {
     "naam": "Oh Wonder",
     "events": [
@@ -1810,7 +1722,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/syml-metropole-orkest": {
-   "opgehaaldOp": "2026-12-02T04:05:51.538Z",
+   "opgehaaldOp": "2026-12-03T02:14:31.494Z",
    "data": {
     "naam": "Metropole Orkest met SYML",
     "events": [
@@ -2405,6 +2317,22 @@
       "statusID": null,
       "soort": "Voorstelling",
       "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=37187&extraevents=37189%2C37188&flow=basketwithcheckout&oncompletion=return&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Fcarre.nl%2Fagenda&saleschannelid=2&skinid=10010&withauthentication=no&signature=bc5e86e15e3dc5263a3119c80113b15a907ba6a0e3854a60c05c04b1b662d536"
+     }
+    ]
+   }
+  },
+  "https://carre.nl/api/render/voorstelling/yentl-en-de-boer-de-dagen": {
+   "opgehaaldOp": "2026-12-03T02:14:37.441Z",
+   "data": {
+    "naam": "Yentl en de Boer - De dagen",
+    "events": [
+     {
+      "id": "37208",
+      "start": "2027-04-22T20:00:00+02:00",
+      "salesStatus": "on_sale",
+      "statusID": null,
+      "soort": "Voorstelling",
+      "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=37208&flow=return&oncompletion=return&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Forders.carre.nl%2Fhandle%3Ffrom_event%3D37208%26upsellids%3D37211%252C37210&saleschannelid=2&skinid=1&withauthentication=no&signature=40cecf4b2b840a5fecb74fd8ffbea08c87f855abc9754b51178b908915634577"
      }
     ]
    }
