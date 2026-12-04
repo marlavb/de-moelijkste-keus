@@ -2,7 +2,7 @@
  "theaterId": "carre",
  "items": {
   "https://carre.nl/api/render/voorstelling/30-jaar-trijntje": {
-   "opgehaaldOp": "2026-11-27T04:06:52.425Z",
+   "opgehaaldOp": "2026-12-04T04:06:01.812Z",
    "data": {
     "naam": "Trijntje Oosterhuis",
     "events": [
@@ -74,7 +74,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/assepoester": {
-   "opgehaaldOp": "2026-11-27T04:06:46.388Z",
+   "opgehaaldOp": "2026-12-04T04:05:55.786Z",
    "data": {
     "naam": "NRO: La Cenerentola (Assepoester)",
     "events": [
@@ -226,7 +226,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/claudia-de-breij-oudejaarsconference": {
-   "opgehaaldOp": "2026-12-03T02:14:32.456Z",
+   "opgehaaldOp": "2026-12-04T04:05:51.804Z",
    "data": {
     "naam": "Claudia de Breij",
     "events": [
@@ -306,7 +306,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/dewolff": {
-   "opgehaaldOp": "2026-11-27T04:06:45.388Z",
+   "opgehaaldOp": "2026-12-04T04:05:54.838Z",
    "data": {
     "naam": "DeWolff",
     "events": [
@@ -426,7 +426,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/fck-lolita": {
-   "opgehaaldOp": "2026-11-27T04:06:49.388Z",
+   "opgehaaldOp": "2026-12-04T04:05:58.793Z",
    "data": {
     "naam": "F*ck Lolita",
     "events": [
@@ -490,7 +490,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/hadestown": {
-   "opgehaaldOp": "2026-11-27T04:06:55.652Z",
+   "opgehaaldOp": "2026-12-04T04:06:04.999Z",
    "data": {
     "naam": "HADESTOWN",
     "events": [
@@ -754,7 +754,7 @@
       "id": "36728",
       "start": "2027-07-24T15:00:00+02:00",
       "salesStatus": "on_sale",
-      "statusID": null,
+      "statusID": "last_chance",
       "soort": "Voorstelling",
       "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=36728&flow=return&oncompletion=return&promocode=regulier&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Forders.carre.nl%2Fhandle%3Ffrom_event%3D36728%26upsellids%3D36777%252C36762%252C36789&saleschannelid=2&skinid=10020&withauthentication=no&signature=9d1cbaf68518e4994c2b82d733766c6b0dbd9401b1484824564bbc02c554ff46"
      },
@@ -1178,7 +1178,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/kevin-bridges": {
-   "opgehaaldOp": "2026-11-27T04:06:44.398Z",
+   "opgehaaldOp": "2026-12-04T04:05:53.792Z",
    "data": {
     "naam": "Kevin Bridges",
     "events": [
@@ -1202,7 +1202,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/krezip": {
-   "opgehaaldOp": "2026-11-27T04:06:48.390Z",
+   "opgehaaldOp": "2026-12-04T04:05:57.815Z",
    "data": {
     "naam": "Krezip",
     "events": [
@@ -1362,7 +1362,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/merijn-scholten-lemming": {
-   "opgehaaldOp": "2026-11-27T04:06:53.402Z",
+   "opgehaaldOp": "2026-12-04T04:06:02.806Z",
    "data": {
     "naam": "Merijn Scholten",
     "events": [
@@ -1458,7 +1458,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/peter-pannekoek-2027": {
-   "opgehaaldOp": "2026-11-27T04:06:56.408Z",
+   "opgehaaldOp": "2026-12-04T04:06:05.834Z",
    "data": {
     "naam": "Peter Pannekoek",
     "events": [
@@ -1610,7 +1610,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/richard-groenendijk-gelukkig-heb-je-mij-nog": {
-   "opgehaaldOp": "2026-11-27T04:06:54.393Z",
+   "opgehaaldOp": "2026-12-04T04:06:03.802Z",
    "data": {
     "naam": "Richard Groenendijk",
     "events": [
@@ -1738,7 +1738,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/the-illusionists": {
-   "opgehaaldOp": "2026-11-27T04:06:50.609Z",
+   "opgehaaldOp": "2026-12-04T04:05:59.913Z",
    "data": {
     "naam": "Hans Klok",
     "events": [
@@ -1858,7 +1858,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/van-der-laan-woe-dinsdagmiddag": {
-   "opgehaaldOp": "2026-11-27T04:06:47.419Z",
+   "opgehaaldOp": "2026-12-04T04:05:56.804Z",
    "data": {
     "naam": "Van der Laan & Woe",
     "events": [
@@ -1866,7 +1866,7 @@
       "id": "36233",
       "start": "2027-03-17T20:00:00+01:00",
       "salesStatus": "on_sale",
-      "statusID": null,
+      "statusID": "last_chance",
       "soort": "Voorstelling",
       "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=36233&flow=return&oncompletion=return&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Forders.carre.nl%2Fhandle%3Ffrom_event%3D36233%26upsellids%3D36269%252C36270%252C36268&saleschannelid=2&skinid=1&withauthentication=no&signature=b3e89f8753b46439db0651170e7559e7be4ec259caf775d7fd80ed12bab86a48"
      },
@@ -2306,7 +2306,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/wies": {
-   "opgehaaldOp": "2026-11-27T04:06:51.392Z",
+   "opgehaaldOp": "2026-12-04T04:06:00.812Z",
    "data": {
     "naam": "WIES",
     "events": [
@@ -2338,7 +2338,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/yentl-en-de-boer-rekhalzen": {
-   "opgehaaldOp": "2026-11-27T04:06:43.388Z",
+   "opgehaaldOp": "2026-12-04T04:05:52.815Z",
    "data": {
     "naam": "Yentl en de Boer - Poelifinario",
     "events": [
@@ -2346,7 +2346,7 @@
       "id": "37143",
       "start": "2027-01-12T20:00:00+01:00",
       "salesStatus": "on_sale",
-      "statusID": "last_chance",
+      "statusID": "waiting_list",
       "soort": "Voorstelling",
       "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=37143&flow=return&oncompletion=return&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Forders.carre.nl%2Fhandle%3Ffrom_event%3D37143%26upsellids%3D37145%252C37146%252C37144&saleschannelid=2&skinid=1&withauthentication=no&signature=d7628b1b42cf90486d53e9ea0a6cb10aa92b2fcbfa2e32ae42795bf79cf38979"
      }
