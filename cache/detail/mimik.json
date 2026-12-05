@@ -75,7 +75,7 @@
    }
   },
   "https://www.mimik.nl/agenda/a-talent-for-murder": {
-   "opgehaaldOp": "2026-11-04T04:46:00.086Z",
+   "opgehaaldOp": "2026-12-05T04:39:18.885Z",
    "data": {
     "categorie": "Film",
     "kop": "A Talent For Murder",
@@ -296,20 +296,92 @@
    }
   },
   "https://www.mimik.nl/agenda/behemoth": {
-   "opgehaaldOp": "2026-11-04T04:45:54.013Z",
+   "opgehaaldOp": "2026-12-05T04:39:12.961Z",
    "data": {
     "categorie": "Film",
     "kop": "Behemoth!",
     "onder": "Tony Gilroy",
-    "eersteStart": "2026-12-03T00:00:00.0000000",
+    "eersteStart": "2026-12-05T10:50:00.0000000",
     "speeldata": [
      {
-      "datum": "2026-12-03",
-      "tijd": null,
-      "zaal": null,
-      "prijs": null,
-      "knop": null,
-      "href": null
+      "datum": "2026-12-05",
+      "tijd": "10:50",
+      "zaal": "Filmzaal 3",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10393663"
+     },
+     {
+      "datum": "2026-12-05",
+      "tijd": "20:50",
+      "zaal": "Filmzaal 3",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10393657"
+     },
+     {
+      "datum": "2026-12-06",
+      "tijd": "10:40",
+      "zaal": "Filmzaal 4",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10393658"
+     },
+     {
+      "datum": "2026-12-06",
+      "tijd": "18:20",
+      "zaal": "Filmzaal 3",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10393662"
+     },
+     {
+      "datum": "2026-12-07",
+      "tijd": "10:40",
+      "zaal": "Filmzaal 2",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10393665"
+     },
+     {
+      "datum": "2026-12-07",
+      "tijd": "20:40",
+      "zaal": "Filmzaal 2",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10393659"
+     },
+     {
+      "datum": "2026-12-08",
+      "tijd": "15:30",
+      "zaal": "Theaterzaal",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10393667"
+     },
+     {
+      "datum": "2026-12-08",
+      "tijd": "18:20",
+      "zaal": "Filmzaal 2",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10393660"
+     },
+     {
+      "datum": "2026-12-09",
+      "tijd": "10:50",
+      "zaal": "Filmzaal 4",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10393666"
+     },
+     {
+      "datum": "2026-12-09",
+      "tijd": "20:40",
+      "zaal": "Filmzaal 3",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10393661"
      }
     ]
    }
@@ -334,7 +406,7 @@
    }
   },
   "https://www.mimik.nl/agenda/cameretten": {
-   "opgehaaldOp": "2026-11-28T04:40:35.260Z",
+   "opgehaaldOp": "2026-12-05T04:38:56.016Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Cameretten",
@@ -504,7 +576,7 @@
    }
   },
   "https://www.mimik.nl/agenda/club-lam-dolle-mina": {
-   "opgehaaldOp": "2026-11-28T04:40:33.622Z",
+   "opgehaaldOp": "2026-12-05T04:39:03.195Z",
    "data": {
     "categorie": "Theater",
     "kop": "Club Lam",
@@ -542,7 +614,7 @@
    }
   },
   "https://www.mimik.nl/agenda/compagnie-red-yellow-blue": {
-   "opgehaaldOp": "2026-11-28T04:40:40.512Z",
+   "opgehaaldOp": "2026-12-05T04:39:08.876Z",
    "data": {
     "categorie": "Theater",
     "kop": "Compagnie Red Yellow & Blue",
@@ -831,7 +903,7 @@
    }
   },
   "https://www.mimik.nl/agenda/dikkie-dik-en-de-verdwenen-knuffel-3": {
-   "opgehaaldOp": "2026-12-04T04:38:33.429Z",
+   "opgehaaldOp": "2026-12-05T04:38:54.981Z",
    "data": {
     "categorie": "Junior",
     "kop": "Dikkie Dik en de verdwenen knuffel (3+)",
@@ -904,7 +976,7 @@
    }
   },
   "https://www.mimik.nl/agenda/dorine-wiersma": {
-   "opgehaaldOp": "2026-11-28T04:40:36.331Z",
+   "opgehaaldOp": "2026-12-05T04:39:05.249Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Dorine Wiersma",
@@ -1123,7 +1195,7 @@
    }
   },
   "https://www.mimik.nl/agenda/ellen-ten-damme": {
-   "opgehaaldOp": "2026-11-28T04:40:30.236Z",
+   "opgehaaldOp": "2026-12-05T04:39:00.114Z",
    "data": {
     "categorie": "Theaterconcert",
     "kop": "Ellen ten Damme",
@@ -1135,14 +1207,14 @@
       "tijd": "20:00",
       "zaal": "Theaterzaal",
       "prijs": "€ 25,00",
-      "knop": "Uitverkocht",
-      "href": null
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10350371"
      }
     ]
    }
   },
   "https://www.mimik.nl/agenda/emma-buysse-luna-joosten-guyland": {
-   "opgehaaldOp": "2026-11-28T04:40:37.255Z",
+   "opgehaaldOp": "2026-12-05T04:39:06.190Z",
    "data": {
     "categorie": "Theater",
     "kop": "Emma Buysse & Luna Joosten",
@@ -1161,7 +1233,7 @@
    }
   },
   "https://www.mimik.nl/agenda/eric-vloeimans": {
-   "opgehaaldOp": "2026-11-28T04:40:34.677Z",
+   "opgehaaldOp": "2026-12-05T04:39:04.173Z",
    "data": {
     "categorie": "Theaterconcert",
     "kop": "Eric Vloeimans",
@@ -1218,7 +1290,7 @@
    }
   },
   "https://www.mimik.nl/agenda/everybody-digs-bill-evans": {
-   "opgehaaldOp": "2026-11-04T04:45:58.072Z",
+   "opgehaaldOp": "2026-12-05T04:39:16.885Z",
    "data": {
     "categorie": "Film",
     "kop": "Everybody Digs Bill Evans",
@@ -1237,7 +1309,7 @@
    }
   },
   "https://www.mimik.nl/agenda/everybody-to-kenmure-street": {
-   "opgehaaldOp": "2026-11-04T04:45:59.088Z",
+   "opgehaaldOp": "2026-12-05T04:39:17.879Z",
    "data": {
     "categorie": "Film",
     "kop": "Everybody To Kenmure Street",
@@ -1901,20 +1973,52 @@
    }
   },
   "https://www.mimik.nl/agenda/foret-ivre": {
-   "opgehaaldOp": "2026-11-04T04:45:52.130Z",
+   "opgehaaldOp": "2026-12-05T04:39:11.150Z",
    "data": {
     "categorie": "Film",
     "kop": "Forêt ivre",
     "onder": "Manon Coubia",
-    "eersteStart": "2026-11-19T00:00:00.0000000",
+    "eersteStart": "2026-12-05T18:30:00.0000000",
     "speeldata": [
      {
-      "datum": "2026-11-19",
-      "tijd": null,
-      "zaal": null,
-      "prijs": null,
-      "knop": null,
-      "href": null
+      "datum": "2026-12-05",
+      "tijd": "18:30",
+      "zaal": "Filmzaal 4",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10393700"
+     },
+     {
+      "datum": "2026-12-06",
+      "tijd": "16:30",
+      "zaal": "Filmzaal 2",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10393703"
+     },
+     {
+      "datum": "2026-12-07",
+      "tijd": "16:20",
+      "zaal": "Theaterzaal",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10393704"
+     },
+     {
+      "datum": "2026-12-08",
+      "tijd": "16:10",
+      "zaal": "Filmzaal 2",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10393705"
+     },
+     {
+      "datum": "2026-12-09",
+      "tijd": "18:40",
+      "zaal": "Filmzaal 2",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10393706"
      }
     ]
    }
@@ -2015,20 +2119,36 @@
    }
   },
   "https://www.mimik.nl/agenda/heysel-85": {
-   "opgehaaldOp": "2026-11-04T04:45:53.008Z",
+   "opgehaaldOp": "2026-12-05T04:39:12.191Z",
    "data": {
     "categorie": "Film",
     "kop": "Heysel 85",
     "onder": "Teodora Mihai",
-    "eersteStart": "2026-11-26T00:00:00.0000000",
+    "eersteStart": "2026-12-05T21:10:00.0000000",
     "speeldata": [
      {
-      "datum": "2026-11-26",
-      "tijd": null,
-      "zaal": null,
-      "prijs": null,
-      "knop": null,
-      "href": null
+      "datum": "2026-12-05",
+      "tijd": "21:10",
+      "zaal": "Filmzaal 2",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10393707"
+     },
+     {
+      "datum": "2026-12-07",
+      "tijd": "11:10",
+      "zaal": "Filmzaal 4",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10393709"
+     },
+     {
+      "datum": "2026-12-09",
+      "tijd": "20:50",
+      "zaal": "Theaterzaal",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10393708"
      }
     ]
    }
@@ -2147,7 +2267,7 @@
    }
   },
   "https://www.mimik.nl/agenda/jip-smit": {
-   "opgehaaldOp": "2026-12-04T04:38:35.103Z",
+   "opgehaaldOp": "2026-12-05T04:38:57.257Z",
    "data": {
     "categorie": "Theater",
     "kop": "Jip Smit",
@@ -2185,7 +2305,7 @@
    }
   },
   "https://www.mimik.nl/agenda/kamagurka": {
-   "opgehaaldOp": "2026-11-28T04:40:32.549Z",
+   "opgehaaldOp": "2026-12-05T04:39:02.102Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Kamagurka",
@@ -2307,7 +2427,7 @@
    }
   },
   "https://www.mimik.nl/agenda/klein-amsterdam-producties": {
-   "opgehaaldOp": "2026-11-28T04:40:41.494Z",
+   "opgehaaldOp": "2026-12-05T04:39:09.994Z",
    "data": {
     "categorie": "Junior",
     "kop": "Klein Amsterdam Producties",
@@ -2325,16 +2445,16 @@
     ]
    }
   },
-  "https://www.mimik.nl/agenda/koolhovens-keuze-vrijheid-missing": {
-   "opgehaaldOp": "2026-11-11T04:43:59.308Z",
+  "https://www.mimik.nl/agenda/koolhovens-keuze-romance-hable-con-ella": {
+   "opgehaaldOp": "2026-12-05T04:38:58.128Z",
    "data": {
-    "categorie": "Koolhovens Keuze",
-    "kop": "Koolhovens Keuze: Vrijheid",
-    "onder": "Missing",
-    "eersteStart": "2026-12-04T00:00:00.0000000",
+    "categorie": "Film",
+    "kop": "Koolhovens Keuze Romance: Hable con ella",
+    "onder": "Pedro Almodóvar",
+    "eersteStart": "2027-03-06T00:00:00.0000000",
     "speeldata": [
      {
-      "datum": "2026-12-04",
+      "datum": "2027-03-06",
       "tijd": null,
       "zaal": null,
       "prijs": null,
@@ -2342,12 +2462,12 @@
       "href": null
      },
      {
-      "datum": "2026-12-04",
+      "datum": "2027-03-06",
       "tijd": "19:30",
       "zaal": "Filmzaal 1",
-      "prijs": "€ 19,00",
+      "prijs": "€ 20,00",
       "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10379038"
+      "href": "https://www.mimik.nl/tickets?programId=10394351"
      }
     ]
    }
@@ -2401,7 +2521,7 @@
    }
   },
   "https://www.mimik.nl/agenda/la-vie-dune-femme": {
-   "opgehaaldOp": "2026-11-04T04:45:56.013Z",
+   "opgehaaldOp": "2026-12-05T04:39:14.880Z",
    "data": {
     "categorie": "Film",
     "kop": "La vie d'une femme",
@@ -2420,39 +2540,36 @@
    }
   },
   "https://www.mimik.nl/agenda/laatbloeier": {
-   "opgehaaldOp": "2026-11-04T04:46:00.925Z",
+   "opgehaaldOp": "2026-12-05T04:39:20.215Z",
    "data": {
     "categorie": "Film",
     "kop": "Laatbloeier",
     "onder": "Jelle de Jonge",
-    "eersteStart": "2026-11-12T00:00:00.0000000",
+    "eersteStart": "2026-12-05T16:30:00.0000000",
     "speeldata": [
      {
-      "datum": "2026-11-12",
-      "tijd": null,
-      "zaal": null,
-      "prijs": null,
-      "knop": null,
-      "href": null
-     }
-    ]
-   }
-  },
-  "https://www.mimik.nl/agenda/laura-van-dolron-de-zachte-waarheid": {
-   "opgehaaldOp": "2026-11-13T04:43:00.196Z",
-   "data": {
-    "categorie": "Theater",
-    "kop": "Laura van Dolron",
-    "onder": "Liefhebben II",
-    "eersteStart": "2026-11-13T20:00:00.0000000",
-    "speeldata": [
-     {
-      "datum": "2026-11-13",
-      "tijd": "20:00",
+      "datum": "2026-12-05",
+      "tijd": "16:30",
       "zaal": "Theaterzaal",
-      "prijs": "€ 21,50",
+      "prijs": "€ 13,00",
       "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10296553"
+      "href": "https://www.mimik.nl/tickets?programId=10393717"
+     },
+     {
+      "datum": "2026-12-07",
+      "tijd": "16:30",
+      "zaal": "Filmzaal 2",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10393718"
+     },
+     {
+      "datum": "2026-12-09",
+      "tijd": "16:40",
+      "zaal": "Filmzaal 2",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10393719"
      }
     ]
    }
@@ -3165,7 +3282,7 @@
    }
   },
   "https://www.mimik.nl/agenda/poezieboys-theatergroep-echo": {
-   "opgehaaldOp": "2026-11-28T04:40:31.211Z",
+   "opgehaaldOp": "2026-12-05T04:39:01.137Z",
    "data": {
     "categorie": "Woordkunst",
     "kop": "Poezieboys & theatergroep ECHO",
@@ -3238,7 +3355,7 @@
    }
   },
   "https://www.mimik.nl/agenda/pyjamaontbijt-missie-muizenjacht-6": {
-   "opgehaaldOp": "2026-12-01T04:40:46.688Z",
+   "opgehaaldOp": "2026-12-05T04:39:21.153Z",
    "data": {
     "categorie": "Junior",
     "kop": "Pyjamaontbijt + Missie Muizenjacht (6+)",
@@ -4115,7 +4232,7 @@
    }
   },
   "https://www.mimik.nl/agenda/ta-joela": {
-   "opgehaaldOp": "2026-11-28T04:40:38.385Z",
+   "opgehaaldOp": "2026-12-05T04:39:07.176Z",
    "data": {
     "categorie": "Theater",
     "kop": "Ta Joela",
@@ -4172,7 +4289,7 @@
    }
   },
   "https://www.mimik.nl/agenda/tent-van-het-oosten-mei": {
-   "opgehaaldOp": "2026-11-28T04:40:39.619Z",
+   "opgehaaldOp": "2026-12-05T04:39:08.229Z",
    "data": {
     "categorie": "Theaterconcert",
     "kop": "Tent van het Oosten | mei",
@@ -4344,7 +4461,7 @@
    }
   },
   "https://www.mimik.nl/agenda/the-diary-of-a-chambermaid": {
-   "opgehaaldOp": "2026-11-04T04:45:57.011Z",
+   "opgehaaldOp": "2026-12-05T04:39:16.278Z",
    "data": {
     "categorie": "Film",
     "kop": "The Diary of a Chambermaid",
@@ -4574,7 +4691,7 @@
    }
   },
   "https://www.mimik.nl/agenda/tin-castle": {
-   "opgehaaldOp": "2026-11-04T04:45:55.054Z",
+   "opgehaaldOp": "2026-12-05T04:39:13.879Z",
    "data": {
     "categorie": "Film",
     "kop": "Tin Castle",
@@ -4688,7 +4805,7 @@
    }
   },
   "https://www.mimik.nl/agenda/viggo-waas-eddie-b-wahr": {
-   "opgehaaldOp": "2026-11-28T04:40:29.113Z",
+   "opgehaaldOp": "2026-12-05T04:38:59.061Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Viggo Waas & Eddie B. Wahr",
