@@ -13,9 +13,9 @@ worden automatisch bijgewerkt (zie [Automatisch bijgewerkt](#automatisch-bijgewe
 
 <!-- AUTO:aantallen:start -->
 - Theaters: **81** (62 ok, 4 terugval, 14 gepauzeerd, 1 leeg)
-- Voorstellingen (titel per theater): **6052**
-- Speeldata: **8445**
-- Laatste refresh: **4 december 2026, 05:39** (Amsterdamse tijd)
+- Voorstellingen (titel per theater): **6061**
+- Speeldata: **8488**
+- Laatste refresh: **5 december 2026, 05:39** (Amsterdamse tijd)
 <!-- AUTO:aantallen:end -->
 
 ## Functies
