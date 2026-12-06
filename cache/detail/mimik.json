@@ -406,7 +406,7 @@
    }
   },
   "https://www.mimik.nl/agenda/cameretten": {
-   "opgehaaldOp": "2026-12-05T04:38:56.016Z",
+   "opgehaaldOp": "2026-12-06T04:38:17.833Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Cameretten",
@@ -452,7 +452,7 @@
    }
   },
   "https://www.mimik.nl/agenda/circus-treurdier-die-bloemkool": {
-   "opgehaaldOp": "2026-11-29T04:40:00.935Z",
+   "opgehaaldOp": "2026-12-06T04:38:22.961Z",
    "data": {
     "categorie": "Muziektheater",
     "kop": "Circus Treurdier",
@@ -595,7 +595,7 @@
    }
   },
   "https://www.mimik.nl/agenda/collectief-plankton-de-mens": {
-   "opgehaaldOp": "2026-11-29T04:40:07.283Z",
+   "opgehaaldOp": "2026-12-06T04:38:29.085Z",
    "data": {
     "categorie": "Fysiek theater",
     "kop": "Collectief Plankton",
@@ -903,7 +903,7 @@
    }
   },
   "https://www.mimik.nl/agenda/dikkie-dik-en-de-verdwenen-knuffel-3": {
-   "opgehaaldOp": "2026-12-05T04:38:54.981Z",
+   "opgehaaldOp": "2026-12-06T04:38:17.000Z",
    "data": {
     "categorie": "Junior",
     "kop": "Dikkie Dik en de verdwenen knuffel (3+)",
@@ -1916,7 +1916,7 @@
    }
   },
   "https://www.mimik.nl/agenda/firma-mes": {
-   "opgehaaldOp": "2026-11-29T04:40:03.934Z",
+   "opgehaaldOp": "2026-12-06T04:38:25.944Z",
    "data": {
     "categorie": "Theater",
     "kop": "Firma Mes",
@@ -2024,7 +2024,7 @@
    }
   },
   "https://www.mimik.nl/agenda/freek-de-jonge": {
-   "opgehaaldOp": "2026-11-29T04:40:09.935Z",
+   "opgehaaldOp": "2026-12-06T04:38:31.838Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Freek de Jonge",
@@ -2036,8 +2036,8 @@
       "tijd": "20:00",
       "zaal": "Theaterzaal",
       "prijs": "€ 26,00",
-      "knop": "Uitverkocht",
-      "href": null
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10350469"
      }
     ]
    }
@@ -2062,7 +2062,7 @@
    }
   },
   "https://www.mimik.nl/agenda/gershwin-bonevacia": {
-   "opgehaaldOp": "2026-11-29T04:40:05.165Z",
+   "opgehaaldOp": "2026-12-06T04:38:27.003Z",
    "data": {
     "categorie": "Muziektheater",
     "kop": "Gershwin Bonevacia",
@@ -2267,7 +2267,7 @@
    }
   },
   "https://www.mimik.nl/agenda/jip-smit": {
-   "opgehaaldOp": "2026-12-05T04:38:57.257Z",
+   "opgehaaldOp": "2026-12-06T04:38:18.938Z",
    "data": {
     "categorie": "Theater",
     "kop": "Jip Smit",
@@ -2765,7 +2765,7 @@
    }
   },
   "https://www.mimik.nl/agenda/millennium-jazz-orchestra-januari-27": {
-   "opgehaaldOp": "2026-11-29T04:40:01.936Z",
+   "opgehaaldOp": "2026-12-06T04:38:24.006Z",
    "data": {
     "categorie": "Theaterconcert",
     "kop": "Millennium Jazz Orchestra | januari",
@@ -3017,7 +3017,7 @@
    }
   },
   "https://www.mimik.nl/agenda/nazanin-taheri-george-tobal-producties": {
-   "opgehaaldOp": "2026-11-29T04:39:58.933Z",
+   "opgehaaldOp": "2026-12-06T04:38:20.839Z",
    "data": {
     "categorie": "Theater",
     "kop": "Nazanin Taheri & George Tobal Producties",
@@ -3174,7 +3174,7 @@
    }
   },
   "https://www.mimik.nl/agenda/patsy-kroonenberg": {
-   "opgehaaldOp": "2026-11-29T04:40:06.228Z",
+   "opgehaaldOp": "2026-12-06T04:38:27.953Z",
    "data": {
     "categorie": "Theater",
     "kop": "Patsy Kroonenberg",
@@ -3263,7 +3263,7 @@
    }
   },
   "https://www.mimik.nl/agenda/pieter-verelst": {
-   "opgehaaldOp": "2026-11-29T04:40:09.040Z",
+   "opgehaaldOp": "2026-12-06T04:38:30.929Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Pieter Verelst",
@@ -4008,7 +4008,7 @@
    }
   },
   "https://www.mimik.nl/agenda/sezgin-gulec-nieuw-programma": {
-   "opgehaaldOp": "2026-11-29T04:40:08.174Z",
+   "opgehaaldOp": "2026-12-06T04:38:30.058Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Sezgin Gülec",
@@ -4022,25 +4022,6 @@
       "prijs": "€ 19,50",
       "knop": "Tickets",
       "href": "https://www.mimik.nl/tickets?programId=10350449"
-     }
-    ]
-   }
-  },
-  "https://www.mimik.nl/agenda/silbersee-sterre-konijn-via-inferno": {
-   "opgehaaldOp": "2026-11-14T04:39:43.490Z",
-   "data": {
-    "categorie": "Muziektheater",
-    "kop": "Silbersee & Sterre Konijn",
-    "onder": "Via Inferno",
-    "eersteStart": "2026-11-14T20:00:00.0000000",
-    "speeldata": [
-     {
-      "datum": "2026-11-14",
-      "tijd": "20:00",
-      "zaal": "Theaterzaal",
-      "prijs": "€ 22,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10350460"
      }
     ]
    }
@@ -4270,7 +4251,7 @@
    }
   },
   "https://www.mimik.nl/agenda/tent-van-het-oosten-maart": {
-   "opgehaaldOp": "2026-11-29T04:40:02.934Z",
+   "opgehaaldOp": "2026-12-06T04:38:24.977Z",
    "data": {
     "categorie": "Theaterconcert",
     "kop": "Tent van het Oosten | maart",
@@ -4653,7 +4634,7 @@
    }
   },
   "https://www.mimik.nl/agenda/theatergroep-aluin-moeder-aarde": {
-   "opgehaaldOp": "2026-11-29T04:39:59.933Z",
+   "opgehaaldOp": "2026-12-06T04:38:21.979Z",
    "data": {
     "categorie": "Theater",
     "kop": "Theatergroep Aluin",
@@ -4786,7 +4767,7 @@
    }
   },
   "https://www.mimik.nl/agenda/via-rudolphi-producties-belangelozen": {
-   "opgehaaldOp": "2026-11-29T04:39:57.936Z",
+   "opgehaaldOp": "2026-12-06T04:38:19.977Z",
    "data": {
     "categorie": "Theater",
     "kop": "Via Rudolphi Producties",
@@ -4850,57 +4831,6 @@
     "onder": "LAATSTE WEEK",
     "eersteStart": "2026-11-28T11:15:00.0000000",
     "speeldata": []
-   }
-  },
-  "https://www.mimik.nl/agenda/wen-er-maar-aan": {
-   "opgehaaldOp": "2026-11-11T04:44:03.250Z",
-   "data": {
-    "categorie": "Film",
-    "kop": "Wen Er Maar Aan",
-    "onder": "Albert-Jan van Rees",
-    "eersteStart": "2026-11-11T16:00:00.0000000",
-    "speeldata": [
-     {
-      "datum": "2026-11-11",
-      "tijd": "16:00",
-      "zaal": "Filmzaal 1",
-      "prijs": "€ 13,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10389416"
-     },
-     {
-      "datum": "2026-11-14",
-      "tijd": "16:30",
-      "zaal": "Filmzaal 2",
-      "prijs": "€ 13,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10390699"
-     },
-     {
-      "datum": "2026-11-15",
-      "tijd": "18:50",
-      "zaal": "Theaterzaal",
-      "prijs": "€ 13,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10390702"
-     },
-     {
-      "datum": "2026-11-16",
-      "tijd": "16:20",
-      "zaal": "Filmzaal 2",
-      "prijs": "€ 13,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10390700"
-     },
-     {
-      "datum": "2026-11-18",
-      "tijd": "16:50",
-      "zaal": "Filmzaal 4",
-      "prijs": "€ 13,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10390701"
-     }
-    ]
    }
   },
   "https://www.mimik.nl/agenda/werkplaats-walhalla-danielle-deddens": {

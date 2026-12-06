@@ -194,7 +194,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/cem-adrian-2027": {
-   "opgehaaldOp": "2026-11-29T04:06:43.325Z",
+   "opgehaaldOp": "2026-12-06T04:06:48.879Z",
    "data": {
     "naam": "Cem Adrian",
     "events": [
@@ -210,7 +210,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/chris-de-burgh-2027": {
-   "opgehaaldOp": "2026-11-29T04:06:44.345Z",
+   "opgehaaldOp": "2026-12-06T04:06:49.852Z",
    "data": {
     "naam": "Chris de Burgh",
     "events": [
@@ -442,7 +442,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/foil-arms-and-hog-smithereens": {
-   "opgehaaldOp": "2026-11-29T04:06:45.331Z",
+   "opgehaaldOp": "2026-12-06T04:06:50.864Z",
    "data": {
     "naam": "Foil Arms and Hog",
     "events": [
@@ -1218,7 +1218,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/lisa-ostermann-de-baas": {
-   "opgehaaldOp": "2026-11-29T04:06:41.325Z",
+   "opgehaaldOp": "2026-12-06T04:06:46.869Z",
    "data": {
     "naam": "Lisa Ostermann",
     "events": [
@@ -1226,7 +1226,7 @@
       "id": "37184",
       "start": "2027-01-18T20:00:00+01:00",
       "salesStatus": "on_sale",
-      "statusID": "last_chance",
+      "statusID": "waiting_list",
       "soort": "Voorstelling",
       "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=37184&flow=return&oncompletion=return&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Forders.carre.nl%2Fhandle%3Ffrom_event%3D37184%26upsellids%3D35877%252C35879%252C35875&saleschannelid=2&skinid=1&withauthentication=no&signature=39028fa17de759dcc902a417459b4f4df852149d8ded85da3abf56c672832d24"
      },
@@ -1234,7 +1234,7 @@
       "id": "37185",
       "start": "2027-01-19T20:00:00+01:00",
       "salesStatus": "on_sale",
-      "statusID": "last_chance",
+      "statusID": "waiting_list",
       "soort": "Voorstelling",
       "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=37185&flow=return&oncompletion=return&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Forders.carre.nl%2Fhandle%3Ffrom_event%3D37185%26upsellids%3D35878%252C35880%252C35876&saleschannelid=2&skinid=1&withauthentication=no&signature=537ea73f5fb6ab2871369bcc2551c3cd946a77f887c98a0f4d2d96e3d009e4b9"
      }
@@ -1242,7 +1242,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/loreena-mckennitt-the-mask-and-mirror-tour": {
-   "opgehaaldOp": "2026-11-29T04:06:42.330Z",
+   "opgehaaldOp": "2026-12-06T04:06:47.850Z",
    "data": {
     "naam": "Loreena McKennitt",
     "events": [
@@ -1626,7 +1626,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/rufus-wainwright-metropole-orkest": {
-   "opgehaaldOp": "2026-11-29T04:06:40.341Z",
+   "opgehaaldOp": "2026-12-06T04:06:45.862Z",
    "data": {
     "naam": "Rufus Wainwright & Metropole Orkest",
     "events": [
@@ -1634,7 +1634,7 @@
       "id": "37175",
       "start": "2027-01-08T20:00:00+01:00",
       "salesStatus": "on_sale",
-      "statusID": "last_chance",
+      "statusID": "waiting_list",
       "soort": "Voorstelling",
       "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=37175&flow=return&oncompletion=return&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Forders.carre.nl%2Fhandle%3Ffrom_event%3D37175%26upsellids%3D35383%252C35382&saleschannelid=2&skinid=1&withauthentication=no&signature=4e3969b32a0ff8ee9bfb2e14265864712203b4e0af71605f0a80f2461c311e84"
      }
