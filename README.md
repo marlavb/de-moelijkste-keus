@@ -12,10 +12,10 @@ Repo: `de-moelijkste-keus`. De blokken tussen `AUTO`-markers hieronder
 worden automatisch bijgewerkt (zie [Automatisch bijgewerkt](#automatisch-bijgewerkt)).
 
 <!-- AUTO:aantallen:start -->
-- Theaters: **81** (62 ok, 4 terugval, 14 gepauzeerd, 1 leeg)
-- Voorstellingen (titel per theater): **6002**
-- Speeldata: **8406**
-- Laatste refresh: **7 december 2026, 05:36** (Amsterdamse tijd)
+- Theaters: **81** (54 ok, 12 terugval, 14 gepauzeerd, 1 leeg)
+- Voorstellingen (titel per theater): **6008**
+- Speeldata: **8418**
+- Laatste refresh: **8 december 2026, 05:28** (Amsterdamse tijd)
 <!-- AUTO:aantallen:end -->
 
 ## Functies
@@ -426,23 +426,23 @@ voorstellingen in de data). De app toont `ja` en `deels` als "Podiumpas",
 | De Landing | Amstelveen | deels | ok |
 | Schouwburg Amstelveen | Amstelveen | ja | ok |
 | Amsterdams Marionetten Theater | Amsterdam | ja | ok |
-| Bijlmer Parktheater | Amsterdam | ja | ok |
+| Bijlmer Parktheater | Amsterdam | ja | terugval |
 | CC Amstel | Amsterdam | ja | ok |
-| De Kleine Komedie | Amsterdam | nee | ok |
+| De Kleine Komedie | Amsterdam | nee | terugval |
 | DeLaMar | Amsterdam | ja | ok |
-| Frascati | Amsterdam | ja | ok |
+| Frascati | Amsterdam | ja | terugval |
 | Koninklijk Theater Carré | Amsterdam | nee | ok |
-| Muziekgebouw aan 't IJ | Amsterdam | ja | ok |
+| Muziekgebouw aan 't IJ | Amsterdam | ja | terugval |
 | Plein Theater | Amsterdam | nee | ok |
 | Podium Mozaïek | Amsterdam | ja | ok |
 | Scala Theater | Amsterdam | ja | ok |
 | Stadsschouwburg Amsterdam | Amsterdam | nee | ok |
-| Theater Bellevue | Amsterdam | ja | ok |
+| Theater Bellevue | Amsterdam | ja | terugval |
 | Theater De Krakeling | Amsterdam | ja | ok |
 | Theater de Meervaart | Amsterdam | ja | ok |
 | VU Griffioen | Amsterdam | ja | ok |
 | Kennemer Theater | Beverwijk | – | gepauzeerd sinds 2026-10-01 |
-| Theater de Omval | Diemen | ja | ok |
+| Theater de Omval | Diemen | ja | terugval |
 | Schuur | Haarlem | ja | ok |
 | Cpunt | Hoofddorp | nee | ok |
 | Zaantheater | Zaandam | ja | ok |
@@ -457,7 +457,7 @@ voorstellingen in de data). De app toont `ja` en `deels` als "Podiumpas",
 | Theater aan het Spui | Den Haag | – | gepauzeerd sinds 2026-11-07 |
 | Zaal 3 | Den Haag | – | gepauzeerd sinds 2026-11-07 |
 | Theater Ins Blau | Leiden | ja | ok |
-| Theater Koningshof | Maassluis | ja | ok |
+| Theater Koningshof | Maassluis | ja | terugval |
 | De Muze | Noordwijk | deels | ok |
 | Maas theater en dans | Rotterdam | ja | ok |
 | Theater Rotterdam (TR25 Schouwburg) | Rotterdam | – | gepauzeerd sinds 2026-10-14 |
@@ -510,7 +510,7 @@ voorstellingen in de data). De app toont `ja` en `deels` als "Podiumpas",
 | S.M.E.T. | Tilburg | ja | terugval |
 | Schouwburg Concertzaal | Tilburg | onbekend | ok |
 | Theater De Nieuwe Vorst | Tilburg | ja | ok |
-| Markant Theater Maashorst | Uden | deels | ok |
+| Markant Theater Maashorst | Uden | deels | terugval |
 | Theater de Hofnar | Valkenswaard | deels | ok |
 
 **Drenthe** (1)
