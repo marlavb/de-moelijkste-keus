@@ -42,7 +42,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/andreas-vollenweider": {
-   "opgehaaldOp": "2026-12-01T04:06:22.407Z",
+   "opgehaaldOp": "2026-12-08T04:02:49.697Z",
    "data": {
     "naam": "Andreas Vollenweider & Friends",
     "events": [
@@ -394,7 +394,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/everybody-knows-leonard-cohen": {
-   "opgehaaldOp": "2026-12-01T04:06:19.403Z",
+   "opgehaaldOp": "2026-12-08T04:02:46.693Z",
    "data": {
     "naam": "Everybody Knows Leonard Cohen",
     "events": [
@@ -1122,7 +1122,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/julien-clerc-une-vie": {
-   "opgehaaldOp": "2026-12-01T04:06:18.402Z",
+   "opgehaaldOp": "2026-12-08T04:02:45.699Z",
    "data": {
     "naam": "Julien Clerc",
     "events": [
@@ -1266,7 +1266,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/mabel-matiz-2027": {
-   "opgehaaldOp": "2026-12-01T04:06:21.419Z",
+   "opgehaaldOp": "2026-12-08T04:02:48.690Z",
    "data": {
     "naam": "Mabel Matiz",
     "events": [
@@ -1674,7 +1674,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/severina-2027": {
-   "opgehaaldOp": "2026-12-01T04:06:20.400Z",
+   "opgehaaldOp": "2026-12-08T04:02:47.704Z",
    "data": {
     "naam": "Severina",
     "events": [

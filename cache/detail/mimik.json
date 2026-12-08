@@ -94,7 +94,7 @@
    }
   },
   "https://www.mimik.nl/agenda/alex-ploeg-2027": {
-   "opgehaaldOp": "2026-12-01T04:40:54.765Z",
+   "opgehaaldOp": "2026-12-08T04:28:01.989Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Alex Ploeg",
@@ -406,7 +406,7 @@
    }
   },
   "https://www.mimik.nl/agenda/cameretten": {
-   "opgehaaldOp": "2026-12-07T04:35:50.573Z",
+   "opgehaaldOp": "2026-12-08T04:27:51.932Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Cameretten",
@@ -795,7 +795,7 @@
    }
   },
   "https://www.mimik.nl/agenda/de-theatertroep-vier-crematies-en-een-scheiding": {
-   "opgehaaldOp": "2026-12-01T04:40:52.810Z",
+   "opgehaaldOp": "2026-12-08T04:27:59.987Z",
    "data": {
     "categorie": "Theater",
     "kop": "De Theatertroep",
@@ -1201,7 +1201,7 @@
    }
   },
   "https://www.mimik.nl/agenda/esther-apituley": {
-   "opgehaaldOp": "2026-12-01T04:40:50.812Z",
+   "opgehaaldOp": "2026-12-08T04:27:57.977Z",
    "data": {
     "categorie": "Muziektheater",
     "kop": "Esther Apituley",
@@ -2216,7 +2216,7 @@
    }
   },
   "https://www.mimik.nl/agenda/jip-smit": {
-   "opgehaaldOp": "2026-12-07T04:35:51.534Z",
+   "opgehaaldOp": "2026-12-08T04:27:52.860Z",
    "data": {
     "categorie": "Theater",
     "kop": "Jip Smit",
@@ -2403,7 +2403,7 @@
    }
   },
   "https://www.mimik.nl/agenda/korzo-breaking-generations": {
-   "opgehaaldOp": "2026-12-01T04:40:49.841Z",
+   "opgehaaldOp": "2026-12-08T04:27:57.006Z",
    "data": {
     "categorie": "Dans",
     "kop": "Korzo",
@@ -2505,7 +2505,7 @@
    }
   },
   "https://www.mimik.nl/agenda/leids-cabaret-festival-2027": {
-   "opgehaaldOp": "2026-12-01T04:40:51.741Z",
+   "opgehaaldOp": "2026-12-08T04:27:58.971Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Leids Cabaret Festival",
@@ -2911,41 +2911,6 @@
     ]
    }
   },
-  "https://www.mimik.nl/agenda/naza": {
-   "opgehaaldOp": "2026-11-11T04:44:07.220Z",
-   "data": {
-    "categorie": "Film",
-    "kop": "Naza",
-    "onder": "Yuval Abraham & Rachel Szor",
-    "eersteStart": "2026-11-11T14:50:00.0000000",
-    "speeldata": [
-     {
-      "datum": "2026-11-11",
-      "tijd": "14:50",
-      "zaal": "Filmzaal 2",
-      "prijs": "€ 13,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10389372"
-     },
-     {
-      "datum": "2026-11-15",
-      "tijd": "18:40",
-      "zaal": "Filmzaal 1",
-      "prijs": "€ 13,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10390638"
-     },
-     {
-      "datum": "2026-11-18",
-      "tijd": "16:30",
-      "zaal": "Filmzaal 1",
-      "prijs": "€ 13,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10390639"
-     }
-    ]
-   }
-  },
   "https://www.mimik.nl/agenda/nazanin-taheri-george-tobal-producties": {
    "opgehaaldOp": "2026-12-06T04:38:20.839Z",
    "data": {
@@ -3085,7 +3050,7 @@
    }
   },
   "https://www.mimik.nl/agenda/patrick-nederkoorn-nieuw-programma": {
-   "opgehaaldOp": "2026-12-01T04:40:48.827Z",
+   "opgehaaldOp": "2026-12-08T04:27:56.025Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Patrick Nederkoorn",
@@ -3849,7 +3814,7 @@
    }
   },
   "https://www.mimik.nl/agenda/schwung": {
-   "opgehaaldOp": "2026-12-01T04:40:55.717Z",
+   "opgehaaldOp": "2026-12-08T04:28:02.986Z",
    "data": {
     "categorie": "Theater",
     "kop": "Schwung",
@@ -3903,6 +3868,16 @@
       "href": "https://www.mimik.nl/tickets?programId=10350449"
      }
     ]
+   }
+  },
+  "https://www.mimik.nl/agenda/shabu": {
+   "opgehaaldOp": "2026-12-08T04:27:53.989Z",
+   "data": {
+    "categorie": "Film",
+    "kop": "Shabu",
+    "onder": "Shamira Raphaëla",
+    "eersteStart": "2026-12-16T10:30:00.0000000",
+    "speeldata": []
    }
   },
   "https://www.mimik.nl/agenda/silenced": {
@@ -4027,7 +4002,7 @@
    }
   },
   "https://www.mimik.nl/agenda/studio-sibling": {
-   "opgehaaldOp": "2026-12-01T04:40:56.702Z",
+   "opgehaaldOp": "2026-12-08T04:28:03.979Z",
    "data": {
     "categorie": "Muziektheater",
     "kop": "Studio Sibling",
@@ -4111,7 +4086,7 @@
    }
   },
   "https://www.mimik.nl/agenda/tent-van-het-oosten-januari": {
-   "opgehaaldOp": "2026-12-01T04:40:53.794Z",
+   "opgehaaldOp": "2026-12-08T04:28:01.083Z",
    "data": {
     "categorie": "Theaterconcert",
     "kop": "Tent van het Oosten | januari",
@@ -4710,6 +4685,25 @@
     "onder": "LAATSTE WEEK",
     "eersteStart": "2026-11-28T11:15:00.0000000",
     "speeldata": []
+   }
+  },
+  "https://www.mimik.nl/agenda/wen-er-maar-aan": {
+   "opgehaaldOp": "2026-12-08T04:27:55.131Z",
+   "data": {
+    "categorie": "Film",
+    "kop": "Wen Er Maar Aan",
+    "onder": "Albert-Jan van Rees",
+    "eersteStart": "2026-12-14T10:40:00.0000000",
+    "speeldata": [
+     {
+      "datum": "2026-12-14",
+      "tijd": "10:40",
+      "zaal": "Filmzaal 2",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10394935"
+     }
+    ]
    }
   },
   "https://www.mimik.nl/agenda/werkplaats-walhalla-danielle-deddens": {
