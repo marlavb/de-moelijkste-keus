@@ -154,7 +154,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/boudchart-2027": {
-   "opgehaaldOp": "2026-12-02T04:05:54.529Z",
+   "opgehaaldOp": "2026-12-09T04:03:29.155Z",
    "data": {
     "naam": "Boudchart",
     "events": [
@@ -258,7 +258,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/damien-rice-25th-anniversary-tour": {
-   "opgehaaldOp": "2026-12-02T04:05:59.531Z",
+   "opgehaaldOp": "2026-12-09T04:03:33.153Z",
    "data": {
     "naam": "Damien Rice",
     "events": [
@@ -370,7 +370,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/esther-perel-2027": {
-   "opgehaaldOp": "2026-12-02T04:05:56.529Z",
+   "opgehaaldOp": "2026-12-09T04:03:30.147Z",
    "data": {
     "naam": "Esther Perel",
     "events": [
@@ -386,7 +386,7 @@
       "id": "37128",
       "start": "2027-02-18T20:00:00+01:00",
       "salesStatus": "on_sale",
-      "statusID": null,
+      "statusID": "last_chance",
       "soort": "Voorstelling",
       "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=37128&flow=basketwithcheckout&oncompletion=return&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Fcarre.nl%2Fagenda&saleschannelid=2&skinid=1&withauthentication=no&signature=c77ed7cc1ee9ddc8ffdef2ad433cccaee9c07b6072efd6f20054276a4f1e7e98"
      }
@@ -906,7 +906,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/herman-van-veen-vandaag": {
-   "opgehaaldOp": "2026-12-02T04:05:53.551Z",
+   "opgehaaldOp": "2026-12-09T04:03:28.160Z",
    "data": {
     "naam": "Herman van Veen",
     "events": [
@@ -994,7 +994,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/high-class-bitch": {
-   "opgehaaldOp": "2026-12-02T04:05:58.531Z",
+   "opgehaaldOp": "2026-12-09T04:03:32.278Z",
    "data": {
     "naam": "Daniël Arends - High Class Bitch",
     "events": [
@@ -1138,7 +1138,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/kasper-van-der-laan-ruim": {
-   "opgehaaldOp": "2026-12-02T04:06:01.539Z",
+   "opgehaaldOp": "2026-12-09T04:03:34.173Z",
    "data": {
     "naam": "Kasper van der Laan",
     "events": [
@@ -1378,7 +1378,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/micha-wertheim-voor-iedereen": {
-   "opgehaaldOp": "2026-12-02T04:05:57.544Z",
+   "opgehaaldOp": "2026-12-09T04:03:31.154Z",
    "data": {
     "naam": "Micha Wertheim",
     "events": [
@@ -1914,7 +1914,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/wereldkerstcircus-2627": {
-   "opgehaaldOp": "2026-12-07T04:05:33.839Z",
+   "opgehaaldOp": "2026-12-09T04:03:27.439Z",
    "data": {
     "naam": "Wereldkerstcircus",
     "events": [
@@ -1922,7 +1922,7 @@
       "id": "35769",
       "start": "2026-12-16T20:00:00+01:00",
       "salesStatus": "on_sale",
-      "statusID": "last_chance",
+      "statusID": null,
       "soort": "Voorstelling",
       "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=35769&flow=return&oncompletion=return&promocode=regulier&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Forders.carre.nl%2Fhandle%3Ffrom_event%3D35769%26upsellids%3D35965%252C35964%252C35963%252C35966&saleschannelid=2&skinid=1&withauthentication=no&signature=2abb3dbe330133782b50d977c67522c799151d23a273862cf9f35dee812f3487"
      },
@@ -1972,7 +1972,7 @@
       "salesStatus": "on_sale",
       "statusID": "last_chance",
       "soort": "Voorstelling",
-      "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=35799&flow=return&oncompletion=return&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Forders.carre.nl%2Fhandle%3Ffrom_event%3D35799%26upsellids%3D36089%252C35981&saleschannelid=2&skinid=1&withauthentication=no&signature=a4ecbe9dcf59958404a5e09f69ab6ff08a782c460a10fa9272017df7c377a15e"
+      "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=35799&flow=return&oncompletion=return&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Forders.carre.nl%2Fhandle%3Ffrom_event%3D35799%26upsellids%3D35993%252C35969%252C36089%252C35981&saleschannelid=2&skinid=1&withauthentication=no&signature=b7aae6d278a8436586baac088d7f747818827b4e77663a40bbecd8abccdeea83"
      },
      {
       "id": "35801",
@@ -2167,6 +2167,14 @@
       "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=35788&flow=return&oncompletion=return&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Forders.carre.nl%2Fhandle%3Ffrom_event%3D35788%26upsellids%3D36080%252C36014%252C36059&saleschannelid=2&skinid=1&withauthentication=no&signature=06307a9ba5f6cb36801d95b75e6674db94e27e7632a053865c885ca89104d1f0"
      },
      {
+      "id": "37219",
+      "start": "2026-12-28T20:00:00+01:00",
+      "salesStatus": "on_sale",
+      "statusID": null,
+      "soort": "Voorstelling",
+      "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=37219&flow=return&oncompletion=return&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Forders.carre.nl%2Fhandle%3Ffrom_event%3D37219%26upsellids%3D37222%252C37220%252C37223%252C37221&saleschannelid=2&skinid=1&withauthentication=no&signature=0e5fc31d878ff487ca1eb431cb5ca77d16219598186c644480e781b91b56c8c1"
+     },
+     {
       "id": "35809",
       "start": "2026-12-29T12:00:00+01:00",
       "salesStatus": "on_sale",
@@ -2266,7 +2274,7 @@
       "id": "35796",
       "start": "2027-01-02T20:00:00+01:00",
       "salesStatus": "on_sale",
-      "statusID": null,
+      "statusID": "last_chance",
       "soort": "Voorstelling",
       "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=35796&flow=return&oncompletion=return&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Forders.carre.nl%2Fhandle%3Ffrom_event%3D35796%26upsellids%3D36002%252C35978%252C36098%252C35990&saleschannelid=2&skinid=1&withauthentication=no&signature=9dc0f868efd61e55ef8d59e0467cd3381f15070e607e9d9519d74c32e13879f7"
      },

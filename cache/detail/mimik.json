@@ -406,7 +406,7 @@
    }
   },
   "https://www.mimik.nl/agenda/cameretten": {
-   "opgehaaldOp": "2026-12-08T04:27:51.932Z",
+   "opgehaaldOp": "2026-12-09T04:31:45.602Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Cameretten",
@@ -418,8 +418,8 @@
       "tijd": "20:00",
       "zaal": "Theaterzaal",
       "prijs": "€ 22,00",
-      "knop": "Uitverkocht",
-      "href": null
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10350420"
      }
     ]
    }
@@ -566,7 +566,7 @@
    }
   },
   "https://www.mimik.nl/agenda/dag-van-de-korte-film-2026": {
-   "opgehaaldOp": "2026-12-02T04:38:36.835Z",
+   "opgehaaldOp": "2026-12-09T04:31:55.819Z",
    "data": {
     "categorie": "Special",
     "kop": "Dag van de Korte Film 2026",
@@ -663,7 +663,7 @@
    }
   },
   "https://www.mimik.nl/agenda/de-dansers": {
-   "opgehaaldOp": "2026-12-02T04:38:33.864Z",
+   "opgehaaldOp": "2026-12-09T04:31:52.654Z",
    "data": {
     "categorie": "Dans",
     "kop": "De Dansers",
@@ -765,18 +765,8 @@
     ]
    }
   },
-  "https://www.mimik.nl/agenda/de-manager": {
-   "opgehaaldOp": "2026-11-17T04:40:39.547Z",
-   "data": {
-    "categorie": "Film",
-    "kop": "De Manager",
-    "onder": "LAATSTE WEEK",
-    "eersteStart": "2026-11-19T16:30:00.0000000",
-    "speeldata": []
-   }
-  },
   "https://www.mimik.nl/agenda/de-ronde-deroo": {
-   "opgehaaldOp": "2026-12-02T04:38:31.838Z",
+   "opgehaaldOp": "2026-12-09T04:31:50.636Z",
    "data": {
     "categorie": "Theater",
     "kop": "De Ronde / Deroo",
@@ -1220,7 +1210,7 @@
    }
   },
   "https://www.mimik.nl/agenda/eva-van-manen": {
-   "opgehaaldOp": "2026-12-02T04:38:34.873Z",
+   "opgehaaldOp": "2026-12-09T04:31:53.670Z",
    "data": {
     "categorie": "Theaterconcert",
     "kop": "Eva van Manen",
@@ -1865,7 +1855,7 @@
    }
   },
   "https://www.mimik.nl/agenda/firma-mes": {
-   "opgehaaldOp": "2026-12-06T04:38:25.944Z",
+   "opgehaaldOp": "2026-12-09T04:31:46.682Z",
    "data": {
     "categorie": "Theater",
     "kop": "Firma Mes",
@@ -2216,7 +2206,7 @@
    }
   },
   "https://www.mimik.nl/agenda/jip-smit": {
-   "opgehaaldOp": "2026-12-08T04:27:52.860Z",
+   "opgehaaldOp": "2026-12-09T04:31:47.678Z",
    "data": {
     "categorie": "Theater",
     "kop": "Jip Smit",
@@ -2319,7 +2309,7 @@
    }
   },
   "https://www.mimik.nl/agenda/kim-karssen-10044665": {
-   "opgehaaldOp": "2026-12-02T04:38:29.884Z",
+   "opgehaaldOp": "2026-12-09T04:31:48.671Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Kim Karssen",
@@ -2771,7 +2761,7 @@
    }
   },
   "https://www.mimik.nl/agenda/mimik-xs-februari": {
-   "opgehaaldOp": "2026-12-02T04:38:35.839Z",
+   "opgehaaldOp": "2026-12-09T04:31:54.629Z",
    "data": {
     "categorie": "Theater",
     "kop": "MIMIK XS | februari",
@@ -4162,7 +4152,7 @@
    }
   },
   "https://www.mimik.nl/agenda/tg-tiefschnee": {
-   "opgehaaldOp": "2026-12-02T04:38:32.756Z",
+   "opgehaaldOp": "2026-12-09T04:31:51.656Z",
    "data": {
     "categorie": "Theater",
     "kop": "TG Tiefschnee",
@@ -4564,7 +4554,7 @@
    }
   },
   "https://www.mimik.nl/agenda/van-die-mensen": {
-   "opgehaaldOp": "2026-12-02T04:38:30.876Z",
+   "opgehaaldOp": "2026-12-09T04:31:49.675Z",
    "data": {
     "categorie": "Muziektheater",
     "kop": "Van Die Mensen",
