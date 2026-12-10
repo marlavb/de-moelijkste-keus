@@ -322,7 +322,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/dolf-jansen-schaamteloos": {
-   "opgehaaldOp": "2026-12-03T02:14:33.437Z",
+   "opgehaaldOp": "2026-12-10T04:02:49.931Z",
    "data": {
     "naam": "Dolf Jansen",
     "events": [
@@ -466,7 +466,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/had-ik-maar-nooit-zo-aardig-gedaan": {
-   "opgehaaldOp": "2026-12-03T02:14:36.446Z",
+   "opgehaaldOp": "2026-12-10T04:02:52.929Z",
    "data": {
     "naam": "Daniël Arends - Had ik maar nooit zo aardig gedaan",
     "events": [
@@ -1018,7 +1018,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/jenny-arean": {
-   "opgehaaldOp": "2026-12-03T02:14:34.442Z",
+   "opgehaaldOp": "2026-12-10T04:02:50.945Z",
    "data": {
     "naam": "Jenny Arean",
     "events": [
@@ -1394,7 +1394,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/micky-overman-2027": {
-   "opgehaaldOp": "2026-12-03T02:14:35.440Z",
+   "opgehaaldOp": "2026-12-10T04:02:51.928Z",
    "data": {
     "naam": "Micky Overman",
     "events": [
@@ -1410,7 +1410,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/oh-wonder-2027": {
-   "opgehaaldOp": "2026-12-03T02:14:38.441Z",
+   "opgehaaldOp": "2026-12-10T04:02:54.932Z",
    "data": {
     "naam": "Oh Wonder",
     "events": [
@@ -1533,30 +1533,6 @@
       "statusID": "waiting_list",
       "soort": "Voorstelling",
       "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=37014&flow=return&oncompletion=return&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Forders.carre.nl%2Fhandle%3Ffrom_event%3D37014%26upsellids%3D37039%252C37049%252C37029&saleschannelid=2&skinid=1&withauthentication=no&signature=1ec3f5f9f8afb10dcc95c37662069ecf3de5c62dd58a14c6806fd4aa1843dea0"
-     }
-    ]
-   }
-  },
-  "https://carre.nl/api/render/voorstelling/pieter-derks-ja-leuk": {
-   "opgehaaldOp": "2026-11-18T04:09:08.081Z",
-   "data": {
-    "naam": "Pieter Derks",
-    "events": [
-     {
-      "id": "36669",
-      "start": "2026-11-19T20:00:00+01:00",
-      "salesStatus": "on_sale",
-      "statusID": "last_chance",
-      "soort": "Voorstelling",
-      "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=36669&flow=return&oncompletion=return&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Forders.carre.nl%2Fhandle%3Ffrom_event%3D36669%26upsellids%3D35230%252C35232%252C34252&saleschannelid=2&skinid=1&withauthentication=no&signature=771d17fdfc9e5dc8368cbab5221cf05b2508ecb2e89b6be3a0e88ec1423771f1"
-     },
-     {
-      "id": "36670",
-      "start": "2026-11-20T20:00:00+01:00",
-      "salesStatus": "on_sale",
-      "statusID": "waiting_list",
-      "soort": "Voorstelling",
-      "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=36670&flow=return&oncompletion=return&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Forders.carre.nl%2Fhandle%3Ffrom_event%3D36670%26upsellids%3D35229%252C35231%252C34251&saleschannelid=2&skinid=1&withauthentication=no&signature=08987bd69606492cce4ae009d66b35a20637174a29213aa5f5548aa08a923dfd"
      }
     ]
    }
@@ -1914,7 +1890,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/wereldkerstcircus-2627": {
-   "opgehaaldOp": "2026-12-09T04:03:27.439Z",
+   "opgehaaldOp": "2026-12-10T04:02:49.205Z",
    "data": {
     "naam": "Wereldkerstcircus",
     "events": [
@@ -2314,7 +2290,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/yentl-en-de-boer-de-dagen": {
-   "opgehaaldOp": "2026-12-03T02:14:37.441Z",
+   "opgehaaldOp": "2026-12-10T04:02:53.937Z",
    "data": {
     "naam": "Yentl en de Boer - De dagen",
     "events": [
@@ -2324,7 +2300,7 @@
       "salesStatus": "on_sale",
       "statusID": null,
       "soort": "Voorstelling",
-      "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=37208&flow=return&oncompletion=return&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Forders.carre.nl%2Fhandle%3Ffrom_event%3D37208%26upsellids%3D37211%252C37210&saleschannelid=2&skinid=1&withauthentication=no&signature=40cecf4b2b840a5fecb74fd8ffbea08c87f855abc9754b51178b908915634577"
+      "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=37208&flow=return&oncompletion=return&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Forders.carre.nl%2Fhandle%3Ffrom_event%3D37208%26upsellids%3D37214%252C37211%252C37210%252C37215&saleschannelid=2&skinid=1&withauthentication=no&signature=ea3ff4e82ba8cd9b4a82f3462b3e3d2cd3859bd7b4c9726bc895ee39be89ae8e"
      }
     ]
    }
