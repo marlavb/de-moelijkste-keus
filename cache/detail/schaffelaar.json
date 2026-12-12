@@ -2,7 +2,7 @@
  "theaterId": "schaffelaar",
  "items": {
   "https://schaffelaartheater.nl/agenda/3js/": {
-   "opgehaaldOp": "2026-12-10T04:25:45.058Z",
+   "opgehaaldOp": "2026-12-12T04:26:44.357Z",
    "data": {
     "titel": "3JS",
     "onder": "20 jaar 3JS",
@@ -621,7 +621,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/buddy-vedder-shelley-bos-al-het-blauw-van-de-hemel/": {
-   "opgehaaldOp": "2026-12-09T04:28:45.352Z",
+   "opgehaaldOp": "2026-12-12T04:26:52.180Z",
    "data": {
     "titel": "Al het blauw van de hemel",
     "onder": "Buddy Vedder & Shelley Bos",
@@ -758,7 +758,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/coming-on-strong/": {
-   "opgehaaldOp": "2026-12-05T04:36:18.840Z",
+   "opgehaaldOp": "2026-12-12T04:26:54.913Z",
    "data": {
     "titel": "Coming on Strong!",
     "onder": "Onze Earring",
@@ -832,7 +832,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/daan-van-der-hoeven/": {
-   "opgehaaldOp": "2026-12-10T04:25:53.031Z",
+   "opgehaaldOp": "2026-12-12T04:26:45.373Z",
    "data": {
     "titel": "Daan van der Hoeven",
     "onder": "Mensenmens",
@@ -903,7 +903,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/dance-floor/": {
-   "opgehaaldOp": "2026-12-05T04:36:19.689Z",
+   "opgehaaldOp": "2026-12-12T04:26:56.185Z",
    "data": {
     "titel": "Dance Floor",
     "onder": "TIME!",
@@ -927,7 +927,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/dance-studio-imove/": {
-   "opgehaaldOp": "2026-12-05T04:36:20.682Z",
+   "opgehaaldOp": "2026-12-12T04:26:57.206Z",
    "data": {
     "titel": "Dance Studio Imove",
     "onder": "Dancing through decades",
@@ -1041,7 +1041,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/de-grote-jaren-80-show/": {
-   "opgehaaldOp": "2026-12-10T04:26:15.048Z",
+   "opgehaaldOp": "2026-12-12T04:26:49.294Z",
    "data": {
     "titel": "De Grote Jaren 80 Show!",
     "onder": "Angela Groothuizen en Erik van der Hoff",
@@ -1184,7 +1184,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/de-notenkraker/": {
-   "opgehaaldOp": "2026-12-10T04:26:17.050Z",
+   "opgehaaldOp": "2026-12-12T04:26:50.367Z",
    "data": {
     "titel": "De Notenkraker",
     "onder": "Charkiv City Ballet",
@@ -1203,7 +1203,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/de-ridder-zonder-billen-3/": {
-   "opgehaaldOp": "2026-12-10T04:26:43.120Z",
+   "opgehaaldOp": "2026-12-12T04:26:51.365Z",
    "data": {
     "titel": "De ridder zonder billen (3+)",
     "onder": null,
@@ -2017,7 +2017,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/jandino/": {
-   "opgehaaldOp": "2026-12-10T04:26:04.056Z",
+   "opgehaaldOp": "2026-12-12T04:26:48.364Z",
    "data": {
     "titel": "Jandino",
     "onder": "De Grote Jubileumshow",
@@ -2390,7 +2390,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/maarten-van-rossem/": {
-   "opgehaaldOp": "2026-12-05T04:36:16.627Z",
+   "opgehaaldOp": "2026-12-12T04:26:53.178Z",
    "data": {
     "titel": "Maarten van Rossem",
     "onder": "Theaterlezing",
@@ -2768,25 +2768,6 @@
     ]
    }
   },
-  "https://schaffelaartheater.nl/agenda/nick-schilder/": {
-   "opgehaaldOp": "2026-11-20T04:39:12.209Z",
-   "data": {
-    "titel": "Nick Schilder",
-    "onder": "The Singer Songwriter Show",
-    "genres": [
-     "muziek"
-    ],
-    "zaal": "BDUmedia Grote Zaal",
-    "prijs": "Normaal € 38,50",
-    "rijen": [
-     {
-      "datum": "vr. 20-11-2026 | 20:00 - 22:20",
-      "knop": "Laatste kaarten",
-      "href": "https://apps.ticketmatic.com/widgets/schaffelaartheater/addtickets?l=NL&returnurl=https%3a%2f%2fschaffelaartheater.nl%2fagenda%2f&skinid=1&event=12150&flow=basketwithcheckout&reservemoretickets=yes&saleschannelid=2&extraevents=&edit=yes&oncompletion=orderdetail&accesskey=4a7d51a228f1d9cdda0cf251&signature=4dfe4d7fcaf039359f56a0b3cee59c4ca999ce24642d3a99cc6e920e0b04f494"
-     }
-    ]
-   }
-  },
   "https://schaffelaartheater.nl/agenda/niels-geusebroek/": {
    "opgehaaldOp": "2026-12-10T04:26:30.026Z",
    "data": {
@@ -3153,7 +3134,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/peter-pannekoek/": {
-   "opgehaaldOp": "2026-12-11T04:26:52.612Z",
+   "opgehaaldOp": "2026-12-12T04:26:40.220Z",
    "data": {
     "titel": "Peter Pannekoek",
     "onder": "Demonen (Try-Out)",
@@ -3230,25 +3211,6 @@
     ]
    }
   },
-  "https://schaffelaartheater.nl/agenda/pink-floyd-project/": {
-   "opgehaaldOp": "2026-11-20T04:38:31.656Z",
-   "data": {
-    "titel": "Pink Floyd Project",
-    "onder": "The Wall",
-    "genres": [
-     "muziek"
-    ],
-    "zaal": "BDUmedia Grote Zaal",
-    "prijs": "Normaal € 38,50",
-    "rijen": [
-     {
-      "datum": "za. 21-11-2026 | 20:00 - 22:05",
-      "knop": "Laatste kaarten",
-      "href": "https://apps.ticketmatic.com/widgets/schaffelaartheater/addtickets?l=NL&returnurl=https%3a%2f%2fschaffelaartheater.nl%2fagenda%2f&skinid=1&event=12154&flow=basketwithcheckout&reservemoretickets=yes&saleschannelid=2&extraevents=&edit=yes&oncompletion=orderdetail&accesskey=4a7d51a228f1d9cdda0cf251&signature=8aeada00c5f924b3476ecf0e935eae876c860a1ee8cfeb7c9f2b3c18de2cfce5"
-     }
-    ]
-   }
-  },
   "https://schaffelaartheater.nl/agenda/pip-utton/": {
    "opgehaaldOp": "2026-12-09T04:28:51.741Z",
    "data": {
@@ -3288,7 +3250,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/quinn-en-aaron/": {
-   "opgehaaldOp": "2026-12-10T04:26:01.035Z",
+   "opgehaaldOp": "2026-12-12T04:26:46.431Z",
    "data": {
     "titel": "Quinn en Aaron",
     "onder": "Shorts De Theatershow",
@@ -3307,7 +3269,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/rabokidsclub-bios-2/": {
-   "opgehaaldOp": "2026-12-11T04:26:51.770Z",
+   "opgehaaldOp": "2026-12-12T04:26:42.170Z",
    "data": {
     "titel": "Rabokidsclub - bios",
     "onder": "Paw Patrol De Dinofilm",
@@ -3345,7 +3307,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/rhythm-of-the-dance/": {
-   "opgehaaldOp": "2026-12-05T04:36:21.828Z",
+   "opgehaaldOp": "2026-12-12T04:26:58.414Z",
    "data": {
     "titel": "Rhythm of the Dance",
     "onder": "The Christmas Show",
@@ -3467,7 +3429,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/roel-jos-maalderink-verplaatst/": {
-   "opgehaaldOp": "2026-12-05T04:36:17.685Z",
+   "opgehaaldOp": "2026-12-12T04:26:54.323Z",
    "data": {
     "titel": "Roel & Jos Maalderink - Verplaatst",
     "onder": null,
@@ -3489,7 +3451,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/roel-jos-maalderink/": {
-   "opgehaaldOp": "2026-12-11T04:26:53.832Z",
+   "opgehaaldOp": "2026-12-12T04:26:43.450Z",
    "data": {
     "titel": "Roel & Jos Maalderink",
     "onder": "Verbroedering",
@@ -3539,25 +3501,6 @@
       "datum": "wo. 09-12-2026 | 20:00 - 21:25",
       "knop": "Wachtlijst",
       "href": "https://apps.ticketmatic.com/widgets/schaffelaartheater/addtickets?l=NL&returnurl=https%3a%2f%2fschaffelaartheater.nl%2fagenda%2f&skinid=1&event=12168&flow=basketwithcheckout&reservemoretickets=yes&saleschannelid=2&extraevents=&edit=yes&oncompletion=orderdetail&accesskey=4a7d51a228f1d9cdda0cf251&signature=fb02e6cf9161122cabd99518c221489892718d09c2290b1a292cdca271318b98"
-     }
-    ]
-   }
-  },
-  "https://schaffelaartheater.nl/agenda/ruud-smulders/": {
-   "opgehaaldOp": "2026-11-20T04:39:13.614Z",
-   "data": {
-    "titel": "Ruud Smulders",
-    "onder": "RÜDSICHTSLOS",
-    "genres": [
-     "cabaret"
-    ],
-    "zaal": "Kleine Zaal",
-    "prijs": "Normaal € 24,00 Kleine Zaal-kaart € 0,00",
-    "rijen": [
-     {
-      "datum": "vr. 20-11-2026 | 20:15 - 21:55",
-      "knop": "Laatste kaarten",
-      "href": "https://apps.ticketmatic.com/widgets/schaffelaartheater/addtickets?l=NL&returnurl=https%3a%2f%2fschaffelaartheater.nl%2fagenda%2f&skinid=1&event=12152&flow=basketwithcheckout&reservemoretickets=yes&saleschannelid=2&extraevents=&edit=yes&oncompletion=orderdetail&accesskey=4a7d51a228f1d9cdda0cf251&signature=f38dafdd08d8648ad8ef99e9ea3be1b6a650cda53460305247eecbf86adf97e9"
      }
     ]
    }
@@ -4201,7 +4144,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/toneelgroep-wik/": {
-   "opgehaaldOp": "2026-12-10T04:26:03.068Z",
+   "opgehaaldOp": "2026-12-12T04:26:47.421Z",
    "data": {
     "titel": "Toneelgroep WIK",
     "onder": null,
@@ -4242,13 +4185,13 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/top-2000-songs-stories-2e-editie/": {
-   "opgehaaldOp": "2026-12-09T04:28:50.869Z",
+   "opgehaaldOp": "2026-12-12T04:26:41.257Z",
    "data": {
     "titel": "Top 2000 | Songs & Stories - 2e editie",
     "onder": "NGK De Ontmoeting Voorthuizen/Barneveld",
     "genres": [],
     "zaal": "BDUmedia Grote Zaal",
-    "prijs": "Normaal € 5,00",
+    "prijs": "Normaal € 0,00",
     "rijen": [
      {
       "datum": "za. 02-01-2027 | 19:30",

@@ -26,7 +26,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/agnes-obel": {
-   "opgehaaldOp": "2026-12-05T04:06:25.994Z",
+   "opgehaaldOp": "2026-12-12T04:03:21.293Z",
    "data": {
     "naam": "Agnes Obel",
     "events": [
@@ -58,7 +58,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/ashton-brothers": {
-   "opgehaaldOp": "2026-12-05T04:06:21.988Z",
+   "opgehaaldOp": "2026-12-12T04:03:16.280Z",
    "data": {
     "naam": "Ashton Brothers",
     "events": [
@@ -106,7 +106,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/bianca-del-rio-2027": {
-   "opgehaaldOp": "2026-12-05T04:06:22.990Z",
+   "opgehaaldOp": "2026-12-12T04:03:17.277Z",
    "data": {
     "naam": "Bianca Del Rio",
     "events": [
@@ -122,7 +122,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/billy-ocean-2027": {
-   "opgehaaldOp": "2026-12-05T04:06:26.995Z",
+   "opgehaaldOp": "2026-12-12T04:03:22.290Z",
    "data": {
     "naam": "Billy Ocean",
     "events": [
@@ -138,7 +138,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/blancowhite": {
-   "opgehaaldOp": "2026-12-05T04:06:20.983Z",
+   "opgehaaldOp": "2026-12-12T04:03:15.275Z",
    "data": {
     "naam": "Blanco White",
     "events": [
@@ -170,7 +170,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/brabo-leone": {
-   "opgehaaldOp": "2026-12-05T04:06:27.992Z",
+   "opgehaaldOp": "2026-12-12T04:03:23.289Z",
    "data": {
     "naam": "Brabo Leone",
     "events": [
@@ -282,7 +282,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/de-proefkeuken-en-de-wc-van-tijd": {
-   "opgehaaldOp": "2026-12-05T04:06:19.993Z",
+   "opgehaaldOp": "2026-12-12T04:03:14.285Z",
    "data": {
     "naam": "Proefkeuken",
     "events": [
@@ -338,7 +338,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/een-groter-verhaal": {
-   "opgehaaldOp": "2026-12-11T04:03:27.675Z",
+   "opgehaaldOp": "2026-12-12T04:03:20.281Z",
    "data": {
     "naam": "Een groter verhaal",
     "events": [
@@ -426,7 +426,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/evita": {
-   "opgehaaldOp": "2026-12-05T04:06:18.015Z",
+   "opgehaaldOp": "2026-12-12T04:03:12.285Z",
    "data": {
     "naam": "Evita",
     "events": [
@@ -1065,30 +1065,6 @@
     ]
    }
   },
-  "https://carre.nl/api/render/voorstelling/jochem-myjer-net-alsof": {
-   "opgehaaldOp": "2026-11-20T04:05:16.026Z",
-   "data": {
-    "naam": "Jochem Myjer",
-    "events": [
-     {
-      "id": "36569",
-      "start": "2026-11-21T20:00:00+01:00",
-      "salesStatus": "on_sale",
-      "statusID": "last_chance",
-      "soort": "Voorstelling",
-      "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=36569&flow=return&oncompletion=return&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Forders.carre.nl%2Fhandle%3Ffrom_event%3D36569%26upsellids%3D36637%252C36617%252C36607%252C36627&saleschannelid=2&skinid=1&withauthentication=no&signature=d11603ed8c2ff10edf60cd079dee9d6d8b0b68a0fe109950466a9dc81f1b5bc9"
-     },
-     {
-      "id": "36570",
-      "start": "2026-11-22T19:00:00+01:00",
-      "salesStatus": "on_sale",
-      "statusID": "waiting_list",
-      "soort": "Voorstelling",
-      "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=36570&flow=return&oncompletion=return&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Forders.carre.nl%2Fhandle%3Ffrom_event%3D36570%26upsellids%3D36641%252C36639%252C36638%252C36640&saleschannelid=2&skinid=1&withauthentication=no&signature=00996b9ddee4462ec4075623f57da4ea9577003f09c341379ab20865118a72d4"
-     }
-    ]
-   }
-  },
   "https://carre.nl/api/render/voorstelling/joe-jackson-2026": {
    "opgehaaldOp": "2026-11-30T04:06:03.359Z",
    "data": {
@@ -1554,7 +1530,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/rayen-panday": {
-   "opgehaaldOp": "2026-12-05T04:06:24.987Z",
+   "opgehaaldOp": "2026-12-12T04:03:19.281Z",
    "data": {
     "naam": "Rayen Panday",
     "events": [
@@ -1570,7 +1546,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/rhythm-flow-ish": {
-   "opgehaaldOp": "2026-12-05T04:06:23.987Z",
+   "opgehaaldOp": "2026-12-12T04:03:18.280Z",
    "data": {
     "naam": "ISH - Rhythm & Flow",
     "events": [
@@ -1634,7 +1610,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/ruth-jacott": {
-   "opgehaaldOp": "2026-12-05T04:06:19.001Z",
+   "opgehaaldOp": "2026-12-12T04:03:13.279Z",
    "data": {
     "naam": "Ruth Jacott",
     "events": [
@@ -1642,7 +1618,7 @@
       "id": "36265",
       "start": "2027-02-10T20:00:00+01:00",
       "salesStatus": "on_sale",
-      "statusID": "last_chance",
+      "statusID": "waiting_list",
       "soort": "Voorstelling",
       "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=36265&flow=return&oncompletion=return&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Forders.carre.nl%2Fhandle%3Ffrom_event%3D36265%26upsellids%3D36267%252C36266&saleschannelid=2&skinid=1&withauthentication=no&signature=272afaabc6043c37516f8514815634019dccb76b2dc66a3527802da19a6c2f25"
      }
@@ -1906,7 +1882,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/wereldkerstcircus-2627": {
-   "opgehaaldOp": "2026-12-11T04:03:13.938Z",
+   "opgehaaldOp": "2026-12-12T04:03:11.537Z",
    "data": {
     "naam": "Wereldkerstcircus",
     "events": [
@@ -1986,7 +1962,7 @@
       "id": "35777",
       "start": "2026-12-20T20:00:00+01:00",
       "salesStatus": "on_sale",
-      "statusID": "last_chance",
+      "statusID": "waiting_list",
       "soort": "Voorstelling",
       "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=35777&flow=return&oncompletion=return&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Forders.carre.nl%2Fhandle%3Ffrom_event%3D35777%26upsellids%3D35994%252C35970%252C36090%252C35982&saleschannelid=2&skinid=1&withauthentication=no&signature=e007ff1c25f832f626c5720c04b4f07b8c81fb6edffe8dcb1a86877762b2a874"
      },
@@ -2010,7 +1986,7 @@
       "id": "35803",
       "start": "2026-12-22T12:00:00+01:00",
       "salesStatus": "on_sale",
-      "statusID": "last_chance",
+      "statusID": "waiting_list",
       "soort": "Voorstelling",
       "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=35803&flow=return&oncompletion=return&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Forders.carre.nl%2Fhandle%3Ffrom_event%3D35803%26upsellids%3D36023%252C36038&saleschannelid=2&skinid=1&withauthentication=no&signature=74bf00c79a6cc1ffe6d3a7e2292d12c42c06faf6306e5b43d6163f42bf1943e4"
      },
@@ -2050,7 +2026,7 @@
       "id": "35780",
       "start": "2026-12-23T20:00:00+01:00",
       "salesStatus": "on_sale",
-      "statusID": "last_chance",
+      "statusID": "waiting_list",
       "soort": "Voorstelling",
       "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=35780&flow=return&oncompletion=return&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Forders.carre.nl%2Fhandle%3Ffrom_event%3D35780%26upsellids%3D35996%252C35972%252C36092%252C35984&saleschannelid=2&skinid=1&withauthentication=no&signature=3957f0c481a69c855517a96188d6dc86f82af5ba24a29a4a867baef3fca4f6b0"
      },
