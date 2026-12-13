@@ -47,33 +47,6 @@
     ]
    }
   },
-  "https://www.mimik.nl/agenda/a-little-gray-wolf-will-come-met-qa-met-regisseur-zhanna-agalakova": {
-   "opgehaaldOp": "2026-11-21T04:41:21.979Z",
-   "data": {
-    "categorie": "Met Q&A",
-    "kop": "A Little Gray Wolf Will Come (met Q&A met regisseur Zhanna Agalakova)",
-    "onder": "Zhanna Agalakova",
-    "eersteStart": "2026-11-28T00:00:00.0000000",
-    "speeldata": [
-     {
-      "datum": "2026-11-28",
-      "tijd": null,
-      "zaal": null,
-      "prijs": null,
-      "knop": null,
-      "href": null
-     },
-     {
-      "datum": "2026-11-28",
-      "tijd": "19:00",
-      "zaal": "Filmzaal 4",
-      "prijs": "€ 13,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10389102"
-     }
-    ]
-   }
-  },
   "https://www.mimik.nl/agenda/a-talent-for-murder": {
    "opgehaaldOp": "2026-12-05T04:39:18.885Z",
    "data": {
@@ -423,7 +396,7 @@
    }
   },
   "https://www.mimik.nl/agenda/circus-treurdier-die-bloemkool": {
-   "opgehaaldOp": "2026-12-06T04:38:22.961Z",
+   "opgehaaldOp": "2026-12-13T04:28:13.268Z",
    "data": {
     "categorie": "Muziektheater",
     "kop": "Circus Treurdier",
@@ -499,7 +472,7 @@
    }
   },
   "https://www.mimik.nl/agenda/collectief-plankton-de-mens": {
-   "opgehaaldOp": "2026-12-06T04:38:29.085Z",
+   "opgehaaldOp": "2026-12-13T04:28:18.123Z",
    "data": {
     "categorie": "Fysiek theater",
     "kop": "Collectief Plankton",
@@ -1765,7 +1738,7 @@
    }
   },
   "https://www.mimik.nl/agenda/firma-mes": {
-   "opgehaaldOp": "2026-12-12T04:29:38.175Z",
+   "opgehaaldOp": "2026-12-13T04:28:06.002Z",
    "data": {
     "categorie": "Theater",
     "kop": "Firma Mes",
@@ -1892,7 +1865,7 @@
    }
   },
   "https://www.mimik.nl/agenda/freek-de-jonge": {
-   "opgehaaldOp": "2026-12-06T04:38:31.838Z",
+   "opgehaaldOp": "2026-12-13T04:28:21.109Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Freek de Jonge",
@@ -1904,8 +1877,8 @@
       "tijd": "20:00",
       "zaal": "Theaterzaal",
       "prijs": "€ 26,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10350469"
+      "knop": "Uitverkocht",
+      "href": null
      }
     ]
    }
@@ -1930,7 +1903,7 @@
    }
   },
   "https://www.mimik.nl/agenda/gershwin-bonevacia": {
-   "opgehaaldOp": "2026-12-06T04:38:27.003Z",
+   "opgehaaldOp": "2026-12-13T04:28:16.370Z",
    "data": {
     "categorie": "Muziektheater",
     "kop": "Gershwin Bonevacia",
@@ -2065,25 +2038,6 @@
       "prijs": null,
       "knop": null,
       "href": null
-     }
-    ]
-   }
-  },
-  "https://www.mimik.nl/agenda/izaline-calister-rum-and-coca-cola": {
-   "opgehaaldOp": "2026-11-21T04:41:16.922Z",
-   "data": {
-    "categorie": "Theaterconcert",
-    "kop": "Izaline Calister",
-    "onder": "Rum and Coca Cola - Het vergeten front in De West",
-    "eersteStart": "2026-11-21T20:00:00.0000000",
-    "speeldata": [
-     {
-      "datum": "2026-11-21",
-      "tijd": "20:00",
-      "zaal": "Theaterzaal",
-      "prijs": "€ 23,50",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10350387"
      }
     ]
    }
@@ -2644,7 +2598,7 @@
    }
   },
   "https://www.mimik.nl/agenda/millennium-jazz-orchestra-januari-27": {
-   "opgehaaldOp": "2026-12-06T04:38:24.006Z",
+   "opgehaaldOp": "2026-12-13T04:28:14.279Z",
    "data": {
     "categorie": "Theaterconcert",
     "kop": "Millennium Jazz Orchestra | januari",
@@ -2861,7 +2815,7 @@
    }
   },
   "https://www.mimik.nl/agenda/nazanin-taheri-george-tobal-producties": {
-   "opgehaaldOp": "2026-12-06T04:38:20.839Z",
+   "opgehaaldOp": "2026-12-13T04:28:11.347Z",
    "data": {
     "categorie": "Theater",
     "kop": "Nazanin Taheri & George Tobal Producties",
@@ -2961,7 +2915,7 @@
    }
   },
   "https://www.mimik.nl/agenda/oscar-smit": {
-   "opgehaaldOp": "2026-12-12T04:29:40.145Z",
+   "opgehaaldOp": "2026-12-13T04:28:08.131Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Oscar Smit",
@@ -3018,7 +2972,7 @@
    }
   },
   "https://www.mimik.nl/agenda/patsy-kroonenberg": {
-   "opgehaaldOp": "2026-12-06T04:38:27.953Z",
+   "opgehaaldOp": "2026-12-13T04:28:17.098Z",
    "data": {
     "categorie": "Theater",
     "kop": "Patsy Kroonenberg",
@@ -3088,7 +3042,7 @@
    }
   },
   "https://www.mimik.nl/agenda/peter-heerschop": {
-   "opgehaaldOp": "2026-12-12T04:29:39.222Z",
+   "opgehaaldOp": "2026-12-13T04:28:07.112Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Peter Heerschop",
@@ -3107,7 +3061,7 @@
    }
   },
   "https://www.mimik.nl/agenda/pieter-verelst": {
-   "opgehaaldOp": "2026-12-06T04:38:30.929Z",
+   "opgehaaldOp": "2026-12-13T04:28:20.456Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Pieter Verelst",
@@ -3788,7 +3742,7 @@
    }
   },
   "https://www.mimik.nl/agenda/sezgin-gulec-nieuw-programma": {
-   "opgehaaldOp": "2026-12-06T04:38:30.058Z",
+   "opgehaaldOp": "2026-12-13T04:28:19.333Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Sezgin Gülec",
@@ -4041,7 +3995,7 @@
    }
   },
   "https://www.mimik.nl/agenda/tent-van-het-oosten-maart": {
-   "opgehaaldOp": "2026-12-06T04:38:24.977Z",
+   "opgehaaldOp": "2026-12-13T04:28:15.252Z",
    "data": {
     "categorie": "Theaterconcert",
     "kop": "Tent van het Oosten | maart",
@@ -4384,7 +4338,7 @@
    }
   },
   "https://www.mimik.nl/agenda/theatergroep-aluin-moeder-aarde": {
-   "opgehaaldOp": "2026-12-06T04:38:21.979Z",
+   "opgehaaldOp": "2026-12-13T04:28:12.009Z",
    "data": {
     "categorie": "Theater",
     "kop": "Theatergroep Aluin",
@@ -4498,7 +4452,7 @@
    }
   },
   "https://www.mimik.nl/agenda/van-wyck": {
-   "opgehaaldOp": "2026-12-12T04:29:41.203Z",
+   "opgehaaldOp": "2026-12-13T04:28:09.024Z",
    "data": {
     "categorie": "Theaterconcert",
     "kop": "Van Wyck",
@@ -4555,7 +4509,7 @@
    }
   },
   "https://www.mimik.nl/agenda/via-rudolphi-producties-belangelozen": {
-   "opgehaaldOp": "2026-12-06T04:38:19.977Z",
+   "opgehaaldOp": "2026-12-13T04:28:10.321Z",
    "data": {
     "categorie": "Theater",
     "kop": "Via Rudolphi Producties",

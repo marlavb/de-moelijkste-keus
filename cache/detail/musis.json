@@ -29,7 +29,7 @@
    }
   },
   "https://www.musisenstadstheater.nl/nl/agenda/Chanson-2": {
-   "opgehaaldOp": "2026-12-06T04:36:39.134Z",
+   "opgehaaldOp": "2026-12-13T04:26:28.321Z",
    "data": {
     "plek": "Musis, Parkzaal",
     "ticket": "https://www.eventim.nl/noapp/event/21513615?affiliate=XM3&referer_info=musis",
@@ -38,7 +38,7 @@
    }
   },
   "https://www.musisenstadstheater.nl/nl/agenda/Fever": {
-   "opgehaaldOp": "2026-12-06T04:36:11.123Z",
+   "opgehaaldOp": "2026-12-13T04:26:00.386Z",
    "data": {
     "plek": "Musis, Muzenzaal",
     "ticket": "https://feverup.com/m/646485",
@@ -83,7 +83,7 @@
    }
   },
   "https://www.musisenstadstheater.nl/nl/agenda/amsterdam-sinfonietta-ish-dance-collective-till-death-do-us-part-or-not": {
-   "opgehaaldOp": "2026-12-06T04:36:18.127Z",
+   "opgehaaldOp": "2026-12-13T04:26:07.380Z",
    "data": {
     "plek": "Musis, Parkzaal",
     "ticket": "https://tix.musisenstadstheater.nl/nl/buyingflow/tickets/55124/115495/",
@@ -119,7 +119,7 @@
    }
   },
   "https://www.musisenstadstheater.nl/nl/agenda/ariane-schluter-silbersee-amor-matador": {
-   "opgehaaldOp": "2026-12-06T04:36:16.129Z",
+   "opgehaaldOp": "2026-12-13T04:26:05.323Z",
    "data": {
     "plek": "Musis, Parkzaal",
     "ticket": "https://tix.musisenstadstheater.nl/nl/buyingflow/tickets/55591/116261/",
@@ -137,7 +137,7 @@
    }
   },
   "https://www.musisenstadstheater.nl/nl/agenda/artez-dansopleiding-dance-artist-presents-2027": {
-   "opgehaaldOp": "2026-12-06T04:36:34.131Z",
+   "opgehaaldOp": "2026-12-13T04:26:23.330Z",
    "data": {
     "plek": "Musis, Parkzaal",
     "ticket": "https://tix.musisenstadstheater.nl/nl/buyingflow/tickets/58116/119731/",
@@ -164,7 +164,7 @@
    }
   },
   "https://www.musisenstadstheater.nl/nl/agenda/bambie-bambie-speelt-bambi": {
-   "opgehaaldOp": "2026-12-06T04:36:29.110Z",
+   "opgehaaldOp": "2026-12-13T04:26:18.328Z",
    "data": {
     "plek": "Musis, Muzenzaal",
     "ticket": "https://tix.musisenstadstheater.nl/nl/buyingflow/tickets/56710/117733/",
@@ -245,7 +245,7 @@
    }
   },
   "https://www.musisenstadstheater.nl/nl/agenda/buddy-vedder-shelley-bos-al-het-blauw-van-de-hemel": {
-   "opgehaaldOp": "2026-12-06T04:36:41.142Z",
+   "opgehaaldOp": "2026-12-13T04:26:30.348Z",
    "data": {
     "plek": "Musis, Parkzaal",
     "ticket": "https://tix.musisenstadstheater.nl/nl/buyingflow/tickets/61758/125051/",
@@ -407,7 +407,7 @@
    }
   },
   "https://www.musisenstadstheater.nl/nl/agenda/daniel-arends-high-class-bitch": {
-   "opgehaaldOp": "2026-12-06T04:36:24.123Z",
+   "opgehaaldOp": "2026-12-13T04:26:13.318Z",
    "data": {
     "plek": "Musis, Parkzaal",
     "ticket": "",
@@ -461,7 +461,7 @@
    }
   },
   "https://www.musisenstadstheater.nl/nl/agenda/de-zaak-a-joeptube-8": {
-   "opgehaaldOp": "2026-12-06T04:36:25.122Z",
+   "opgehaaldOp": "2026-12-13T04:26:14.326Z",
    "data": {
     "plek": "Musis, Muzenzaal",
     "ticket": "https://tix.musisenstadstheater.nl/nl/buyingflow/tickets/56704/117728/",
@@ -515,7 +515,7 @@
    }
   },
   "https://www.musisenstadstheater.nl/nl/agenda/dutch-eagles-life-in-the-fast-lane": {
-   "opgehaaldOp": "2026-12-06T04:36:13.117Z",
+   "opgehaaldOp": "2026-12-13T04:26:02.393Z",
    "data": {
     "plek": "Musis, Parkzaal",
     "ticket": "https://www.ticketmaster.nl/event/618022894?brand=nl_musis",
@@ -551,7 +551,7 @@
    }
   },
   "https://www.musisenstadstheater.nl/nl/agenda/ennio-morricone-master-of-film-music": {
-   "opgehaaldOp": "2026-12-06T04:36:12.125Z",
+   "opgehaaldOp": "2026-12-13T04:26:01.385Z",
    "data": {
     "plek": "Musis, Parkzaal",
     "ticket": "https://www.eventim.nl/noapp/event/21716875?affiliate=XM3&referer_info=musis",
@@ -560,7 +560,7 @@
    }
   },
   "https://www.musisenstadstheater.nl/nl/agenda/erkan-ogur-en-ismail-hakki-demircioglu": {
-   "opgehaaldOp": "2026-12-06T04:36:09.123Z",
+   "opgehaaldOp": "2026-12-13T04:25:58.317Z",
    "data": {
     "plek": "Musis, Muzenzaal",
     "ticket": "https://www.ticketmaster.nl/event/2069312917?brand=nl_musis",
@@ -574,15 +574,6 @@
     "plek": "Musis, Parkzaal",
     "ticket": "",
     "knop": "Uitverkocht",
-    "notitie": null
-   }
-  },
-  "https://www.musisenstadstheater.nl/nl/agenda/eusebius-icoon-2-faust": {
-   "opgehaaldOp": "2026-11-21T04:38:57.887Z",
-   "data": {
-    "plek": "Eusebiuskerk, Externe locatie",
-    "ticket": "https://tix.musisenstadstheater.nl/nl/buyingflow/tickets/55638/116319/",
-    "knop": "Tickets",
     "notitie": null
    }
   },
@@ -641,7 +632,7 @@
    }
   },
   "https://www.musisenstadstheater.nl/nl/agenda/eusebius-zondagmiddagconcert-nr-3-26-27": {
-   "opgehaaldOp": "2026-12-06T04:36:38.129Z",
+   "opgehaaldOp": "2026-12-13T04:26:27.332Z",
    "data": {
     "plek": "Eusebiuskerk, Externe locatie",
     "ticket": "https://tix.musisenstadstheater.nl/nl/buyingflow/tickets/55636/116317/",
@@ -758,7 +749,7 @@
    }
   },
   "https://www.musisenstadstheater.nl/nl/agenda/het-uur-van-de-waarheid": {
-   "opgehaaldOp": "2026-12-06T04:36:31.126Z",
+   "opgehaaldOp": "2026-12-13T04:26:20.336Z",
    "data": {
     "plek": "Musis, Parkzaal",
     "ticket": "https://tix.musisenstadstheater.nl/nl/buyingflow/tickets/56794/117862/",
@@ -803,7 +794,7 @@
    }
   },
   "https://www.musisenstadstheater.nl/nl/agenda/horizon-quartet-lunchconcert-music-beyond-the-borders": {
-   "opgehaaldOp": "2026-12-06T04:36:10.118Z",
+   "opgehaaldOp": "2026-12-13T04:25:59.316Z",
    "data": {
     "plek": "Musis, Muzenzaal",
     "ticket": "https://tix.musisenstadstheater.nl/nl/buyingflow/tickets/55371/115919/",
@@ -812,7 +803,7 @@
    }
   },
   "https://www.musisenstadstheater.nl/nl/agenda/hugo-de-groot-de-musical": {
-   "opgehaaldOp": "2026-12-06T04:36:32.131Z",
+   "opgehaaldOp": "2026-12-13T04:26:21.338Z",
    "data": {
     "plek": "Musis, Parkzaal",
     "ticket": "https://tix.musisenstadstheater.nl/nl/buyingflow/tickets/56620/117631/",
@@ -830,7 +821,7 @@
    }
   },
   "https://www.musisenstadstheater.nl/nl/agenda/huub-van-der-lubbe-en-jan-robijns": {
-   "opgehaaldOp": "2026-12-06T04:36:30.135Z",
+   "opgehaaldOp": "2026-12-13T04:26:19.317Z",
    "data": {
     "plek": "Musis, Muzenzaal",
     "ticket": "https://www.ticketmaster.nl/event/1895127549?brand=nl_musis",
@@ -902,7 +893,7 @@
    }
   },
   "https://www.musisenstadstheater.nl/nl/agenda/jelka-van-houten-en-sanne-wallis-de-vries-lift": {
-   "opgehaaldOp": "2026-12-06T04:36:15.123Z",
+   "opgehaaldOp": "2026-12-13T04:26:04.574Z",
    "data": {
     "plek": "Musis, Parkzaal",
     "ticket": "https://tix.musisenstadstheater.nl/nl/buyingflow/tickets/56595/117602/",
@@ -947,7 +938,7 @@
    }
   },
   "https://www.musisenstadstheater.nl/nl/agenda/joep-van-deudekom-rob-urgert-de-verbinders": {
-   "opgehaaldOp": "2026-12-06T04:36:33.145Z",
+   "opgehaaldOp": "2026-12-13T04:26:22.328Z",
    "data": {
     "plek": "Musis, Parkzaal",
     "ticket": "https://tix.musisenstadstheater.nl/nl/buyingflow/tickets/56795/117863/",
@@ -1091,7 +1082,7 @@
    }
   },
   "https://www.musisenstadstheater.nl/nl/agenda/lions-benefiet-concert-voor-bio-manege-kids": {
-   "opgehaaldOp": "2026-12-06T04:36:20.834Z",
+   "opgehaaldOp": "2026-12-13T04:26:09.973Z",
    "data": {
     "plek": "Musis, Muzenzaal",
     "ticket": "https://customerview.nl/quickticket/lionsbenefietconcert/Lions_Home.aspx",
@@ -1136,7 +1127,7 @@
    }
   },
   "https://www.musisenstadstheater.nl/nl/agenda/manou-gallo-lucas-van-merwijk": {
-   "opgehaaldOp": "2026-12-06T04:36:21.131Z",
+   "opgehaaldOp": "2026-12-13T04:26:10.388Z",
    "data": {
     "plek": "Musis, Muzenzaal",
     "ticket": "https://www.ticketmaster.nl/event/1703926485?brand=nl_musis",
@@ -1190,7 +1181,7 @@
    }
   },
   "https://www.musisenstadstheater.nl/nl/agenda/matzer-theaterproducties-maria-magdalena": {
-   "opgehaaldOp": "2026-12-06T04:36:28.127Z",
+   "opgehaaldOp": "2026-12-13T04:26:17.325Z",
    "data": {
     "plek": "Musis, Muzenzaal",
     "ticket": "https://tix.musisenstadstheater.nl/nl/buyingflow/tickets/56719/117741/",
@@ -1226,7 +1217,7 @@
    }
   },
   "https://www.musisenstadstheater.nl/nl/agenda/maya-fridman-the-architecture-of-trees": {
-   "opgehaaldOp": "2026-12-06T04:36:17.121Z",
+   "opgehaaldOp": "2026-12-13T04:26:06.392Z",
    "data": {
     "plek": "Musis, Muzenzaal",
     "ticket": "https://tix.musisenstadstheater.nl/nl/buyingflow/tickets/56019/116779/",
@@ -1244,7 +1235,7 @@
    }
   },
   "https://www.musisenstadstheater.nl/nl/agenda/meneer-monster-de-waanzinnige-boomhut-van-78-verdiepingen-6": {
-   "opgehaaldOp": "2026-12-06T04:36:35.123Z",
+   "opgehaaldOp": "2026-12-13T04:26:24.357Z",
    "data": {
     "plek": "Musis, Parkzaal",
     "ticket": "https://tix.musisenstadstheater.nl/nl/buyingflow/tickets/56590/117597/",
@@ -1361,12 +1352,12 @@
    }
   },
   "https://www.musisenstadstheater.nl/nl/agenda/najib-en-roue-alles-is-comedy": {
-   "opgehaaldOp": "2026-12-06T04:36:08.123Z",
+   "opgehaaldOp": "2026-12-13T04:25:57.332Z",
    "data": {
     "plek": "Musis, Parkzaal",
     "ticket": "",
     "knop": "Uitverkocht",
-    "notitie": null
+    "notitie": "Inschrijven voor de wachtlijst is niet meer mogelijk"
    }
   },
   "https://www.musisenstadstheater.nl/nl/agenda/nasrdin-dchar-wat-als": {
@@ -1595,7 +1586,7 @@
    }
   },
   "https://www.musisenstadstheater.nl/nl/agenda/orkest-phion-piece-of-mind": {
-   "opgehaaldOp": "2026-12-06T04:36:14.111Z",
+   "opgehaaldOp": "2026-12-13T04:26:03.386Z",
    "data": {
     "plek": "Musis, Parkzaal",
     "ticket": "https://tix.musisenstadstheater.nl/nl/buyingflow/tickets/56012/116772/",
@@ -1604,7 +1595,7 @@
    }
   },
   "https://www.musisenstadstheater.nl/nl/agenda/orkest-phion-the-planets": {
-   "opgehaaldOp": "2026-12-06T04:36:36.162Z",
+   "opgehaaldOp": "2026-12-13T04:26:25.312Z",
    "data": {
     "plek": "Musis, Parkzaal",
     "ticket": "https://tix.musisenstadstheater.nl/nl/buyingflow/tickets/56015/116775/",
@@ -1667,7 +1658,7 @@
    }
   },
   "https://www.musisenstadstheater.nl/nl/agenda/pip-utton-gb-trump": {
-   "opgehaaldOp": "2026-12-06T04:36:23.126Z",
+   "opgehaaldOp": "2026-12-13T04:26:12.355Z",
    "data": {
     "plek": "Musis, Muzenzaal",
     "ticket": "https://tix.musisenstadstheater.nl/nl/buyingflow/tickets/56405/117246/",
@@ -1721,7 +1712,7 @@
    }
   },
   "https://www.musisenstadstheater.nl/nl/agenda/prjct-amsterdam-stabat-mater": {
-   "opgehaaldOp": "2026-12-06T04:36:22.124Z",
+   "opgehaaldOp": "2026-12-13T04:26:11.347Z",
    "data": {
     "plek": "Musis, Parkzaal",
     "ticket": "https://tix.musisenstadstheater.nl/nl/buyingflow/tickets/55204/115764/",
@@ -1991,7 +1982,7 @@
    }
   },
   "https://www.musisenstadstheater.nl/nl/agenda/the-music-of-simon-garfunkel": {
-   "opgehaaldOp": "2026-12-06T04:36:37.129Z",
+   "opgehaaldOp": "2026-12-13T04:26:26.312Z",
    "data": {
     "plek": "Musis, Parkzaal",
     "ticket": "https://www.eventim.nl/noapp/event/22382496?affiliate=XM3&referer_info=musis",
@@ -2035,15 +2026,6 @@
     "notitie": null
    }
   },
-  "https://www.musisenstadstheater.nl/nl/agenda/theater-oostpool-stik-truckvoorstelling": {
-   "opgehaaldOp": "2026-11-21T04:38:59.200Z",
-   "data": {
-    "plek": "Musis, Theatertruck",
-    "ticket": "",
-    "knop": "Uitverkocht",
-    "notitie": null
-   }
-  },
   "https://www.musisenstadstheater.nl/nl/agenda/theater-sonnevanck-prins-panter-8": {
    "opgehaaldOp": "2026-12-07T04:33:53.958Z",
    "data": {
@@ -2072,7 +2054,7 @@
    }
   },
   "https://www.musisenstadstheater.nl/nl/agenda/theater-utrecht-naomi-velissariou-sexodus": {
-   "opgehaaldOp": "2026-12-06T04:36:40.149Z",
+   "opgehaaldOp": "2026-12-13T04:26:29.334Z",
    "data": {
     "plek": "Musis, Muzenzaal",
     "ticket": "https://tix.musisenstadstheater.nl/nl/buyingflow/tickets/56385/117227/",
@@ -2099,7 +2081,7 @@
    }
   },
   "https://www.musisenstadstheater.nl/nl/agenda/tommy-wieringa-naar-het-front-in-oekraïne": {
-   "opgehaaldOp": "2026-12-06T04:36:19.116Z",
+   "opgehaaldOp": "2026-12-13T04:26:08.330Z",
    "data": {
     "plek": "Musis, Parkzaal",
     "ticket": "https://tix.musisenstadstheater.nl/nl/buyingflow/tickets/59717/121923/",
@@ -2126,7 +2108,7 @@
    }
   },
   "https://www.musisenstadstheater.nl/nl/agenda/ukrain-chamber-opera-la-traviata": {
-   "opgehaaldOp": "2026-12-06T04:36:26.126Z",
+   "opgehaaldOp": "2026-12-13T04:26:15.338Z",
    "data": {
     "plek": "Musis, Parkzaal",
     "ticket": "https://tix.musisenstadstheater.nl/nl/buyingflow/tickets/55757/116691/",
@@ -2162,7 +2144,7 @@
    }
   },
   "https://www.musisenstadstheater.nl/nl/agenda/ward-ward-ann-van-den-broek-facing-transitions": {
-   "opgehaaldOp": "2026-12-06T04:36:27.127Z",
+   "opgehaaldOp": "2026-12-13T04:26:16.321Z",
    "data": {
     "plek": "Musis, Muzenzaal",
     "ticket": "https://tix.musisenstadstheater.nl/nl/buyingflow/tickets/56804/117879/",
