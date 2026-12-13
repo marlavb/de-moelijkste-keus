@@ -12,10 +12,10 @@ Repo: `de-moelijkste-keus`. De blokken tussen `AUTO`-markers hieronder
 worden automatisch bijgewerkt (zie [Automatisch bijgewerkt](#automatisch-bijgewerkt)).
 
 <!-- AUTO:aantallen:start -->
-- Theaters: **81** (53 ok, 13 terugval, 14 gepauzeerd, 1 leeg)
-- Voorstellingen (titel per theater): **5880**
-- Speeldata: **8212**
-- Laatste refresh: **12 december 2026, 05:30** (Amsterdamse tijd)
+- Theaters: **81** (13 terugval, 53 ok, 14 gepauzeerd, 1 leeg)
+- Voorstellingen (titel per theater): **5825**
+- Speeldata: **8131**
+- Laatste refresh: **13 december 2026, 05:28** (Amsterdamse tijd)
 <!-- AUTO:aantallen:end -->
 
 ## Functies
@@ -429,7 +429,7 @@ voorstellingen in de data). De app toont `ja` en `deels` als "Podiumpas",
 | Bijlmer Parktheater | Amsterdam | ja | terugval |
 | CC Amstel | Amsterdam | ja | ok |
 | De Kleine Komedie | Amsterdam | nee | terugval |
-| DeLaMar | Amsterdam | ja | ok |
+| DeLaMar | Amsterdam | ja | terugval |
 | Frascati | Amsterdam | ja | terugval |
 | Koninklijk Theater Carré | Amsterdam | nee | ok |
 | Muziekgebouw aan 't IJ | Amsterdam | ja | terugval |
@@ -479,7 +479,7 @@ voorstellingen in de data). De app toont `ja` en `deels` als "Podiumpas",
 
 | Theater | Stad | Podiumpas | Status |
 |---|---|---|---|
-| Corrosia | Almere | deels | terugval |
+| Corrosia | Almere | ja | terugval |
 | Kunstlinie | Almere | deels | ok |
 
 **Limburg** (9)
@@ -502,7 +502,7 @@ voorstellingen in de data). De app toont `ja` en `deels` als "Podiumpas",
 |---|---|---|---|
 | Theater aan de Parade | 's-Hertogenbosch | deels | ok |
 | Toonzaal Willem Twee | 's-Hertogenbosch | deels | ok |
-| Kattendans | Bergeijk | deels | terugval |
+| Kattendans | Bergeijk | deels | ok |
 | Parktheater Eindhoven | Eindhoven | – | gepauzeerd sinds 2026-10-06 |
 | Het Speelhuis | Helmond | onbekend | ok |
 | De Link | Tilburg | ja | terugval |
