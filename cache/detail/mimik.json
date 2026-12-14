@@ -148,7 +148,7 @@
    }
   },
   "https://www.mimik.nl/agenda/andre-manuel": {
-   "opgehaaldOp": "2026-12-07T04:36:00.456Z",
+   "opgehaaldOp": "2026-12-14T04:29:23.103Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "André Manuel",
@@ -510,7 +510,7 @@
    }
   },
   "https://www.mimik.nl/agenda/dag-van-de-korte-film-2026": {
-   "opgehaaldOp": "2026-12-09T04:31:55.819Z",
+   "opgehaaldOp": "2026-12-14T04:29:14.490Z",
    "data": {
     "categorie": "Special",
     "kop": "Dag van de Korte Film 2026",
@@ -545,7 +545,7 @@
    }
   },
   "https://www.mimik.nl/agenda/dag-van-de-korte-film-kids-2026": {
-   "opgehaaldOp": "2026-12-07T04:36:06.696Z",
+   "opgehaaldOp": "2026-12-14T04:29:15.335Z",
    "data": {
     "categorie": "Special",
     "kop": "Europees kinderprogramma Dag van de Korte Film 2026 (4+)",
@@ -962,33 +962,6 @@
       "prijs": "€ 13,00",
       "knop": "Tickets",
       "href": "https://www.mimik.nl/tickets?programId=10392060"
-     }
-    ]
-   }
-  },
-  "https://www.mimik.nl/agenda/dune-part-two": {
-   "opgehaaldOp": "2026-11-18T04:44:54.864Z",
-   "data": {
-    "categorie": "Film",
-    "kop": "Dune: Part Two",
-    "onder": "LAATSTE WEEK",
-    "eersteStart": "2026-12-12T16:20:00.0000000",
-    "speeldata": [
-     {
-      "datum": "2026-12-12",
-      "tijd": "16:20",
-      "zaal": "Filmzaal 4",
-      "prijs": "€ 13,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10392063"
-     },
-     {
-      "datum": "2026-12-13",
-      "tijd": "20:10",
-      "zaal": "Filmzaal 4",
-      "prijs": "€ 13,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10392062"
      }
     ]
    }
@@ -1738,7 +1711,7 @@
    }
   },
   "https://www.mimik.nl/agenda/firma-mes": {
-   "opgehaaldOp": "2026-12-13T04:28:06.002Z",
+   "opgehaaldOp": "2026-12-14T04:29:09.890Z",
    "data": {
     "categorie": "Theater",
     "kop": "Firma Mes",
@@ -1922,7 +1895,7 @@
    }
   },
   "https://www.mimik.nl/agenda/groen-en-van-lien": {
-   "opgehaaldOp": "2026-12-07T04:35:56.451Z",
+   "opgehaaldOp": "2026-12-14T04:29:20.115Z",
    "data": {
     "categorie": "Junior",
     "kop": "Groen en van Lien",
@@ -2138,7 +2111,7 @@
    }
   },
   "https://www.mimik.nl/agenda/kees-prins": {
-   "opgehaaldOp": "2026-12-07T04:35:55.420Z",
+   "opgehaaldOp": "2026-12-14T04:29:19.113Z",
    "data": {
     "categorie": "Muziektheater",
     "kop": "Kees Prins",
@@ -2427,7 +2400,7 @@
    }
   },
   "https://www.mimik.nl/agenda/louis-janssens": {
-   "opgehaaldOp": "2026-12-07T04:35:59.525Z",
+   "opgehaaldOp": "2026-12-14T04:29:22.258Z",
    "data": {
     "categorie": "Theater",
     "kop": "Louis Janssens",
@@ -2465,7 +2438,7 @@
    }
   },
   "https://www.mimik.nl/agenda/luuk-weggemans": {
-   "opgehaaldOp": "2026-12-07T04:35:54.457Z",
+   "opgehaaldOp": "2026-12-14T04:29:18.202Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Luuk Weggemans",
@@ -2503,7 +2476,7 @@
    }
   },
   "https://www.mimik.nl/agenda/marie-koet": {
-   "opgehaaldOp": "2026-12-07T04:36:01.450Z",
+   "opgehaaldOp": "2026-12-14T04:29:24.386Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Marie Koet",
@@ -2515,14 +2488,14 @@
       "tijd": "20:00",
       "zaal": "Theaterzaal",
       "prijs": "€ 24,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10350466"
+      "knop": "Uitverkocht",
+      "href": null
      }
     ]
    }
   },
   "https://www.mimik.nl/agenda/martijn-crins-kooiapen": {
-   "opgehaaldOp": "2026-12-07T04:35:57.441Z",
+   "opgehaaldOp": "2026-12-14T04:29:21.119Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Martijn Crins",
@@ -2636,7 +2609,7 @@
    }
   },
   "https://www.mimik.nl/agenda/mime-wave": {
-   "opgehaaldOp": "2026-12-07T04:36:02.530Z",
+   "opgehaaldOp": "2026-12-14T04:29:25.809Z",
    "data": {
     "categorie": "Junior",
     "kop": "Mime Wave",
@@ -2655,7 +2628,7 @@
    }
   },
   "https://www.mimik.nl/agenda/mimik-xs-april": {
-   "opgehaaldOp": "2026-12-07T04:36:03.334Z",
+   "opgehaaldOp": "2026-12-14T04:29:26.786Z",
    "data": {
     "categorie": "Theater",
     "kop": "MIMIK XS | april",
@@ -2915,7 +2888,7 @@
    }
   },
   "https://www.mimik.nl/agenda/oscar-smit": {
-   "opgehaaldOp": "2026-12-13T04:28:08.131Z",
+   "opgehaaldOp": "2026-12-14T04:29:12.284Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Oscar Smit",
@@ -3042,7 +3015,7 @@
    }
   },
   "https://www.mimik.nl/agenda/peter-heerschop": {
-   "opgehaaldOp": "2026-12-13T04:28:07.112Z",
+   "opgehaaldOp": "2026-12-14T04:29:11.102Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Peter Heerschop",
@@ -3666,7 +3639,7 @@
    }
   },
   "https://www.mimik.nl/agenda/sadettin-k-kameleon": {
-   "opgehaaldOp": "2026-12-07T04:35:53.712Z",
+   "opgehaaldOp": "2026-12-14T04:29:17.113Z",
    "data": {
     "categorie": "Theater",
     "kop": "Sadettin K.",
@@ -3812,25 +3785,6 @@
       "prijs": "€ 9,50",
       "knop": "Tickets",
       "href": "https://www.mimik.nl/tickets?programId=10394884"
-     }
-    ]
-   }
-  },
-  "https://www.mimik.nl/agenda/spinoza": {
-   "opgehaaldOp": "2026-11-15T04:42:24.968Z",
-   "data": {
-    "categorie": "Film",
-    "kop": "Spinoza",
-    "onder": "Rudolf van den Berg",
-    "eersteStart": "2026-11-19T00:00:00.0000000",
-    "speeldata": [
-     {
-      "datum": "2026-11-19",
-      "tijd": null,
-      "zaal": null,
-      "prijs": null,
-      "knop": null,
-      "href": null
      }
     ]
    }
@@ -4071,7 +4025,7 @@
    }
   },
   "https://www.mimik.nl/agenda/the-ambush-party-orchestra": {
-   "opgehaaldOp": "2026-12-07T04:35:52.897Z",
+   "opgehaaldOp": "2026-12-14T04:29:16.103Z",
    "data": {
     "categorie": "Theaterconcert",
     "kop": "The Ambush Party Orchestra",
@@ -4090,7 +4044,7 @@
    }
   },
   "https://www.mimik.nl/agenda/the-big-bike-film-night-2026": {
-   "opgehaaldOp": "2026-12-07T04:36:04.820Z",
+   "opgehaaldOp": "2026-12-14T04:29:27.516Z",
    "data": {
     "categorie": "Te gast",
     "kop": "The Big Bike Film Night",
@@ -4280,25 +4234,6 @@
     ]
    }
   },
-  "https://www.mimik.nl/agenda/theater-kwikstaart-dwars-door-het-beton": {
-   "opgehaaldOp": "2026-11-22T04:39:12.611Z",
-   "data": {
-    "categorie": "Junior",
-    "kop": "Theater Kwikstaart",
-    "onder": "Dwars door het beton! 4+",
-    "eersteStart": "2026-11-22T15:00:00.0000000",
-    "speeldata": [
-     {
-      "datum": "2026-11-22",
-      "tijd": "15:00",
-      "zaal": "Theaterzaal",
-      "prijs": "€ 10,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10350389"
-     }
-    ]
-   }
-  },
   "https://www.mimik.nl/agenda/theater-rotterdam-de-coproducers": {
    "opgehaaldOp": "2026-12-11T04:30:43.887Z",
    "data": {
@@ -4452,7 +4387,7 @@
    }
   },
   "https://www.mimik.nl/agenda/van-wyck": {
-   "opgehaaldOp": "2026-12-13T04:28:09.024Z",
+   "opgehaaldOp": "2026-12-14T04:29:13.325Z",
    "data": {
     "categorie": "Theaterconcert",
     "kop": "Van Wyck",
@@ -4614,20 +4549,20 @@
    }
   },
   "https://www.mimik.nl/agenda/whispers-in-may": {
-   "opgehaaldOp": "2026-11-13T04:43:05.513Z",
+   "opgehaaldOp": "2026-12-14T04:29:28.733Z",
    "data": {
     "categorie": "Film",
     "kop": "Whispers in May",
-    "onder": "Dongnan Chen",
-    "eersteStart": "2026-11-26T00:00:00.0000000",
+    "onder": "LAATSTE WEEK",
+    "eersteStart": "2026-12-16T10:40:00.0000000",
     "speeldata": [
      {
-      "datum": "2026-11-26",
-      "tijd": null,
-      "zaal": null,
-      "prijs": null,
-      "knop": null,
-      "href": null
+      "datum": "2026-12-16",
+      "tijd": "10:40",
+      "zaal": "Filmzaal 4",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10394936"
      }
     ]
    }
