@@ -67,7 +67,7 @@
    }
   },
   "https://www.mimik.nl/agenda/alex-ploeg-2027": {
-   "opgehaaldOp": "2026-12-08T04:28:01.989Z",
+   "opgehaaldOp": "2026-12-15T04:27:50.657Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Alex Ploeg",
@@ -79,8 +79,8 @@
       "tijd": "20:00",
       "zaal": "Theaterzaal",
       "prijs": "€ 23,00",
-      "knop": "Uitverkocht",
-      "href": null
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10350272"
      }
     ]
    }
@@ -510,7 +510,7 @@
    }
   },
   "https://www.mimik.nl/agenda/dag-van-de-korte-film-2026": {
-   "opgehaaldOp": "2026-12-14T04:29:14.490Z",
+   "opgehaaldOp": "2026-12-15T04:27:39.474Z",
    "data": {
     "categorie": "Special",
     "kop": "Dag van de Korte Film 2026",
@@ -545,7 +545,7 @@
    }
   },
   "https://www.mimik.nl/agenda/dag-van-de-korte-film-kids-2026": {
-   "opgehaaldOp": "2026-12-14T04:29:15.335Z",
+   "opgehaaldOp": "2026-12-15T04:27:40.749Z",
    "data": {
     "categorie": "Special",
     "kop": "Europees kinderprogramma Dag van de Korte Film 2026 (4+)",
@@ -729,7 +729,7 @@
    }
   },
   "https://www.mimik.nl/agenda/de-theatertroep-vier-crematies-en-een-scheiding": {
-   "opgehaaldOp": "2026-12-08T04:27:59.987Z",
+   "opgehaaldOp": "2026-12-15T04:27:48.515Z",
    "data": {
     "categorie": "Theater",
     "kop": "De Theatertroep",
@@ -1062,7 +1062,7 @@
    }
   },
   "https://www.mimik.nl/agenda/esther-apituley": {
-   "opgehaaldOp": "2026-12-08T04:27:57.977Z",
+   "opgehaaldOp": "2026-12-15T04:27:46.651Z",
    "data": {
     "categorie": "Muziektheater",
     "kop": "Esther Apituley",
@@ -1711,7 +1711,7 @@
    }
   },
   "https://www.mimik.nl/agenda/firma-mes": {
-   "opgehaaldOp": "2026-12-14T04:29:09.890Z",
+   "opgehaaldOp": "2026-12-15T04:27:35.529Z",
    "data": {
     "categorie": "Theater",
     "kop": "Firma Mes",
@@ -2241,7 +2241,7 @@
    }
   },
   "https://www.mimik.nl/agenda/korzo-breaking-generations": {
-   "opgehaaldOp": "2026-12-08T04:27:57.006Z",
+   "opgehaaldOp": "2026-12-15T04:27:45.484Z",
    "data": {
     "categorie": "Dans",
     "kop": "Korzo",
@@ -2381,7 +2381,7 @@
    }
   },
   "https://www.mimik.nl/agenda/leids-cabaret-festival-2027": {
-   "opgehaaldOp": "2026-12-08T04:27:58.971Z",
+   "opgehaaldOp": "2026-12-15T04:27:47.421Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Leids Cabaret Festival",
@@ -2888,7 +2888,7 @@
    }
   },
   "https://www.mimik.nl/agenda/oscar-smit": {
-   "opgehaaldOp": "2026-12-14T04:29:12.284Z",
+   "opgehaaldOp": "2026-12-15T04:27:37.597Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Oscar Smit",
@@ -2926,7 +2926,7 @@
    }
   },
   "https://www.mimik.nl/agenda/patrick-nederkoorn-nieuw-programma": {
-   "opgehaaldOp": "2026-12-08T04:27:56.025Z",
+   "opgehaaldOp": "2026-12-15T04:27:44.389Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Patrick Nederkoorn",
@@ -3015,7 +3015,7 @@
    }
   },
   "https://www.mimik.nl/agenda/peter-heerschop": {
-   "opgehaaldOp": "2026-12-14T04:29:11.102Z",
+   "opgehaaldOp": "2026-12-15T04:27:36.526Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Peter Heerschop",
@@ -3072,7 +3072,7 @@
    }
   },
   "https://www.mimik.nl/agenda/pyjamaontbijt-de-kerst-van-ernest-en-celestine-6": {
-   "opgehaaldOp": "2026-12-10T04:29:57.101Z",
+   "opgehaaldOp": "2026-12-15T04:27:42.464Z",
    "data": {
     "categorie": "Junior",
     "kop": "Pyjamaontbijt + De kerst van Ernest en Celestine (6+)",
@@ -3099,7 +3099,7 @@
    }
   },
   "https://www.mimik.nl/agenda/pyjamaontbijt-dikkie-dik-3-dikkie-dik-krijgt-bezoek-3": {
-   "opgehaaldOp": "2026-12-11T04:30:58.616Z",
+   "opgehaaldOp": "2026-12-15T04:27:41.387Z",
    "data": {
     "categorie": "Junior",
     "kop": "Pyjamaontbijt + Dikkie Dik 3: Dikkie Dik krijgt bezoek (3+)",
@@ -3677,7 +3677,7 @@
    }
   },
   "https://www.mimik.nl/agenda/schwung": {
-   "opgehaaldOp": "2026-12-08T04:28:02.986Z",
+   "opgehaaldOp": "2026-12-15T04:27:51.750Z",
    "data": {
     "categorie": "Theater",
     "kop": "Schwung",
@@ -3789,6 +3789,33 @@
     ]
    }
   },
+  "https://www.mimik.nl/agenda/spinoza": {
+   "opgehaaldOp": "2026-12-15T04:27:43.575Z",
+   "data": {
+    "categorie": "Film",
+    "kop": "Spinoza",
+    "onder": "Rudolf van den Berg",
+    "eersteStart": "2026-12-17T12:20:00.0000000",
+    "speeldata": [
+     {
+      "datum": "2026-12-17",
+      "tijd": "12:20",
+      "zaal": "Filmzaal 1",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10396091"
+     },
+     {
+      "datum": "2026-12-22",
+      "tijd": "16:50",
+      "zaal": "Theaterzaal",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10396092"
+     }
+    ]
+   }
+  },
   "https://www.mimik.nl/agenda/stand-up": {
    "opgehaaldOp": "2026-11-24T04:48:53.058Z",
    "data": {
@@ -3846,7 +3873,7 @@
    }
   },
   "https://www.mimik.nl/agenda/studio-sibling": {
-   "opgehaaldOp": "2026-12-08T04:28:03.979Z",
+   "opgehaaldOp": "2026-12-15T04:27:52.614Z",
    "data": {
     "categorie": "Muziektheater",
     "kop": "Studio Sibling",
@@ -3930,7 +3957,7 @@
    }
   },
   "https://www.mimik.nl/agenda/tent-van-het-oosten-januari": {
-   "opgehaaldOp": "2026-12-08T04:28:01.083Z",
+   "opgehaaldOp": "2026-12-15T04:27:49.580Z",
    "data": {
     "categorie": "Theaterconcert",
     "kop": "Tent van het Oosten | januari",
@@ -4387,10 +4414,10 @@
    }
   },
   "https://www.mimik.nl/agenda/van-wyck": {
-   "opgehaaldOp": "2026-12-14T04:29:13.325Z",
+   "opgehaaldOp": "2026-12-15T04:27:38.497Z",
    "data": {
     "categorie": "Theaterconcert",
-    "kop": "Van Wyck",
+    "kop": "VanWyck",
     "onder": "Thin Places",
     "eersteStart": "2026-12-19T20:00:00.0000000",
     "speeldata": [
