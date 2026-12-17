@@ -322,7 +322,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/dolf-jansen-schaamteloos": {
-   "opgehaaldOp": "2026-12-10T04:02:49.931Z",
+   "opgehaaldOp": "2026-12-17T04:03:04.438Z",
    "data": {
     "naam": "Dolf Jansen",
     "events": [
@@ -482,7 +482,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/had-ik-maar-nooit-zo-aardig-gedaan": {
-   "opgehaaldOp": "2026-12-10T04:02:52.929Z",
+   "opgehaaldOp": "2026-12-17T04:03:07.444Z",
    "data": {
     "naam": "Daniël Arends - Had ik maar nooit zo aardig gedaan",
     "events": [
@@ -1034,7 +1034,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/jenny-arean": {
-   "opgehaaldOp": "2026-12-10T04:02:50.945Z",
+   "opgehaaldOp": "2026-12-17T04:03:05.443Z",
    "data": {
     "naam": "Jenny Arean",
     "events": [
@@ -1322,7 +1322,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/micky-overman-2027": {
-   "opgehaaldOp": "2026-12-10T04:02:51.928Z",
+   "opgehaaldOp": "2026-12-17T04:03:06.438Z",
    "data": {
     "naam": "Micky Overman",
     "events": [
@@ -1338,7 +1338,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/oh-wonder-2027": {
-   "opgehaaldOp": "2026-12-10T04:02:54.932Z",
+   "opgehaaldOp": "2026-12-17T04:03:09.445Z",
    "data": {
     "naam": "Oh Wonder",
     "events": [
@@ -1818,18 +1818,10 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/wereldkerstcircus-2627": {
-   "opgehaaldOp": "2026-12-16T04:02:57.032Z",
+   "opgehaaldOp": "2026-12-17T04:03:03.771Z",
    "data": {
     "naam": "Wereldkerstcircus",
     "events": [
-     {
-      "id": "35769",
-      "start": "2026-12-16T20:00:00+01:00",
-      "salesStatus": "on_sale",
-      "statusID": "last_chance",
-      "soort": "Voorstelling",
-      "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=35769&flow=return&oncompletion=return&promocode=regulier&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Forders.carre.nl%2Fhandle%3Ffrom_event%3D35769%26upsellids%3D35965%252C35964%252C35963%252C35966&saleschannelid=2&skinid=1&withauthentication=no&signature=2abb3dbe330133782b50d977c67522c799151d23a273862cf9f35dee812f3487"
-     },
      {
       "id": "35798",
       "start": "2026-12-17T16:00:00+01:00",
@@ -2074,7 +2066,7 @@
       "id": "37219",
       "start": "2026-12-28T20:00:00+01:00",
       "salesStatus": "on_sale",
-      "statusID": null,
+      "statusID": "last_chance",
       "soort": "Voorstelling",
       "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=37219&flow=return&oncompletion=return&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Forders.carre.nl%2Fhandle%3Ffrom_event%3D37219%26upsellids%3D37222%252C37220%252C37223%252C37221&saleschannelid=2&skinid=1&withauthentication=no&signature=0e5fc31d878ff487ca1eb431cb5ca77d16219598186c644480e781b91b56c8c1"
      },
@@ -2218,7 +2210,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/yentl-en-de-boer-de-dagen": {
-   "opgehaaldOp": "2026-12-10T04:02:53.937Z",
+   "opgehaaldOp": "2026-12-17T04:03:08.444Z",
    "data": {
     "naam": "Yentl en de Boer - De dagen",
     "events": [

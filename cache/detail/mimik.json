@@ -167,7 +167,7 @@
    }
   },
   "https://www.mimik.nl/agenda/bambie-speelt-bambi": {
-   "opgehaaldOp": "2026-12-10T04:29:52.124Z",
+   "opgehaaldOp": "2026-12-17T04:30:33.204Z",
    "data": {
     "categorie": "Fysiek theater",
     "kop": "Bambie speelt Bambi",
@@ -510,7 +510,7 @@
    }
   },
   "https://www.mimik.nl/agenda/dag-van-de-korte-film-2026": {
-   "opgehaaldOp": "2026-12-16T04:28:49.649Z",
+   "opgehaaldOp": "2026-12-17T04:30:25.127Z",
    "data": {
     "categorie": "Special",
     "kop": "Dag van de Korte Film 2026",
@@ -545,7 +545,7 @@
    }
   },
   "https://www.mimik.nl/agenda/dag-van-de-korte-film-kids-2026": {
-   "opgehaaldOp": "2026-12-16T04:28:50.131Z",
+   "opgehaaldOp": "2026-12-17T04:30:26.259Z",
    "data": {
     "categorie": "Special",
     "kop": "Europees kinderprogramma Dag van de Korte Film 2026 (4+)",
@@ -644,25 +644,6 @@
     ]
    }
   },
-  "https://www.mimik.nl/agenda/de-kerst-van-ernest-celestine": {
-   "opgehaaldOp": "2026-11-25T04:42:42.040Z",
-   "data": {
-    "categorie": "Film, Junior",
-    "kop": "De Kerst van Ernest & Célestine",
-    "onder": "Aurélie Raphaël",
-    "eersteStart": "2026-12-09T00:00:00.0000000",
-    "speeldata": [
-     {
-      "datum": "2026-12-09",
-      "tijd": null,
-      "zaal": null,
-      "prijs": null,
-      "knop": null,
-      "href": null
-     }
-    ]
-   }
-  },
   "https://www.mimik.nl/agenda/de-kerst-van-ernest-celestine-6": {
    "opgehaaldOp": "2026-12-01T04:40:43.458Z",
    "data": {
@@ -686,25 +667,6 @@
       "prijs": "€ 9,00",
       "knop": "Tickets",
       "href": "https://www.mimik.nl/tickets?programId=10393669"
-     }
-    ]
-   }
-  },
-  "https://www.mimik.nl/agenda/de-magische-jungle-5": {
-   "opgehaaldOp": "2026-11-25T04:42:38.027Z",
-   "data": {
-    "categorie": "Film, Junior",
-    "kop": "De Magische Jungle (5+)",
-    "onder": null,
-    "eersteStart": "2026-12-16T00:00:00.0000000",
-    "speeldata": [
-     {
-      "datum": "2026-12-16",
-      "tijd": null,
-      "zaal": null,
-      "prijs": null,
-      "knop": null,
-      "href": null
      }
     ]
    }
@@ -840,7 +802,7 @@
    }
   },
   "https://www.mimik.nl/agenda/dood-paard-tjernobyl": {
-   "opgehaaldOp": "2026-12-10T04:29:48.117Z",
+   "opgehaaldOp": "2026-12-17T04:30:29.106Z",
    "data": {
     "categorie": "Theater",
     "kop": "Dood Paard",
@@ -904,33 +866,6 @@
     ]
    }
   },
-  "https://www.mimik.nl/agenda/dune-part-one": {
-   "opgehaaldOp": "2026-11-25T04:42:37.078Z",
-   "data": {
-    "categorie": "Film",
-    "kop": "Dune: Part One",
-    "onder": "Denis Villeneuve",
-    "eersteStart": "2026-12-12T13:00:00.0000000",
-    "speeldata": [
-     {
-      "datum": "2026-12-12",
-      "tijd": "13:00",
-      "zaal": "Filmzaal 4",
-      "prijs": "€ 13,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10392059"
-     },
-     {
-      "datum": "2026-12-13",
-      "tijd": "15:50",
-      "zaal": "Filmzaal 4",
-      "prijs": "€ 13,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10392058"
-     }
-    ]
-   }
-  },
   "https://www.mimik.nl/agenda/dune-part-three": {
    "opgehaaldOp": "2026-11-27T04:42:57.701Z",
    "data": {
@@ -986,7 +921,7 @@
    }
   },
   "https://www.mimik.nl/agenda/elias-de-bruyne": {
-   "opgehaaldOp": "2026-12-10T04:29:53.112Z",
+   "opgehaaldOp": "2026-12-17T04:30:34.102Z",
    "data": {
     "categorie": "Fysiek theater",
     "kop": "Elias de Bruyne",
@@ -1797,7 +1732,7 @@
    }
   },
   "https://www.mimik.nl/agenda/flip-noorman": {
-   "opgehaaldOp": "2026-12-10T04:29:53.991Z",
+   "opgehaaldOp": "2026-12-17T04:30:35.083Z",
    "data": {
     "categorie": "Theaterconcert",
     "kop": "Flip Noorman",
@@ -1886,7 +1821,7 @@
    }
   },
   "https://www.mimik.nl/agenda/gabbro-in-gabbro-as-we-walk": {
-   "opgehaaldOp": "2026-12-10T04:29:56.103Z",
+   "opgehaaldOp": "2026-12-17T04:30:37.325Z",
    "data": {
     "categorie": "Special",
     "kop": "Gabbro in Gabbro / As We Walk",
@@ -2195,7 +2130,7 @@
    }
   },
   "https://www.mimik.nl/agenda/kim-schuddeboom": {
-   "opgehaaldOp": "2026-12-10T04:29:48.991Z",
+   "opgehaaldOp": "2026-12-17T04:30:30.097Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Kim Schuddeboom",
@@ -2207,8 +2142,8 @@
       "tijd": "20:00",
       "zaal": "Theaterzaal",
       "prijs": "€ 24,00",
-      "knop": "Uitverkocht",
-      "href": null
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10350359"
      }
     ]
    }
@@ -2571,7 +2506,7 @@
    }
   },
   "https://www.mimik.nl/agenda/millennium-jazz-orchestra-april-27": {
-   "opgehaaldOp": "2026-12-10T04:29:50.252Z",
+   "opgehaaldOp": "2026-12-17T04:30:31.097Z",
    "data": {
     "categorie": "Theaterconcert",
     "kop": "Millennium Jazz Orchestra | april",
@@ -2922,7 +2857,7 @@
    }
   },
   "https://www.mimik.nl/agenda/orkaterde-nieuwkomers-dolorosa": {
-   "opgehaaldOp": "2026-12-10T04:29:50.990Z",
+   "opgehaaldOp": "2026-12-17T04:30:32.122Z",
    "data": {
     "categorie": "Muziektheater",
     "kop": "Orkater/De Nieuwkomers",
@@ -2968,7 +2903,7 @@
    }
   },
   "https://www.mimik.nl/agenda/oscar-smit": {
-   "opgehaaldOp": "2026-12-16T04:28:47.118Z",
+   "opgehaaldOp": "2026-12-17T04:30:23.098Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Oscar Smit",
@@ -3111,7 +3046,7 @@
    }
   },
   "https://www.mimik.nl/agenda/peter-heerschop": {
-   "opgehaaldOp": "2026-12-16T04:28:46.148Z",
+   "opgehaaldOp": "2026-12-17T04:30:21.996Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Peter Heerschop",
@@ -3168,7 +3103,7 @@
    }
   },
   "https://www.mimik.nl/agenda/pyjamaontbijt-de-kerst-van-ernest-en-celestine-6": {
-   "opgehaaldOp": "2026-12-16T04:28:52.116Z",
+   "opgehaaldOp": "2026-12-17T04:30:27.978Z",
    "data": {
     "categorie": "Junior",
     "kop": "Pyjamaontbijt + De Kerst van Ernest en Celestine (6+)",
@@ -3195,7 +3130,7 @@
    }
   },
   "https://www.mimik.nl/agenda/pyjamaontbijt-dikkie-dik-3-dikkie-dik-krijgt-bezoek-3": {
-   "opgehaaldOp": "2026-12-16T04:28:51.205Z",
+   "opgehaaldOp": "2026-12-17T04:30:27.094Z",
    "data": {
     "categorie": "Junior",
     "kop": "Pyjamaontbijt + Dikkie Dik 3: Dikkie Dik krijgt bezoek (3+)",
@@ -3940,7 +3875,7 @@
    }
   },
   "https://www.mimik.nl/agenda/studio-figur-dawn-collective": {
-   "opgehaaldOp": "2026-12-10T04:29:55.113Z",
+   "opgehaaldOp": "2026-12-17T04:30:36.117Z",
    "data": {
     "categorie": "Junior",
     "kop": "Studio Figur - Dawn Collective",
@@ -4095,25 +4030,6 @@
       "prijs": "€ 15,50",
       "knop": "Tickets",
       "href": "https://www.mimik.nl/tickets?programId=10350452"
-     }
-    ]
-   }
-  },
-  "https://www.mimik.nl/agenda/tent-van-het-oosten-november": {
-   "opgehaaldOp": "2026-11-25T04:42:32.041Z",
-   "data": {
-    "categorie": "Theaterconcert",
-    "kop": "Tent van het Oosten | november",
-    "onder": "Samaie Trio",
-    "eersteStart": "2026-11-25T20:00:00.0000000",
-    "speeldata": [
-     {
-      "datum": "2026-11-25",
-      "tijd": "20:00",
-      "zaal": "Theaterzaal",
-      "prijs": "€ 15,50",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10350392"
      }
     ]
    }
@@ -4465,7 +4381,7 @@
    }
   },
   "https://www.mimik.nl/agenda/van-wyck": {
-   "opgehaaldOp": "2026-12-16T04:28:48.114Z",
+   "opgehaaldOp": "2026-12-17T04:30:24.085Z",
    "data": {
     "categorie": "Theaterconcert",
     "kop": "VanWyck",
