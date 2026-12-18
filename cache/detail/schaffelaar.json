@@ -21,7 +21,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/4-cellisten-in-concert/": {
-   "opgehaaldOp": "2026-12-11T04:27:08.934Z",
+   "opgehaaldOp": "2026-12-18T04:23:34.448Z",
    "data": {
     "titel": "4 cellisten in concert",
     "onder": "Koffieconcert",
@@ -143,7 +143,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/anansi-de-spin-en-de-gulzige-tijger-3/": {
-   "opgehaaldOp": "2026-12-17T04:27:01.710Z",
+   "opgehaaldOp": "2026-12-18T04:23:24.667Z",
    "data": {
     "titel": "Anansi de Spin en de Gulzige Tijger (3+)",
     "onder": null,
@@ -185,7 +185,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/balletschool-desiree-nillesen/": {
-   "opgehaaldOp": "2026-12-11T04:27:12.888Z",
+   "opgehaaldOp": "2026-12-18T04:23:37.527Z",
    "data": {
     "titel": "Balletschool Désirée Nillesen",
     "onder": "Pinokkio",
@@ -222,28 +222,6 @@
       "datum": "di. 25-05-2027 | 14:30",
       "knop": "Kaarten",
       "href": "https://apps.ticketmatic.com/widgets/schaffelaartheater/addtickets?l=NL&returnurl=https%3a%2f%2fschaffelaartheater.nl%2fagenda%2f&skinid=1&event=12066&flow=basketwithcheckout&reservemoretickets=yes&saleschannelid=2&extraevents=&edit=yes&oncompletion=orderdetail&accesskey=4a7d51a228f1d9cdda0cf251&signature=f0fb593211fe8bfdc6cfa6b85234d18c9080c3b1dd5bef17bc1527c859ab2c75"
-     }
-    ]
-   }
-  },
-  "https://schaffelaartheater.nl/agenda/barnevelds-kamerorkest-1/": {
-   "opgehaaldOp": "2026-11-26T04:37:55.464Z",
-   "data": {
-    "titel": "Barnevelds Kamerorkest",
-    "onder": "Van Alles Wat",
-    "genres": [],
-    "zaal": null,
-    "prijs": null,
-    "rijen": [
-     {
-      "datum": null,
-      "knop": null,
-      "href": null
-     },
-     {
-      "datum": null,
-      "knop": null,
-      "href": null
      }
     ]
    }
@@ -443,25 +421,6 @@
     ]
    }
   },
-  "https://schaffelaartheater.nl/agenda/beperkt-houdbaar/": {
-   "opgehaaldOp": "2026-11-26T04:37:36.593Z",
-   "data": {
-    "titel": "Beperkt Houdbaar",
-    "onder": "De nogal hyperbijzondere Barneveldse Oudejaars-improvisatie-extravaganza 2026",
-    "genres": [
-     "cabaret"
-    ],
-    "zaal": "BDUmedia Grote Zaal",
-    "prijs": "Normaal € 24,50",
-    "rijen": [
-     {
-      "datum": "do. 26-11-2026 | 20:00 - 21:30",
-      "knop": "Kaarten",
-      "href": "https://apps.ticketmatic.com/widgets/schaffelaartheater/addtickets?l=NL&returnurl=https%3a%2f%2fschaffelaartheater.nl%2fagenda%2f&skinid=1&event=12161&flow=basketwithcheckout&reservemoretickets=yes&saleschannelid=2&extraevents=&edit=yes&oncompletion=orderdetail&accesskey=4a7d51a228f1d9cdda0cf251&signature=1dc62ee442f232f6bf3cb9321e5665fda0c6337607c8201b717d9bd803baaf4e"
-     }
-    ]
-   }
-  },
   "https://schaffelaartheater.nl/agenda/berit-companjen/": {
    "opgehaaldOp": "2026-12-17T04:26:49.786Z",
    "data": {
@@ -582,7 +541,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/bokkers/": {
-   "opgehaaldOp": "2026-12-17T04:26:46.655Z",
+   "opgehaaldOp": "2026-12-18T04:23:23.598Z",
    "data": {
     "titel": "Bökkers",
     "onder": "Hier!",
@@ -681,7 +640,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/celine-janssen/": {
-   "opgehaaldOp": "2026-12-17T04:27:30.331Z",
+   "opgehaaldOp": "2026-12-18T04:23:32.422Z",
    "data": {
     "titel": "Céline Janssen",
     "onder": "Opera op reis",
@@ -731,28 +690,6 @@
       "datum": "zo. 18-10-2026 | 14:30 - 16:30",
       "knop": "Kaarten",
       "href": "https://apps.ticketmatic.com/widgets/schaffelaartheater/addtickets?l=NL&returnurl=https%3a%2f%2fschaffelaartheater.nl%2fagenda%2f&skinid=1&event=12029&flow=basketwithcheckout&reservemoretickets=yes&saleschannelid=2&extraevents=&edit=yes&oncompletion=orderdetail&accesskey=4a7d51a228f1d9cdda0cf251&signature=252547fd577b37d12a3bc9aaf46d6e5a84229f967ab6b887e74fd4069c95d07a"
-     }
-    ]
-   }
-  },
-  "https://schaffelaartheater.nl/agenda/child-of-destiny-geannuleerd/": {
-   "opgehaaldOp": "2026-11-26T04:37:54.542Z",
-   "data": {
-    "titel": "Child of Destiny - geannuleerd",
-    "onder": "The Dutch Experience",
-    "genres": [],
-    "zaal": null,
-    "prijs": null,
-    "rijen": [
-     {
-      "datum": null,
-      "knop": null,
-      "href": null
-     },
-     {
-      "datum": null,
-      "knop": null,
-      "href": null
      }
     ]
    }
@@ -951,7 +888,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/dansstudio-caroline/": {
-   "opgehaaldOp": "2026-12-11T04:27:13.838Z",
+   "opgehaaldOp": "2026-12-18T04:23:38.299Z",
    "data": {
     "titel": "Dansstudio Caroline",
     "onder": "Jubileumshow – 5 jaar Dansstudio Caroline",
@@ -973,7 +910,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/david-van-rosmalen/": {
-   "opgehaaldOp": "2026-12-17T04:26:26.537Z",
+   "opgehaaldOp": "2026-12-18T04:23:19.592Z",
    "data": {
     "titel": "David van Rosmalen",
     "onder": "Als ik jou was",
@@ -1111,7 +1048,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/de-magische-sneeuwbol/": {
-   "opgehaaldOp": "2026-12-17T04:27:38.382Z",
+   "opgehaaldOp": "2026-12-18T04:23:14.675Z",
    "data": {
     "titel": "De magische sneeuwbol",
     "onder": "De Harmonie & Balletschool Désirée Nillesen",
@@ -1388,7 +1325,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/doornroosje-de-musical-4/": {
-   "opgehaaldOp": "2026-12-11T04:27:14.858Z",
+   "opgehaaldOp": "2026-12-18T04:23:39.370Z",
    "data": {
     "titel": "Doornroosje De Musical (4+)",
     "onder": "Sita Vermeulen, Natascha Molly e.a.",
@@ -1608,7 +1545,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/floor-bosman/": {
-   "opgehaaldOp": "2026-12-11T04:27:07.806Z",
+   "opgehaaldOp": "2026-12-18T04:23:33.353Z",
    "data": {
     "titel": "Floor Bosman",
     "onder": "Puur Floor",
@@ -1699,7 +1636,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/gewoon-zoals-je-bent-2/": {
-   "opgehaaldOp": "2026-12-17T04:27:27.291Z",
+   "opgehaaldOp": "2026-12-18T04:23:31.759Z",
    "data": {
     "titel": "Gewoon zoals je bent (2+)",
     "onder": null,
@@ -1998,7 +1935,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/jan-beuving/": {
-   "opgehaaldOp": "2026-12-17T04:27:25.517Z",
+   "opgehaaldOp": "2026-12-18T04:23:28.617Z",
    "data": {
     "titel": "Jan Beuving",
     "onder": "Dekpunt",
@@ -2036,7 +1973,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/janne-schra-de-vogels-6/": {
-   "opgehaaldOp": "2026-12-17T04:27:24.607Z",
+   "opgehaaldOp": "2026-12-18T04:23:27.412Z",
    "data": {
     "titel": "Janne Schra & De Vogels (6+)",
     "onder": "Kleuren moeten ook slapen",
@@ -2256,7 +2193,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/klaas-van-der-eerden/": {
-   "opgehaaldOp": "2026-12-17T04:26:34.586Z",
+   "opgehaaldOp": "2026-12-18T04:23:21.604Z",
    "data": {
     "titel": "Klaas van der Eerden",
     "onder": "Imperfect (Try Out)",
@@ -2318,7 +2255,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/leonard-cohen-tribute-band/": {
-   "opgehaaldOp": "2026-12-17T04:27:11.310Z",
+   "opgehaaldOp": "2026-12-18T04:23:25.597Z",
    "data": {
     "titel": "Leonard Cohen Tribute Band",
     "onder": "Tonight will be fine",
@@ -2428,7 +2365,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/marlijn-weerdenburg/": {
-   "opgehaaldOp": "2026-12-17T04:27:23.306Z",
+   "opgehaaldOp": "2026-12-18T04:23:26.589Z",
    "data": {
     "titel": "Marlijn Weerdenburg",
     "onder": "Geworteld",
@@ -2639,7 +2576,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/moeders-of-loeders/": {
-   "opgehaaldOp": "2026-12-17T04:26:23.947Z",
+   "opgehaaldOp": "2026-12-18T04:23:18.463Z",
    "data": {
     "titel": "Moeders of Loeders",
     "onder": "Terug in het theater!",
@@ -2651,7 +2588,7 @@
     "rijen": [
      {
       "datum": "wo. 03-03-2027 | 20:00",
-      "knop": "Verkoop vanaf 17/12: 10u",
+      "knop": "Kaarten",
       "href": "https://apps.ticketmatic.com/widgets/schaffelaartheater/addtickets?l=NL&returnurl=https%3a%2f%2fschaffelaartheater.nl%2fagenda%2f&skinid=1&event=12374&flow=basketwithcheckout&reservemoretickets=yes&saleschannelid=2&extraevents=&edit=yes&oncompletion=orderdetail&accesskey=4a7d51a228f1d9cdda0cf251&signature=fd55aab176ec1e7e0d9fa0447fa9f8978318886afab8a4b44291b9423c4903a5"
      }
     ]
@@ -2689,7 +2626,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/movie-sing-swing/": {
-   "opgehaaldOp": "2026-12-11T04:27:10.808Z",
+   "opgehaaldOp": "2026-12-18T04:23:36.374Z",
    "data": {
     "titel": "Movie Sing & Swing",
     "onder": "Mamma Mia!",
@@ -3173,13 +3110,13 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/peter-pannekoek/": {
-   "opgehaaldOp": "2026-12-17T04:27:32.184Z",
+   "opgehaaldOp": "2026-12-18T04:23:15.444Z",
    "data": {
     "titel": "Peter Pannekoek",
     "onder": "Demonen (Try-Out)",
     "genres": [],
     "zaal": "BDUmedia Grote Zaal",
-    "prijs": "Entree € 29,50 Normaal € 29,50",
+    "prijs": "Normaal € 29,50",
     "rijen": [
      {
       "datum": "do. 15-04-2027 | 20:00",
@@ -3284,7 +3221,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/rabokidsclub-bios-2/": {
-   "opgehaaldOp": "2026-12-17T04:27:18.639Z",
+   "opgehaaldOp": "2026-12-18T04:23:16.440Z",
    "data": {
     "titel": "Rabokidsclub - bios",
     "onder": "Paw Patrol De Dinofilm",
@@ -3466,7 +3403,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/roel-jos-maalderink/": {
-   "opgehaaldOp": "2026-12-17T04:27:31.790Z",
+   "opgehaaldOp": "2026-12-18T04:23:17.465Z",
    "data": {
     "titel": "Roel & Jos Maalderink",
     "onder": "Verbroedering",
@@ -3474,7 +3411,7 @@
      "cabaret"
     ],
     "zaal": "Kleine Zaal",
-    "prijs": "Kleine Zaal-kaart € 0,00 Entree € 23,50",
+    "prijs": "Kleine Zaal-kaart € 0,00",
     "rijen": [
      {
       "datum": "vr. 22-01-2027 | 20:15 - 21:45",
@@ -3648,7 +3585,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/spetterende-vioolmuziek/": {
-   "opgehaaldOp": "2026-12-11T04:27:09.913Z",
+   "opgehaaldOp": "2026-12-18T04:23:35.149Z",
    "data": {
     "titel": "Spetterende vioolmuziek",
     "onder": "Koffieconcert",
@@ -3662,30 +3599,6 @@
       "datum": "di. 09-02-2027 | 10:30",
       "knop": "Dit concert is volgeboekt",
       "href": "https://www.koffieconcerten.nl/concert.php?concert=barneveld-spetterende-vioolmuziek-2027-02-09-1030u"
-     }
-    ]
-   }
-  },
-  "https://schaffelaartheater.nl/agenda/steven-kazan-6/": {
-   "opgehaaldOp": "2026-11-26T04:37:56.549Z",
-   "data": {
-    "titel": "Steven Kazàn (6+)",
-    "onder": "Hoe dan!",
-    "genres": [
-     "familie"
-    ],
-    "zaal": null,
-    "prijs": null,
-    "rijen": [
-     {
-      "datum": null,
-      "knop": null,
-      "href": null
-     },
-     {
-      "datum": null,
-      "knop": null,
-      "href": null
      }
     ]
    }
@@ -3708,40 +3621,6 @@
      },
      {
       "datum": null,
-      "knop": null,
-      "href": null
-     }
-    ]
-   }
-  },
-  "https://schaffelaartheater.nl/agenda/talent-academy-next/": {
-   "opgehaaldOp": "2026-11-26T04:37:48.679Z",
-   "data": {
-    "titel": "Talent Academy NEXT",
-    "onder": "De Carrousel van Hugelwiedes",
-    "genres": [
-     "tegast"
-    ],
-    "zaal": "Kleine Zaal",
-    "prijs": "Normaal € 26,95",
-    "rijen": [
-     {
-      "datum": "za. 08-05-2027 | 13:30",
-      "knop": null,
-      "href": null
-     },
-     {
-      "datum": "za. 08-05-2027 | 19:00",
-      "knop": null,
-      "href": null
-     },
-     {
-      "datum": "zo. 09-05-2027 | 13:30",
-      "knop": null,
-      "href": null
-     },
-     {
-      "datum": "zo. 09-05-2027 | 19:00",
       "knop": null,
       "href": null
      }
@@ -3957,7 +3836,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/the-simon-garfunkel-story/": {
-   "opgehaaldOp": "2026-12-17T04:26:45.636Z",
+   "opgehaaldOp": "2026-12-18T04:23:22.597Z",
    "data": {
     "titel": "The Simon & Garfunkel Story",
     "onder": null,
@@ -4118,7 +3997,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/tis-hier-geen-hotel-3-reprise/": {
-   "opgehaaldOp": "2026-12-17T04:26:33.674Z",
+   "opgehaaldOp": "2026-12-18T04:23:20.590Z",
    "data": {
     "titel": "Tis hier geen hotel 3 (Reprise)",
     "onder": "Hanneke Drenth en Dianne Liesker",
