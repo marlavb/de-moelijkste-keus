@@ -2,7 +2,7 @@
  "theaterId": "schaffelaar",
  "items": {
   "https://schaffelaartheater.nl/agenda/3js/": {
-   "opgehaaldOp": "2026-12-17T04:26:30.484Z",
+   "opgehaaldOp": "2026-12-19T04:23:19.643Z",
    "data": {
     "titel": "3JS",
     "onder": "20 jaar 3JS",
@@ -580,7 +580,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/buddy-vedder-shelley-bos-al-het-blauw-van-de-hemel/": {
-   "opgehaaldOp": "2026-12-17T04:27:33.186Z",
+   "opgehaaldOp": "2026-12-19T04:23:26.574Z",
    "data": {
     "titel": "Al het blauw van de hemel",
     "onder": "Buddy Vedder & Shelley Bos",
@@ -695,7 +695,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/coming-on-strong/": {
-   "opgehaaldOp": "2026-12-12T04:26:54.913Z",
+   "opgehaaldOp": "2026-12-19T04:23:29.751Z",
    "data": {
     "titel": "Coming on Strong!",
     "onder": "Onze Earring",
@@ -769,7 +769,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/daan-van-der-hoeven/": {
-   "opgehaaldOp": "2026-12-17T04:26:35.580Z",
+   "opgehaaldOp": "2026-12-19T04:23:20.651Z",
    "data": {
     "titel": "Daan van der Hoeven",
     "onder": "Mensenmens",
@@ -840,7 +840,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/dance-floor/": {
-   "opgehaaldOp": "2026-12-12T04:26:56.185Z",
+   "opgehaaldOp": "2026-12-19T04:23:30.558Z",
    "data": {
     "titel": "Dance Floor",
     "onder": "TIME!",
@@ -864,7 +864,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/dance-studio-imove/": {
-   "opgehaaldOp": "2026-12-12T04:26:57.206Z",
+   "opgehaaldOp": "2026-12-19T04:23:31.539Z",
    "data": {
     "titel": "Dance Studio Imove",
     "onder": "Dancing through decades",
@@ -978,7 +978,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/de-grote-jaren-80-show/": {
-   "opgehaaldOp": "2026-12-17T04:26:57.689Z",
+   "opgehaaldOp": "2026-12-19T04:23:24.673Z",
    "data": {
     "titel": "De Grote Jaren 80 Show!",
     "onder": "Angela Groothuizen en Erik van der Hoff",
@@ -1140,7 +1140,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/de-ridder-zonder-billen-3/": {
-   "opgehaaldOp": "2026-12-17T04:27:16.865Z",
+   "opgehaaldOp": "2026-12-19T04:23:25.736Z",
    "data": {
     "titel": "De ridder zonder billen (3+)",
     "onder": null,
@@ -1954,7 +1954,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/jandino/": {
-   "opgehaaldOp": "2026-12-17T04:26:41.605Z",
+   "opgehaaldOp": "2026-12-19T04:23:22.677Z",
    "data": {
     "titel": "Jandino",
     "onder": "De Grote Jubileumshow",
@@ -2168,30 +2168,6 @@
     ]
    }
   },
-  "https://schaffelaartheater.nl/agenda/kiki-schippers/": {
-   "opgehaaldOp": "2026-11-27T04:39:15.275Z",
-   "data": {
-    "titel": "Kiki Schippers",
-    "onder": "Praktische bezwaren",
-    "genres": [
-     "cabaret"
-    ],
-    "zaal": null,
-    "prijs": null,
-    "rijen": [
-     {
-      "datum": null,
-      "knop": null,
-      "href": null
-     },
-     {
-      "datum": null,
-      "knop": null,
-      "href": null
-     }
-    ]
-   }
-  },
   "https://schaffelaartheater.nl/agenda/klaas-van-der-eerden/": {
    "opgehaaldOp": "2026-12-18T04:23:21.604Z",
    "data": {
@@ -2327,7 +2303,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/maarten-van-rossem/": {
-   "opgehaaldOp": "2026-12-12T04:26:53.178Z",
+   "opgehaaldOp": "2026-12-19T04:23:27.527Z",
    "data": {
     "titel": "Maarten van Rossem",
     "onder": "Theaterlezing",
@@ -2920,76 +2896,6 @@
     ]
    }
   },
-  "https://schaffelaartheater.nl/agenda/oncosalon-barneveld-informatieavond-kind-en-gezin/": {
-   "opgehaaldOp": "2026-11-27T04:39:11.432Z",
-   "data": {
-    "titel": "OncoSalon Barneveld - informatieavond Kind en Gezin",
-    "onder": "o.l.v. Brigitte Bruin van KASAM",
-    "genres": [
-     "oncosalon"
-    ],
-    "zaal": null,
-    "prijs": null,
-    "rijen": [
-     {
-      "datum": null,
-      "knop": null,
-      "href": null
-     },
-     {
-      "datum": null,
-      "knop": null,
-      "href": null
-     }
-    ]
-   }
-  },
-  "https://schaffelaartheater.nl/agenda/oncosalon-barneveld-informatieavond/": {
-   "opgehaaldOp": "2026-11-27T04:39:13.383Z",
-   "data": {
-    "titel": "OncoSalon Barneveld - informatieavond",
-    "onder": "Terugkeer naar werk: de rol van de Bedrijfsarts Consulent Oncologie (BACO)",
-    "genres": [],
-    "zaal": null,
-    "prijs": null,
-    "rijen": [
-     {
-      "datum": null,
-      "knop": null,
-      "href": null
-     },
-     {
-      "datum": null,
-      "knop": null,
-      "href": null
-     }
-    ]
-   }
-  },
-  "https://schaffelaartheater.nl/agenda/oncosalon-barneveld-look-good-feel-better/": {
-   "opgehaaldOp": "2026-11-27T04:39:17.445Z",
-   "data": {
-    "titel": "OncoSalon Barneveld - Look Good, Feel Better",
-    "onder": "MM Beauty & Sense + Van Beek Bodyfashion",
-    "genres": [
-     "oncosalon"
-    ],
-    "zaal": null,
-    "prijs": null,
-    "rijen": [
-     {
-      "datum": null,
-      "knop": null,
-      "href": null
-     },
-     {
-      "datum": null,
-      "knop": null,
-      "href": null
-     }
-    ]
-   }
-  },
   "https://schaffelaartheater.nl/agenda/ondernemers-event-gemeente-barneveld-2026/": {
    "opgehaaldOp": "2026-11-18T04:41:31.966Z",
    "data": {
@@ -3110,13 +3016,13 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/peter-pannekoek/": {
-   "opgehaaldOp": "2026-12-18T04:23:15.444Z",
+   "opgehaaldOp": "2026-12-19T04:23:16.640Z",
    "data": {
     "titel": "Peter Pannekoek",
     "onder": "Demonen (Try-Out)",
     "genres": [],
     "zaal": "BDUmedia Grote Zaal",
-    "prijs": "Normaal € 29,50",
+    "prijs": "Entree € 29,50 Normaal € 29,50",
     "rijen": [
      {
       "datum": "do. 15-04-2027 | 20:00",
@@ -3202,7 +3108,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/quinn-en-aaron/": {
-   "opgehaaldOp": "2026-12-17T04:26:42.585Z",
+   "opgehaaldOp": "2026-12-19T04:23:23.678Z",
    "data": {
     "titel": "Quinn en Aaron",
     "onder": "Shorts De Theatershow",
@@ -3221,7 +3127,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/rabokidsclub-bios-2/": {
-   "opgehaaldOp": "2026-12-18T04:23:16.440Z",
+   "opgehaaldOp": "2026-12-19T04:23:17.531Z",
    "data": {
     "titel": "Rabokidsclub - bios",
     "onder": "Paw Patrol De Dinofilm",
@@ -3259,7 +3165,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/rhythm-of-the-dance/": {
-   "opgehaaldOp": "2026-12-12T04:26:58.414Z",
+   "opgehaaldOp": "2026-12-19T04:23:32.655Z",
    "data": {
     "titel": "Rhythm of the Dance",
     "onder": "The Christmas Show",
@@ -3381,7 +3287,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/roel-jos-maalderink-verplaatst/": {
-   "opgehaaldOp": "2026-12-12T04:26:54.323Z",
+   "opgehaaldOp": "2026-12-19T04:23:28.600Z",
    "data": {
     "titel": "Roel & Jos Maalderink - Verplaatst",
     "onder": null,
@@ -3403,7 +3309,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/roel-jos-maalderink/": {
-   "opgehaaldOp": "2026-12-18T04:23:17.465Z",
+   "opgehaaldOp": "2026-12-19T04:23:18.592Z",
    "data": {
     "titel": "Roel & Jos Maalderink",
     "onder": "Verbroedering",
@@ -3411,7 +3317,7 @@
      "cabaret"
     ],
     "zaal": "Kleine Zaal",
-    "prijs": "Kleine Zaal-kaart € 0,00",
+    "prijs": "Kleine Zaal-kaart € 0,00 Entree € 23,50",
     "rijen": [
      {
       "datum": "vr. 22-01-2027 | 20:15 - 21:45",
@@ -4016,7 +3922,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/toneelgroep-wik/": {
-   "opgehaaldOp": "2026-12-17T04:26:40.713Z",
+   "opgehaaldOp": "2026-12-19T04:23:21.730Z",
    "data": {
     "titel": "Toneelgroep WIK",
     "onder": null,
