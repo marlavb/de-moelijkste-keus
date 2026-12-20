@@ -120,28 +120,6 @@
     ]
    }
   },
-  "https://schaffelaartheater.nl/agenda/aletta-smits/": {
-   "opgehaaldOp": "2026-11-28T04:37:33.885Z",
-   "data": {
-    "titel": "Aletta Smits",
-    "onder": "Het puberbrein – een handleiding",
-    "genres": [],
-    "zaal": null,
-    "prijs": null,
-    "rijen": [
-     {
-      "datum": null,
-      "knop": null,
-      "href": null
-     },
-     {
-      "datum": null,
-      "knop": null,
-      "href": null
-     }
-    ]
-   }
-  },
   "https://schaffelaartheater.nl/agenda/anansi-de-spin-en-de-gulzige-tijger-3/": {
    "opgehaaldOp": "2026-12-18T04:23:24.667Z",
    "data": {
@@ -259,7 +237,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/bart/": {
-   "opgehaaldOp": "2026-12-17T04:26:39.590Z",
+   "opgehaaldOp": "2026-12-20T04:24:11.259Z",
    "data": {
     "titel": "Bart",
     "onder": "Ontsteking",
@@ -278,7 +256,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/bastiaan-ragas/": {
-   "opgehaaldOp": "2026-12-17T04:27:04.756Z",
+   "opgehaaldOp": "2026-12-20T04:24:17.792Z",
    "data": {
     "titel": "Bastiaan Ragas",
     "onder": "Jezus, Waarom?",
@@ -522,7 +500,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/boeing-boeing/": {
-   "opgehaaldOp": "2026-12-17T04:26:31.520Z",
+   "opgehaaldOp": "2026-12-20T04:24:10.298Z",
    "data": {
     "titel": "Boeing Boeing",
     "onder": "Loiza Lamers, Rian Gerritsen e.a.",
@@ -948,35 +926,6 @@
     ]
    }
   },
-  "https://schaffelaartheater.nl/agenda/de-grote-dino-show-2/": {
-   "opgehaaldOp": "2026-11-28T04:37:35.917Z",
-   "data": {
-    "titel": "De Grote Dino Show (2+)",
-    "onder": null,
-    "genres": [
-     "familie"
-    ],
-    "zaal": null,
-    "prijs": null,
-    "rijen": [
-     {
-      "datum": null,
-      "knop": null,
-      "href": null
-     },
-     {
-      "datum": null,
-      "knop": null,
-      "href": null
-     },
-     {
-      "datum": null,
-      "knop": null,
-      "href": null
-     }
-    ]
-   }
-  },
   "https://schaffelaartheater.nl/agenda/de-grote-jaren-80-show/": {
    "opgehaaldOp": "2026-12-19T04:23:24.673Z",
    "data": {
@@ -1165,7 +1114,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/de-verbouwing/": {
-   "opgehaaldOp": "2026-12-17T04:27:05.746Z",
+   "opgehaaldOp": "2026-12-20T04:24:18.762Z",
    "data": {
     "titel": "De Verbouwing",
     "onder": "Isa Hoes en Edwin Jonker",
@@ -1247,7 +1196,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/dikkie-dik-dirk-scheele-2/": {
-   "opgehaaldOp": "2026-12-13T04:25:29.728Z",
+   "opgehaaldOp": "2026-12-20T04:24:28.880Z",
    "data": {
     "titel": "Dikkie Dik & Dirk Scheele (2+)",
     "onder": "Zing, spring, miauw!",
@@ -1784,7 +1733,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/hollywood-meeslepende-filmmuziek/": {
-   "opgehaaldOp": "2026-12-13T04:25:31.554Z",
+   "opgehaaldOp": "2026-12-20T04:24:30.663Z",
    "data": {
     "titel": "Hollywood - Meeslepende filmmuziek",
     "onder": "Koffieconcert",
@@ -2091,7 +2040,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/jul-julia-chaos-in-het-pretpark-2/": {
-   "opgehaaldOp": "2026-12-13T04:25:26.657Z",
+   "opgehaaldOp": "2026-12-20T04:24:25.824Z",
    "data": {
     "titel": "Jul & Julia - Chaos in het pretpark (2+)",
     "onder": "Nationaal Theaterweekend",
@@ -2200,7 +2149,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/kor-hoebe/": {
-   "opgehaaldOp": "2026-12-13T04:25:24.532Z",
+   "opgehaaldOp": "2026-12-20T04:24:24.687Z",
    "data": {
     "titel": "Kor Hoebe",
     "onder": "Korrelatie",
@@ -2212,7 +2161,7 @@
     "rijen": [
      {
       "datum": "di. 14-09-2027 | 20:00",
-      "knop": "Kaarten",
+      "knop": "Laatste kaarten",
       "href": "https://apps.ticketmatic.com/widgets/schaffelaartheater/addtickets?l=NL&returnurl=https%3a%2f%2fschaffelaartheater.nl%2fagenda%2f&skinid=1&event=12368&flow=basketwithcheckout&reservemoretickets=yes&saleschannelid=2&extraevents=&edit=yes&oncompletion=orderdetail&accesskey=4a7d51a228f1d9cdda0cf251&signature=dd61b6caf30ecd7a45fef31fe0565b3a5a56f5eb8282b926ee89e24ea7f4ae2b"
      }
     ]
@@ -2322,7 +2271,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/maartje-en-kine/": {
-   "opgehaaldOp": "2026-12-17T04:27:22.315Z",
+   "opgehaaldOp": "2026-12-20T04:24:20.825Z",
    "data": {
     "titel": "Maartje en Kine",
     "onder": "De Bingo Show",
@@ -2449,7 +2398,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/meezingochtend/": {
-   "opgehaaldOp": "2026-12-13T04:25:23.649Z",
+   "opgehaaldOp": "2026-12-20T04:24:23.795Z",
    "data": {
     "titel": "Meezingochtend",
     "onder": "met Mathilde Keij",
@@ -2492,7 +2441,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/micheline-van-hautem-erwin-van-ligten/": {
-   "opgehaaldOp": "2026-12-17T04:26:59.749Z",
+   "opgehaaldOp": "2026-12-20T04:24:16.839Z",
    "data": {
     "titel": "Micheline van Hautem & Erwin van Ligten",
     "onder": "Guide Micheline - Ma Douce France",
@@ -2583,7 +2532,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/motel-westcoast-20-years/": {
-   "opgehaaldOp": "2026-12-13T04:25:30.536Z",
+   "opgehaaldOp": "2026-12-20T04:24:29.667Z",
    "data": {
     "titel": "Motel Westcoast 20 Years!",
     "onder": "De allergrootste hits van de Amerikaanse Westcoast",
@@ -2625,32 +2574,8 @@
     ]
    }
   },
-  "https://schaffelaartheater.nl/agenda/musicalgroep-rivka/": {
-   "opgehaaldOp": "2026-11-28T04:37:30.028Z",
-   "data": {
-    "titel": "Musicalgroep Rivka",
-    "onder": "Kroongetuigen",
-    "genres": [
-     "vanbarneveldsebodem"
-    ],
-    "zaal": null,
-    "prijs": null,
-    "rijen": [
-     {
-      "datum": null,
-      "knop": null,
-      "href": null
-     },
-     {
-      "datum": null,
-      "knop": null,
-      "href": null
-     }
-    ]
-   }
-  },
   "https://schaffelaartheater.nl/agenda/muziekcafe-triple-switch-coverband/": {
-   "opgehaaldOp": "2026-12-13T04:25:27.519Z",
+   "opgehaaldOp": "2026-12-20T04:24:26.651Z",
    "data": {
     "titel": "Muziekcafé - Triple Switch Coverband",
     "onder": null,
@@ -2682,7 +2607,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/nasrdin-dchar/": {
-   "opgehaaldOp": "2026-12-17T04:26:55.738Z",
+   "opgehaaldOp": "2026-12-20T04:24:14.910Z",
    "data": {
     "titel": "Nasrdin Dchar",
     "onder": "Wat als...",
@@ -2739,30 +2664,6 @@
     ]
    }
   },
-  "https://schaffelaartheater.nl/agenda/nienke-plas/": {
-   "opgehaaldOp": "2026-11-28T04:37:37.969Z",
-   "data": {
-    "titel": "Nienke Plas",
-    "onder": "Medeplichtig",
-    "genres": [
-     "cabaret"
-    ],
-    "zaal": null,
-    "prijs": null,
-    "rijen": [
-     {
-      "datum": null,
-      "knop": null,
-      "href": null
-     },
-     {
-      "datum": null,
-      "knop": null,
-      "href": null
-     }
-    ]
-   }
-  },
   "https://schaffelaartheater.nl/agenda/nieuwjaarsconcert-harmonie/": {
    "opgehaaldOp": "2026-12-17T04:26:54.710Z",
    "data": {
@@ -2784,7 +2685,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/nijntje-op-de-fiets-2/": {
-   "opgehaaldOp": "2026-12-17T04:27:26.867Z",
+   "opgehaaldOp": "2026-12-20T04:24:21.931Z",
    "data": {
     "titel": "Nijntje op de fiets (2+)",
     "onder": null,
@@ -2978,7 +2879,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/passieconcert-erbarme-dich/": {
-   "opgehaaldOp": "2026-12-13T04:25:28.676Z",
+   "opgehaaldOp": "2026-12-20T04:24:27.812Z",
    "data": {
     "titel": "Passieconcert - Erbarme Dich",
     "onder": "Koffieconcert",
@@ -3016,7 +2917,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/peter-pannekoek/": {
-   "opgehaaldOp": "2026-12-19T04:23:16.640Z",
+   "opgehaaldOp": "2026-12-20T04:24:07.277Z",
    "data": {
     "titel": "Peter Pannekoek",
     "onder": "Demonen (Try-Out)",
@@ -3053,7 +2954,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/pieter-jouke/": {
-   "opgehaaldOp": "2026-12-17T04:27:21.306Z",
+   "opgehaaldOp": "2026-12-20T04:24:19.787Z",
    "data": {
     "titel": "Pieter Jouke",
     "onder": "Uit Stilstand",
@@ -3127,7 +3028,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/rabokidsclub-bios-2/": {
-   "opgehaaldOp": "2026-12-19T04:23:17.531Z",
+   "opgehaaldOp": "2026-12-20T04:24:08.125Z",
    "data": {
     "titel": "Rabokidsclub - bios",
     "onder": "Paw Patrol De Dinofilm",
@@ -3146,7 +3047,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/remy-evers/": {
-   "opgehaaldOp": "2026-12-17T04:26:44.153Z",
+   "opgehaaldOp": "2026-12-20T04:24:12.332Z",
    "data": {
     "titel": "Remy Evers",
     "onder": "Graag gedaan",
@@ -3309,7 +3210,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/roel-jos-maalderink/": {
-   "opgehaaldOp": "2026-12-19T04:23:18.592Z",
+   "opgehaaldOp": "2026-12-20T04:24:09.172Z",
    "data": {
     "titel": "Roel & Jos Maalderink",
     "onder": "Verbroedering",
@@ -3317,7 +3218,7 @@
      "cabaret"
     ],
     "zaal": "Kleine Zaal",
-    "prijs": "Kleine Zaal-kaart € 0,00 Entree € 23,50",
+    "prijs": "Entree € 23,50 Kleine Zaal-kaart € 0,00",
     "rijen": [
      {
       "datum": "vr. 22-01-2027 | 20:15 - 21:45",
@@ -3453,7 +3354,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/slapstick/": {
-   "opgehaaldOp": "2026-12-17T04:26:48.621Z",
+   "opgehaaldOp": "2026-12-20T04:24:13.285Z",
    "data": {
     "titel": "Släpstick",
     "onder": "Schërzo",
@@ -3642,7 +3543,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/the-dutch-tenors/": {
-   "opgehaaldOp": "2026-12-17T04:26:58.622Z",
+   "opgehaaldOp": "2026-12-20T04:24:15.792Z",
    "data": {
     "titel": "The Dutch Tenors",
     "onder": "Rise Up",
@@ -3761,7 +3662,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/the-soul-express/": {
-   "opgehaaldOp": "2026-12-17T04:27:34.317Z",
+   "opgehaaldOp": "2026-12-20T04:24:21.970Z",
    "data": {
     "titel": "The Soul Express",
     "onder": "Nationaal Theaterweekend",
@@ -3876,28 +3777,6 @@
       "datum": "za. 07-11-2026 | 20:00 - 21:50",
       "knop": "Externe verkoop",
       "href": "https://www.truetickets.nl/e/20113/tickets"
-     }
-    ]
-   }
-  },
-  "https://schaffelaartheater.nl/agenda/tineke-schouten-2/": {
-   "opgehaaldOp": "2026-11-28T04:37:31.019Z",
-   "data": {
-    "titel": "Tineke Schouten",
-    "onder": "Femme Vitaal (Reprise)",
-    "genres": [],
-    "zaal": null,
-    "prijs": null,
-    "rijen": [
-     {
-      "datum": null,
-      "knop": null,
-      "href": null
-     },
-     {
-      "datum": null,
-      "knop": null,
-      "href": null
      }
     ]
    }
@@ -4044,30 +3923,6 @@
     "zaal": null,
     "prijs": null,
     "rijen": []
-   }
-  },
-  "https://schaffelaartheater.nl/agenda/unicorn-live-en-de-magische-regenboog-2/": {
-   "opgehaaldOp": "2026-11-28T04:37:39.882Z",
-   "data": {
-    "titel": "Unicorn Live en de Magische Regenboog (2+)",
-    "onder": null,
-    "genres": [
-     "familie"
-    ],
-    "zaal": null,
-    "prijs": null,
-    "rijen": [
-     {
-      "datum": null,
-      "knop": null,
-      "href": null
-     },
-     {
-      "datum": null,
-      "knop": null,
-      "href": null
-     }
-    ]
    }
   },
   "https://schaffelaartheater.nl/agenda/valentina-toth/": {

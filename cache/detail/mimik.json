@@ -396,7 +396,7 @@
    }
   },
   "https://www.mimik.nl/agenda/circus-treurdier-die-bloemkool": {
-   "opgehaaldOp": "2026-12-13T04:28:13.268Z",
+   "opgehaaldOp": "2026-12-20T04:27:13.041Z",
    "data": {
     "categorie": "Muziektheater",
     "kop": "Circus Treurdier",
@@ -472,7 +472,7 @@
    }
   },
   "https://www.mimik.nl/agenda/collectief-plankton-de-mens": {
-   "opgehaaldOp": "2026-12-13T04:28:18.123Z",
+   "opgehaaldOp": "2026-12-20T04:27:18.307Z",
    "data": {
     "categorie": "Fysiek theater",
     "kop": "Collectief Plankton",
@@ -510,7 +510,7 @@
    }
   },
   "https://www.mimik.nl/agenda/dag-van-de-korte-film-2026": {
-   "opgehaaldOp": "2026-12-19T04:26:01.246Z",
+   "opgehaaldOp": "2026-12-20T04:27:06.044Z",
    "data": {
     "categorie": "Special",
     "kop": "Dag van de Korte Film 2026",
@@ -545,7 +545,7 @@
    }
   },
   "https://www.mimik.nl/agenda/dag-van-de-korte-film-kids-2026": {
-   "opgehaaldOp": "2026-12-19T04:26:02.256Z",
+   "opgehaaldOp": "2026-12-20T04:27:07.498Z",
    "data": {
     "categorie": "Special",
     "kop": "Europees kinderprogramma Dag van de Korte Film 2026 (4+)",
@@ -1786,7 +1786,7 @@
    }
   },
   "https://www.mimik.nl/agenda/freek-de-jonge": {
-   "opgehaaldOp": "2026-12-13T04:28:21.109Z",
+   "opgehaaldOp": "2026-12-20T04:27:21.368Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Freek de Jonge",
@@ -1824,7 +1824,7 @@
    }
   },
   "https://www.mimik.nl/agenda/gershwin-bonevacia": {
-   "opgehaaldOp": "2026-12-13T04:28:16.370Z",
+   "opgehaaldOp": "2026-12-20T04:27:16.182Z",
    "data": {
     "categorie": "Muziektheater",
     "kop": "Gershwin Bonevacia",
@@ -1836,8 +1836,8 @@
       "tijd": "20:00",
       "zaal": "Theaterzaal",
       "prijs": "€ 19,50",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10350429"
+      "knop": "Geen webverkoop",
+      "href": null
      }
     ]
    }
@@ -2425,7 +2425,7 @@
    }
   },
   "https://www.mimik.nl/agenda/maskermeiden-2026": {
-   "opgehaaldOp": "2026-12-18T04:26:46.436Z",
+   "opgehaaldOp": "2026-12-20T04:27:04.926Z",
    "data": {
     "categorie": "Junior",
     "kop": "Maskermeiden",
@@ -2482,11 +2482,11 @@
    }
   },
   "https://www.mimik.nl/agenda/millennium-jazz-orchestra-januari-27": {
-   "opgehaaldOp": "2026-12-13T04:28:14.279Z",
+   "opgehaaldOp": "2026-12-20T04:27:14.181Z",
    "data": {
     "categorie": "Theaterconcert",
     "kop": "Millennium Jazz Orchestra | januari",
-    "onder": "Januari",
+    "onder": "Suzan Veneman",
     "eersteStart": "2027-01-24T15:00:00.0000000",
     "speeldata": [
      {
@@ -2741,7 +2741,7 @@
    }
   },
   "https://www.mimik.nl/agenda/nazanin-taheri-george-tobal-producties": {
-   "opgehaaldOp": "2026-12-13T04:28:11.347Z",
+   "opgehaaldOp": "2026-12-20T04:27:11.157Z",
    "data": {
     "categorie": "Theater",
     "kop": "Nazanin Taheri & George Tobal Producties",
@@ -2914,7 +2914,7 @@
    }
   },
   "https://www.mimik.nl/agenda/patsy-kroonenberg": {
-   "opgehaaldOp": "2026-12-13T04:28:17.098Z",
+   "opgehaaldOp": "2026-12-20T04:27:17.301Z",
    "data": {
     "categorie": "Theater",
     "kop": "Patsy Kroonenberg",
@@ -3003,7 +3003,7 @@
    }
   },
   "https://www.mimik.nl/agenda/pieter-verelst": {
-   "opgehaaldOp": "2026-12-13T04:28:20.456Z",
+   "opgehaaldOp": "2026-12-20T04:27:20.512Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Pieter Verelst",
@@ -3041,7 +3041,7 @@
    }
   },
   "https://www.mimik.nl/agenda/pyjamaontbijt-de-kerst-van-ernest-en-celestine-6": {
-   "opgehaaldOp": "2026-12-19T04:26:04.144Z",
+   "opgehaaldOp": "2026-12-20T04:27:09.301Z",
    "data": {
     "categorie": "Junior",
     "kop": "Pyjamaontbijt + De Kerst van Ernest en Celestine (6+)",
@@ -3068,7 +3068,7 @@
    }
   },
   "https://www.mimik.nl/agenda/pyjamaontbijt-dikkie-dik-3-dikkie-dik-krijgt-bezoek-3": {
-   "opgehaaldOp": "2026-12-19T04:26:03.262Z",
+   "opgehaaldOp": "2026-12-20T04:27:08.373Z",
    "data": {
     "categorie": "Junior",
     "kop": "Pyjamaontbijt + Dikkie Dik 3: Dikkie Dik krijgt bezoek (3+)",
@@ -3617,7 +3617,7 @@
    }
   },
   "https://www.mimik.nl/agenda/sezgin-gulec-nieuw-programma": {
-   "opgehaaldOp": "2026-12-13T04:28:19.333Z",
+   "opgehaaldOp": "2026-12-20T04:27:19.343Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Sezgin Gülec",
@@ -3868,7 +3868,7 @@
    }
   },
   "https://www.mimik.nl/agenda/tent-van-het-oosten-maart": {
-   "opgehaaldOp": "2026-12-13T04:28:15.252Z",
+   "opgehaaldOp": "2026-12-20T04:27:15.169Z",
    "data": {
     "categorie": "Theaterconcert",
     "kop": "Tent van het Oosten | maart",
@@ -4157,7 +4157,7 @@
    }
   },
   "https://www.mimik.nl/agenda/theatergroep-aluin-moeder-aarde": {
-   "opgehaaldOp": "2026-12-13T04:28:12.009Z",
+   "opgehaaldOp": "2026-12-20T04:27:12.154Z",
    "data": {
     "categorie": "Theater",
     "kop": "Theatergroep Aluin",
@@ -4309,7 +4309,7 @@
    }
   },
   "https://www.mimik.nl/agenda/via-rudolphi-producties-belangelozen": {
-   "opgehaaldOp": "2026-12-13T04:28:10.321Z",
+   "opgehaaldOp": "2026-12-20T04:27:10.138Z",
    "data": {
     "categorie": "Theater",
     "kop": "Via Rudolphi Producties",
@@ -4380,25 +4380,6 @@
       "prijs": "€ 13,00",
       "knop": "Tickets",
       "href": "https://www.mimik.nl/tickets?programId=10394935"
-     }
-    ]
-   }
-  },
-  "https://www.mimik.nl/agenda/werkplaats-walhalla-danielle-deddens": {
-   "opgehaaldOp": "2026-11-28T04:40:22.645Z",
-   "data": {
-    "categorie": "Muziektheater",
-    "kop": "Werkplaats Walhalla & Daniëlle Deddens",
-    "onder": "Hedda Gabber",
-    "eersteStart": "2026-11-28T20:00:00.0000000",
-    "speeldata": [
-     {
-      "datum": "2026-11-28",
-      "tijd": "20:00",
-      "zaal": "Theaterzaal",
-      "prijs": "€ 17,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10350393"
      }
     ]
    }
