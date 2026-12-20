@@ -12,10 +12,10 @@ Repo: `de-moelijkste-keus`. De blokken tussen `AUTO`-markers hieronder
 worden automatisch bijgewerkt (zie [Automatisch bijgewerkt](#automatisch-bijgewerkt)).
 
 <!-- AUTO:aantallen:start -->
-- Theaters: **81** (52 ok, 14 terugval, 14 gepauzeerd, 1 leeg)
-- Voorstellingen (titel per theater): **5643**
-- Speeldata: **7879**
-- Laatste refresh: **19 december 2026, 05:26** (Amsterdamse tijd)
+- Theaters: **81** (14 terugval, 52 ok, 14 gepauzeerd, 1 leeg)
+- Voorstellingen (titel per theater): **5579**
+- Speeldata: **7790**
+- Laatste refresh: **20 december 2026, 05:27** (Amsterdamse tijd)
 <!-- AUTO:aantallen:end -->
 
 ## Functies
@@ -429,12 +429,12 @@ voorstellingen in de data). De app toont `ja` en `deels` als "Podiumpas",
 | Bijlmer Parktheater | Amsterdam | ja | terugval |
 | CC Amstel | Amsterdam | ja | ok |
 | De Kleine Komedie | Amsterdam | nee | terugval |
-| DeLaMar | Amsterdam | ja | ok |
+| DeLaMar | Amsterdam | ja | terugval |
 | Frascati | Amsterdam | ja | terugval |
 | Koninklijk Theater Carré | Amsterdam | nee | ok |
 | Muziekgebouw aan 't IJ | Amsterdam | ja | terugval |
 | Plein Theater | Amsterdam | nee | ok |
-| Podium Mozaïek | Amsterdam | ja | terugval |
+| Podium Mozaïek | Amsterdam | ja | ok |
 | Scala Theater | Amsterdam | ja | ok |
 | Stadsschouwburg Amsterdam | Amsterdam | nee | ok |
 | Theater Bellevue | Amsterdam | ja | terugval |
