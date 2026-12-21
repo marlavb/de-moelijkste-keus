@@ -148,7 +148,7 @@
    }
   },
   "https://www.mimik.nl/agenda/andre-manuel": {
-   "opgehaaldOp": "2026-12-14T04:29:23.103Z",
+   "opgehaaldOp": "2026-12-21T04:26:54.648Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "André Manuel",
@@ -510,21 +510,13 @@
    }
   },
   "https://www.mimik.nl/agenda/dag-van-de-korte-film-2026": {
-   "opgehaaldOp": "2026-12-20T04:27:06.044Z",
+   "opgehaaldOp": "2026-12-21T04:26:43.654Z",
    "data": {
     "categorie": "Special",
     "kop": "Dag van de Korte Film 2026",
     "onder": null,
-    "eersteStart": "2026-12-21T00:00:00.0000000",
+    "eersteStart": "2026-12-21T14:40:00.0000000",
     "speeldata": [
-     {
-      "datum": "2026-12-21",
-      "tijd": null,
-      "zaal": null,
-      "prijs": null,
-      "knop": null,
-      "href": null
-     },
      {
       "datum": "2026-12-21",
       "tijd": "14:40",
@@ -545,21 +537,13 @@
    }
   },
   "https://www.mimik.nl/agenda/dag-van-de-korte-film-kids-2026": {
-   "opgehaaldOp": "2026-12-20T04:27:07.498Z",
+   "opgehaaldOp": "2026-12-21T04:26:44.661Z",
    "data": {
     "categorie": "Special",
     "kop": "Europees kinderprogramma Dag van de Korte Film 2026 (4+)",
     "onder": null,
-    "eersteStart": "2026-12-21T00:00:00.0000000",
+    "eersteStart": "2026-12-21T13:30:00.0000000",
     "speeldata": [
-     {
-      "datum": "2026-12-21",
-      "tijd": null,
-      "zaal": null,
-      "prijs": null,
-      "knop": null,
-      "href": null
-     },
      {
       "datum": "2026-12-21",
       "tijd": "13:30",
@@ -1843,7 +1827,7 @@
    }
   },
   "https://www.mimik.nl/agenda/groen-en-van-lien": {
-   "opgehaaldOp": "2026-12-14T04:29:20.115Z",
+   "opgehaaldOp": "2026-12-21T04:26:51.661Z",
    "data": {
     "categorie": "Junior",
     "kop": "Groen en van Lien",
@@ -2049,7 +2033,7 @@
    }
   },
   "https://www.mimik.nl/agenda/kees-prins": {
-   "opgehaaldOp": "2026-12-14T04:29:19.113Z",
+   "opgehaaldOp": "2026-12-21T04:26:50.656Z",
    "data": {
     "categorie": "Muziektheater",
     "kop": "Kees Prins",
@@ -2311,7 +2295,7 @@
    }
   },
   "https://www.mimik.nl/agenda/louis-janssens": {
-   "opgehaaldOp": "2026-12-14T04:29:22.258Z",
+   "opgehaaldOp": "2026-12-21T04:26:53.806Z",
    "data": {
     "categorie": "Theater",
     "kop": "Louis Janssens",
@@ -2349,7 +2333,7 @@
    }
   },
   "https://www.mimik.nl/agenda/luuk-weggemans": {
-   "opgehaaldOp": "2026-12-14T04:29:18.202Z",
+   "opgehaaldOp": "2026-12-21T04:26:49.672Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Luuk Weggemans",
@@ -2387,7 +2371,7 @@
    }
   },
   "https://www.mimik.nl/agenda/marie-koet": {
-   "opgehaaldOp": "2026-12-14T04:29:24.386Z",
+   "opgehaaldOp": "2026-12-21T04:26:55.659Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Marie Koet",
@@ -2406,7 +2390,7 @@
    }
   },
   "https://www.mimik.nl/agenda/martijn-crins-kooiapen": {
-   "opgehaaldOp": "2026-12-14T04:29:21.119Z",
+   "opgehaaldOp": "2026-12-21T04:26:52.658Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Martijn Crins",
@@ -2425,7 +2409,7 @@
    }
   },
   "https://www.mimik.nl/agenda/maskermeiden-2026": {
-   "opgehaaldOp": "2026-12-20T04:27:04.926Z",
+   "opgehaaldOp": "2026-12-21T04:26:42.570Z",
    "data": {
     "categorie": "Junior",
     "kop": "Maskermeiden",
@@ -2500,27 +2484,8 @@
     ]
    }
   },
-  "https://www.mimik.nl/agenda/millennium-jazz-orchestra-november-26": {
-   "opgehaaldOp": "2026-11-29T04:39:54.136Z",
-   "data": {
-    "categorie": "Theaterconcert",
-    "kop": "Millennium Jazz Orchestra | november",
-    "onder": "Femke Mooren",
-    "eersteStart": "2026-11-29T15:00:00.0000000",
-    "speeldata": [
-     {
-      "datum": "2026-11-29",
-      "tijd": "15:00",
-      "zaal": "Theaterzaal",
-      "prijs": "€ 19,50",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10350394"
-     }
-    ]
-   }
-  },
   "https://www.mimik.nl/agenda/mime-wave": {
-   "opgehaaldOp": "2026-12-14T04:29:25.809Z",
+   "opgehaaldOp": "2026-12-21T04:26:56.799Z",
    "data": {
     "categorie": "Junior",
     "kop": "Mime Wave",
@@ -2539,7 +2504,7 @@
    }
   },
   "https://www.mimik.nl/agenda/mimik-xs-april": {
-   "opgehaaldOp": "2026-12-14T04:29:26.786Z",
+   "opgehaaldOp": "2026-12-21T04:26:57.649Z",
    "data": {
     "categorie": "Theater",
     "kop": "MIMIK XS | april",
@@ -3041,7 +3006,7 @@
    }
   },
   "https://www.mimik.nl/agenda/pyjamaontbijt-de-kerst-van-ernest-en-celestine-6": {
-   "opgehaaldOp": "2026-12-20T04:27:09.301Z",
+   "opgehaaldOp": "2026-12-21T04:26:46.661Z",
    "data": {
     "categorie": "Junior",
     "kop": "Pyjamaontbijt + De Kerst van Ernest en Celestine (6+)",
@@ -3068,7 +3033,7 @@
    }
   },
   "https://www.mimik.nl/agenda/pyjamaontbijt-dikkie-dik-3-dikkie-dik-krijgt-bezoek-3": {
-   "opgehaaldOp": "2026-12-20T04:27:08.373Z",
+   "opgehaaldOp": "2026-12-21T04:26:45.661Z",
    "data": {
     "categorie": "Junior",
     "kop": "Pyjamaontbijt + Dikkie Dik 3: Dikkie Dik krijgt bezoek (3+)",
@@ -3541,7 +3506,7 @@
    }
   },
   "https://www.mimik.nl/agenda/sadettin-k-kameleon": {
-   "opgehaaldOp": "2026-12-14T04:29:17.113Z",
+   "opgehaaldOp": "2026-12-21T04:26:48.805Z",
    "data": {
     "categorie": "Theater",
     "kop": "Sadettin K.",
@@ -3783,33 +3748,6 @@
     ]
    }
   },
-  "https://www.mimik.nl/agenda/sugar-met-qa-amira-duynhouwer": {
-   "opgehaaldOp": "2026-11-29T04:40:11.303Z",
-   "data": {
-    "categorie": "Met Q&A",
-    "kop": "Sugar met Q&A Amira Duynhouwer",
-    "onder": null,
-    "eersteStart": "2026-12-06T00:00:00.0000000",
-    "speeldata": [
-     {
-      "datum": "2026-12-06",
-      "tijd": null,
-      "zaal": null,
-      "prijs": null,
-      "knop": null,
-      "href": null
-     },
-     {
-      "datum": "2026-12-06",
-      "tijd": "15:00",
-      "zaal": "Filmzaal 4",
-      "prijs": "€ 13,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10388865"
-     }
-    ]
-   }
-  },
   "https://www.mimik.nl/agenda/summer-with-monika-digitale-restauratie": {
    "opgehaaldOp": "2026-12-04T04:38:38.382Z",
    "data": {
@@ -3925,7 +3863,7 @@
    }
   },
   "https://www.mimik.nl/agenda/the-ambush-party-orchestra": {
-   "opgehaaldOp": "2026-12-14T04:29:16.103Z",
+   "opgehaaldOp": "2026-12-21T04:26:47.686Z",
    "data": {
     "categorie": "Theaterconcert",
     "kop": "The Ambush Party Orchestra",
