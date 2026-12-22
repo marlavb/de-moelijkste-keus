@@ -185,7 +185,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/bannink-brecht-en-bach/": {
-   "opgehaaldOp": "2026-12-17T04:26:29.515Z",
+   "opgehaaldOp": "2026-12-22T04:22:40.147Z",
    "data": {
     "titel": "Bannink, Brecht en Bach",
     "onder": "Het Kofferbak Collectief",
@@ -217,7 +217,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/barnevelds-shantykoor-het-roer-om/": {
-   "opgehaaldOp": "2026-12-17T04:27:20.734Z",
+   "opgehaaldOp": "2026-12-22T04:22:48.156Z",
    "data": {
     "titel": "Barnevelds Shantykoor Het Roer Om",
     "onder": "Het Roer Om 20 jaar",
@@ -321,7 +321,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/beach-boys-verplaatst/": {
-   "opgehaaldOp": "2026-12-15T04:24:57.295Z",
+   "opgehaaldOp": "2026-12-22T04:22:53.005Z",
    "data": {
     "titel": "Beach Boys - verplaatst!",
     "onder": null,
@@ -381,7 +381,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/bee-gees-by-maincourse/": {
-   "opgehaaldOp": "2026-12-17T04:26:51.764Z",
+   "opgehaaldOp": "2026-12-22T04:22:44.183Z",
    "data": {
     "titel": "Bee Gees by MainCourse",
     "onder": "Fame, Family & Tragedy!",
@@ -400,7 +400,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/berit-companjen/": {
-   "opgehaaldOp": "2026-12-17T04:26:49.786Z",
+   "opgehaaldOp": "2026-12-22T04:22:42.139Z",
    "data": {
     "titel": "Berit Companjen",
     "onder": "Zei ik dat hardop?",
@@ -419,7 +419,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/best-of-ireland/": {
-   "opgehaaldOp": "2026-12-17T04:27:00.674Z",
+   "opgehaaldOp": "2026-12-22T04:22:45.108Z",
    "data": {
     "titel": "Best of Ireland",
     "onder": "De grootste hits uit Ierland!",
@@ -704,7 +704,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/cultuurcafe-met-diana-kostman/": {
-   "opgehaaldOp": "2026-12-15T04:24:54.397Z",
+   "opgehaaldOp": "2026-12-22T04:22:50.149Z",
    "data": {
     "titel": "Cultuurcafe met Diana Kostman",
     "onder": "Pieter Bruegel",
@@ -737,33 +737,6 @@
       "datum": "vr. 08-01-2027 | 20:00",
       "knop": "Laatste kaarten",
       "href": "https://apps.ticketmatic.com/widgets/schaffelaartheater/addtickets?l=NL&returnurl=https%3a%2f%2fschaffelaartheater.nl%2fagenda%2f&skinid=1&event=12195&flow=basketwithcheckout&reservemoretickets=yes&saleschannelid=2&extraevents=&edit=yes&oncompletion=orderdetail&accesskey=4a7d51a228f1d9cdda0cf251&signature=cf78eb5f760b63b0b93e318da1e07d2dcad470bf7cf35bb0570e84e607b7cddc"
-     }
-    ]
-   }
-  },
-  "https://schaffelaartheater.nl/agenda/dance-centre-amersfoort/": {
-   "opgehaaldOp": "2026-11-30T04:36:57.151Z",
-   "data": {
-    "titel": "Dance Centre Amersfoort",
-    "onder": "‘POP ICONS’",
-    "genres": [],
-    "zaal": null,
-    "prijs": null,
-    "rijen": [
-     {
-      "datum": null,
-      "knop": null,
-      "href": null
-     },
-     {
-      "datum": null,
-      "knop": null,
-      "href": null
-     },
-     {
-      "datum": null,
-      "knop": null,
-      "href": null
      }
     ]
    }
@@ -1021,30 +994,6 @@
     ]
    }
   },
-  "https://schaffelaartheater.nl/agenda/de-meute/": {
-   "opgehaaldOp": "2026-11-30T04:36:58.209Z",
-   "data": {
-    "titel": "De Meute",
-    "onder": "We hebben het gezellig",
-    "genres": [
-     "musical"
-    ],
-    "zaal": null,
-    "prijs": null,
-    "rijen": [
-     {
-      "datum": null,
-      "knop": null,
-      "href": null
-     },
-     {
-      "datum": null,
-      "knop": null,
-      "href": null
-     }
-    ]
-   }
-  },
   "https://schaffelaartheater.nl/agenda/de-notenkraker/": {
    "opgehaaldOp": "2026-12-13T04:24:54.634Z",
    "data": {
@@ -1128,7 +1077,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/de-wondertuin-2/": {
-   "opgehaaldOp": "2026-12-17T04:27:06.722Z",
+   "opgehaaldOp": "2026-12-22T04:22:46.148Z",
    "data": {
     "titel": "De Wondertuin (2+)",
     "onder": null,
@@ -1141,7 +1090,7 @@
     "rijen": [
      {
       "datum": "za. 20-03-2027 | 10:00",
-      "knop": "Laatste kaarten",
+      "knop": "Uitverkocht",
       "href": "https://apps.ticketmatic.com/widgets/schaffelaartheater/addtickets?l=NL&returnurl=https%3a%2f%2fschaffelaartheater.nl%2fagenda%2f&skinid=1&event=12126&flow=basketwithcheckout&reservemoretickets=yes&saleschannelid=2&extraevents=&edit=yes&oncompletion=orderdetail&accesskey=4a7d51a228f1d9cdda0cf251&signature=990eac680151aadaaeca917750c78a5fe0d955e5d9ac20db3e960142c95712e3"
      }
     ]
@@ -1949,7 +1898,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/joosen-en-de-jager/": {
-   "opgehaaldOp": "2026-12-17T04:27:13.755Z",
+   "opgehaaldOp": "2026-12-22T04:22:47.146Z",
    "data": {
     "titel": "Joosen en de Jager",
     "onder": "Niks aan het handje",
@@ -1968,7 +1917,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/juf-roos-gaat-op-vakantie-2/": {
-   "opgehaaldOp": "2026-12-17T04:26:32.538Z",
+   "opgehaaldOp": "2026-12-22T04:22:41.206Z",
    "data": {
     "titel": "Juf Roos gaat op vakantie (2+)",
     "onder": null,
@@ -2554,7 +2503,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/nick-guy-legatum/": {
-   "opgehaaldOp": "2026-12-17T04:27:35.843Z",
+   "opgehaaldOp": "2026-12-22T04:22:49.143Z",
    "data": {
     "titel": "Nick & Guy - LEGATUM",
     "onder": "Nationaal Theaterweekend",
@@ -2804,7 +2753,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/peter-pannekoek/": {
-   "opgehaaldOp": "2026-12-21T04:23:52.143Z",
+   "opgehaaldOp": "2026-12-22T04:22:36.975Z",
    "data": {
     "titel": "Peter Pannekoek",
     "onder": "Demonen (Try-Out)",
@@ -2915,7 +2864,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/rabokidsclub-bios-2/": {
-   "opgehaaldOp": "2026-12-21T04:23:53.151Z",
+   "opgehaaldOp": "2026-12-22T04:22:38.967Z",
    "data": {
     "titel": "Rabokidsclub - bios",
     "onder": "Paw Patrol De Dinofilm",
@@ -3039,7 +2988,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/rock4/": {
-   "opgehaaldOp": "2026-12-15T04:24:58.402Z",
+   "opgehaaldOp": "2026-12-22T04:22:54.098Z",
    "data": {
     "titel": "Rock4",
     "onder": "Queen, A Night At The Opera",
@@ -3097,7 +3046,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/roel-jos-maalderink/": {
-   "opgehaaldOp": "2026-12-21T04:23:54.185Z",
+   "opgehaaldOp": "2026-12-22T04:22:38.028Z",
    "data": {
     "titel": "Roel & Jos Maalderink",
     "onder": "Verbroedering",
@@ -3199,6 +3148,25 @@
     "rijen": []
    }
   },
+  "https://schaffelaartheater.nl/agenda/sherlock-holmes-deel-2/": {
+   "opgehaaldOp": "2026-12-22T04:22:36.024Z",
+   "data": {
+    "titel": "Sherlock Holmes deel 2",
+    "onder": null,
+    "genres": [
+     "toneel"
+    ],
+    "zaal": "BDUmedia Grote Zaal",
+    "prijs": "Voorverkoop € 42,75 Normaal € 47,50",
+    "rijen": [
+     {
+      "datum": "za. 18-12-2027 | 20:00",
+      "knop": "Kaarten",
+      "href": "https://apps.ticketmatic.com/widgets/schaffelaartheater/addtickets?l=NL&returnurl=https%3a%2f%2fschaffelaartheater.nl%2fagenda%2f&skinid=1&event=12371&flow=basketwithcheckout&reservemoretickets=yes&saleschannelid=2&extraevents=&edit=yes&oncompletion=orderdetail&accesskey=4a7d51a228f1d9cdda0cf251&signature=b4b609f750d78f6791d6424a5f6242013e52444e80d0de68d04aaef04864cc7b"
+     }
+    ]
+   }
+  },
   "https://schaffelaartheater.nl/agenda/sherlock-holmes/": {
    "opgehaaldOp": "2026-12-17T04:27:19.872Z",
    "data": {
@@ -3297,30 +3265,6 @@
     ]
    }
   },
-  "https://schaffelaartheater.nl/agenda/steyn-de-leeuwe/": {
-   "opgehaaldOp": "2026-11-30T04:37:00.151Z",
-   "data": {
-    "titel": "Steyn de Leeuwe",
-    "onder": "Moonlight Motel",
-    "genres": [
-     "toneel"
-    ],
-    "zaal": null,
-    "prijs": null,
-    "rijen": [
-     {
-      "datum": null,
-      "knop": null,
-      "href": null
-     },
-     {
-      "datum": null,
-      "knop": null,
-      "href": null
-     }
-    ]
-   }
-  },
   "https://schaffelaartheater.nl/agenda/tbs-met-job-knoester/": {
    "opgehaaldOp": "2026-12-17T04:27:40.647Z",
    "data": {
@@ -3353,7 +3297,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/the-cosmic-carnival/": {
-   "opgehaaldOp": "2026-12-15T04:24:55.468Z",
+   "opgehaaldOp": "2026-12-22T04:22:51.144Z",
    "data": {
     "titel": "The Cosmic Carnival",
     "onder": "50 Years of Rumours",
@@ -3387,7 +3331,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/the-dutch-eagles/": {
-   "opgehaaldOp": "2026-12-17T04:26:50.681Z",
+   "opgehaaldOp": "2026-12-22T04:22:43.129Z",
    "data": {
     "titel": "The Dutch Eagles",
     "onder": "Life in the Fast Lane",
@@ -3564,7 +3508,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/thijs-kemperink/": {
-   "opgehaaldOp": "2026-12-15T04:24:56.262Z",
+   "opgehaaldOp": "2026-12-22T04:22:51.980Z",
    "data": {
     "titel": "Thijs Kemperink",
     "onder": "Tot het uiterste gedreven",
