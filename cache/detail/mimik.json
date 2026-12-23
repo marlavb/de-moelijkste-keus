@@ -537,7 +537,7 @@
    }
   },
   "https://www.mimik.nl/agenda/dag-van-de-korte-film-kids-2026": {
-   "opgehaaldOp": "2026-12-22T04:25:17.340Z",
+   "opgehaaldOp": "2026-12-23T04:28:55.567Z",
    "data": {
     "categorie": "Special",
     "kop": "Europees kinderprogramma Dag van de Korte Film 2026 (4+)",
@@ -583,7 +583,7 @@
    }
   },
   "https://www.mimik.nl/agenda/de-dansers": {
-   "opgehaaldOp": "2026-12-16T04:28:57.002Z",
+   "opgehaaldOp": "2026-12-23T04:29:07.020Z",
    "data": {
     "categorie": "Dans",
     "kop": "De Dansers",
@@ -620,6 +620,65 @@
     ]
    }
   },
+  "https://www.mimik.nl/agenda/de-ijssellinie-het-offer-van-het-oosten": {
+   "opgehaaldOp": "2026-12-23T04:29:01.815Z",
+   "data": {
+    "categorie": "Film",
+    "kop": "De IJssellinie: het offer van het Oosten",
+    "onder": "Wouter Rutgers",
+    "eersteStart": "2027-01-25T00:00:00.0000000",
+    "speeldata": [
+     {
+      "datum": "2027-01-25",
+      "tijd": null,
+      "zaal": null,
+      "prijs": null,
+      "knop": null,
+      "href": null
+     },
+     {
+      "datum": "2027-01-25",
+      "tijd": "20:00",
+      "zaal": "Theaterzaal",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10397744"
+     },
+     {
+      "datum": "2027-01-26",
+      "tijd": "19:20",
+      "zaal": "Filmzaal 1",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10397746"
+     },
+     {
+      "datum": "2027-01-27",
+      "tijd": "14:00",
+      "zaal": "Filmzaal 1",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10397748"
+     },
+     {
+      "datum": "2027-01-27",
+      "tijd": "19:20",
+      "zaal": "Filmzaal 1",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10397747"
+     },
+     {
+      "datum": "2027-01-28",
+      "tijd": "19:20",
+      "zaal": "Filmzaal 1",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10397749"
+     }
+    ]
+   }
+  },
   "https://www.mimik.nl/agenda/de-kerst-van-ernest-celestine-6": {
    "opgehaaldOp": "2026-12-01T04:40:43.458Z",
    "data": {
@@ -648,7 +707,7 @@
    }
   },
   "https://www.mimik.nl/agenda/de-ronde-deroo": {
-   "opgehaaldOp": "2026-12-16T04:28:55.327Z",
+   "opgehaaldOp": "2026-12-23T04:29:04.659Z",
    "data": {
     "categorie": "Theater",
     "kop": "De Ronde / Deroo",
@@ -976,7 +1035,7 @@
    }
   },
   "https://www.mimik.nl/agenda/eva-van-manen": {
-   "opgehaaldOp": "2026-12-16T04:28:58.124Z",
+   "opgehaaldOp": "2026-12-23T04:29:07.730Z",
    "data": {
     "categorie": "Theaterconcert",
     "kop": "Eva van Manen",
@@ -1872,25 +1931,6 @@
     ]
    }
   },
-  "https://www.mimik.nl/agenda/ijb-special-extra": {
-   "opgehaaldOp": "2026-12-01T04:40:41.590Z",
-   "data": {
-    "categorie": "Special",
-    "kop": "IJB-Special Extra",
-    "onder": "Watermanagement in de toekomst",
-    "eersteStart": "2026-12-01T15:00:00.0000000",
-    "speeldata": [
-     {
-      "datum": "2026-12-01",
-      "tijd": "15:00",
-      "zaal": "Filmzaal 3",
-      "prijs": "€ 10,00",
-      "knop": "Uitverkocht",
-      "href": null
-     }
-    ]
-   }
-  },
   "https://www.mimik.nl/agenda/incendies-re-release": {
    "opgehaaldOp": "2026-12-02T04:38:28.857Z",
    "data": {
@@ -2044,7 +2084,7 @@
    }
   },
   "https://www.mimik.nl/agenda/kim-karssen-10044665": {
-   "opgehaaldOp": "2026-12-16T04:28:53.121Z",
+   "opgehaaldOp": "2026-12-23T04:29:02.685Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Kim Karssen",
@@ -2163,16 +2203,6 @@
       "href": null
      }
     ]
-   }
-  },
-  "https://www.mimik.nl/agenda/la-grande-arche": {
-   "opgehaaldOp": "2026-12-01T04:40:42.865Z",
-   "data": {
-    "categorie": "Film",
-    "kop": "La Grande Arche",
-    "onder": "LAATSTE WEEK",
-    "eersteStart": "2026-12-08T14:00:00.0000000",
-    "speeldata": []
    }
   },
   "https://www.mimik.nl/agenda/la-la-land-10th-anniversary": {
@@ -2296,6 +2326,25 @@
     ]
    }
   },
+  "https://www.mimik.nl/agenda/les-amants-du-pont-neuf-4k-restoration": {
+   "opgehaaldOp": "2026-12-23T04:28:58.681Z",
+   "data": {
+    "categorie": "Film",
+    "kop": "Les Amants Du Pont-Neuf (4K Restoration)",
+    "onder": "Leos Carax",
+    "eersteStart": "2027-01-21T00:00:00.0000000",
+    "speeldata": [
+     {
+      "datum": "2027-01-21",
+      "tijd": null,
+      "zaal": null,
+      "prijs": null,
+      "knop": null,
+      "href": null
+     }
+    ]
+   }
+  },
   "https://www.mimik.nl/agenda/louis-janssens": {
    "opgehaaldOp": "2026-12-21T04:26:53.806Z",
    "data": {
@@ -2411,7 +2460,7 @@
    }
   },
   "https://www.mimik.nl/agenda/maskermeiden-2026": {
-   "opgehaaldOp": "2026-12-22T04:25:15.287Z",
+   "opgehaaldOp": "2026-12-23T04:28:53.590Z",
    "data": {
     "categorie": "Junior",
     "kop": "Maskermeiden",
@@ -2525,7 +2574,7 @@
    }
   },
   "https://www.mimik.nl/agenda/mimik-xs-februari": {
-   "opgehaaldOp": "2026-12-16T04:28:59.252Z",
+   "opgehaaldOp": "2026-12-23T04:29:08.827Z",
    "data": {
     "categorie": "Theater",
     "kop": "MIMIK XS | februari",
@@ -3037,21 +3086,13 @@
    }
   },
   "https://www.mimik.nl/agenda/pyjamaontbijt-dikkie-dik-3-dikkie-dik-krijgt-bezoek-3": {
-   "opgehaaldOp": "2026-12-22T04:25:18.130Z",
+   "opgehaaldOp": "2026-12-23T04:28:56.675Z",
    "data": {
     "categorie": "Junior",
     "kop": "Pyjamaontbijt + Dikkie Dik 3: Dikkie Dik krijgt bezoek (3+)",
     "onder": null,
-    "eersteStart": "2026-12-22T08:30:00.0000000",
+    "eersteStart": "2026-12-29T08:30:00.0000000",
     "speeldata": [
-     {
-      "datum": "2026-12-22",
-      "tijd": "08:30",
-      "zaal": "Filmzaal 4",
-      "prijs": "€ 17,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10393297"
-     },
      {
       "datum": "2026-12-29",
       "tijd": "08:30",
@@ -3064,7 +3105,7 @@
    }
   },
   "https://www.mimik.nl/agenda/pyjamaontbijt-missie-muizenjacht-6": {
-   "opgehaaldOp": "2026-12-22T04:25:20.459Z",
+   "opgehaaldOp": "2026-12-23T04:28:57.812Z",
    "data": {
     "categorie": "Junior",
     "kop": "Pyjamaontbijt + Missie Muizenjacht (6+)",
@@ -3848,7 +3889,7 @@
    }
   },
   "https://www.mimik.nl/agenda/tg-tiefschnee": {
-   "opgehaaldOp": "2026-12-16T04:28:56.126Z",
+   "opgehaaldOp": "2026-12-23T04:29:05.682Z",
    "data": {
     "categorie": "Theater",
     "kop": "TG Tiefschnee",
@@ -3951,6 +3992,25 @@
     "speeldata": [
      {
       "datum": "2026-12-10",
+      "tijd": null,
+      "zaal": null,
+      "prijs": null,
+      "knop": null,
+      "href": null
+     }
+    ]
+   }
+  },
+  "https://www.mimik.nl/agenda/the-meltdown": {
+   "opgehaaldOp": "2026-12-23T04:29:00.688Z",
+   "data": {
+    "categorie": "Film",
+    "kop": "The Meltdown",
+    "onder": "Manuela Martelli",
+    "eersteStart": "2027-01-14T00:00:00.0000000",
+    "speeldata": [
+     {
+      "datum": "2027-01-14",
       "tijd": null,
       "zaal": null,
       "prijs": null,
@@ -4175,7 +4235,7 @@
    }
   },
   "https://www.mimik.nl/agenda/van-die-mensen": {
-   "opgehaaldOp": "2026-12-16T04:28:54.275Z",
+   "opgehaaldOp": "2026-12-23T04:29:03.684Z",
    "data": {
     "categorie": "Muziektheater",
     "kop": "Van Die Mensen",
@@ -4232,7 +4292,7 @@
    }
   },
   "https://www.mimik.nl/agenda/vers-vuig-2026": {
-   "opgehaaldOp": "2026-12-22T04:25:16.369Z",
+   "opgehaaldOp": "2026-12-23T04:28:54.570Z",
    "data": {
     "categorie": "Woordkunst",
     "kop": "Vers & Vuig",
@@ -4244,8 +4304,8 @@
       "tijd": "20:00",
       "zaal": "Theaterzaal",
       "prijs": "€ 10,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10350447"
+      "knop": "Uitverkocht",
+      "href": null
      }
     ]
    }
@@ -4322,6 +4382,25 @@
       "prijs": "€ 13,00",
       "knop": "Tickets",
       "href": "https://www.mimik.nl/tickets?programId=10394935"
+     }
+    ]
+   }
+  },
+  "https://www.mimik.nl/agenda/werwulf": {
+   "opgehaaldOp": "2026-12-23T04:28:59.801Z",
+   "data": {
+    "categorie": "Film",
+    "kop": "Werwulf",
+    "onder": "Robert Eggers",
+    "eersteStart": "2027-01-07T00:00:00.0000000",
+    "speeldata": [
+     {
+      "datum": "2027-01-07",
+      "tijd": null,
+      "zaal": null,
+      "prijs": null,
+      "knop": null,
+      "href": null
      }
     ]
    }
