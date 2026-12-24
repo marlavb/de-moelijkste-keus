@@ -322,7 +322,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/dolf-jansen-schaamteloos": {
-   "opgehaaldOp": "2026-12-17T04:03:04.438Z",
+   "opgehaaldOp": "2026-12-24T04:03:01.757Z",
    "data": {
     "naam": "Dolf Jansen",
     "events": [
@@ -482,7 +482,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/had-ik-maar-nooit-zo-aardig-gedaan": {
-   "opgehaaldOp": "2026-12-17T04:03:07.444Z",
+   "opgehaaldOp": "2026-12-24T04:03:04.761Z",
    "data": {
     "naam": "Daniël Arends - Had ik maar nooit zo aardig gedaan",
     "events": [
@@ -1034,7 +1034,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/jenny-arean": {
-   "opgehaaldOp": "2026-12-17T04:03:05.443Z",
+   "opgehaaldOp": "2026-12-24T04:03:02.775Z",
    "data": {
     "naam": "Jenny Arean",
     "events": [
@@ -1042,7 +1042,7 @@
       "id": "37060",
       "start": "2027-02-28T15:00:00+01:00",
       "salesStatus": "on_sale",
-      "statusID": "waiting_list",
+      "statusID": "last_chance",
       "soort": "Voorstelling",
       "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=37060&flow=return&oncompletion=return&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Forders.carre.nl%2Fhandle%3Ffrom_event%3D37060%26upsellids%3D37061%252C37062&saleschannelid=2&skinid=1&withauthentication=no&signature=77e67023f95a8645a33317811fcd09a90887addf3b14ee2ca934a6d2f01113e0"
      },
@@ -1298,7 +1298,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/micky-overman-2027": {
-   "opgehaaldOp": "2026-12-17T04:03:06.438Z",
+   "opgehaaldOp": "2026-12-24T04:03:03.755Z",
    "data": {
     "naam": "Micky Overman",
     "events": [
@@ -1314,7 +1314,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/oh-wonder-2027": {
-   "opgehaaldOp": "2026-12-17T04:03:09.445Z",
+   "opgehaaldOp": "2026-12-24T04:03:06.761Z",
    "data": {
     "naam": "Oh Wonder",
     "events": [
@@ -1521,22 +1521,6 @@
     ]
    }
   },
-  "https://carre.nl/api/render/voorstelling/sara-kroos-prikkelarme-kermis": {
-   "opgehaaldOp": "2026-12-02T04:05:50.542Z",
-   "data": {
-    "naam": "Sara Kroos",
-    "events": [
-     {
-      "id": "36253",
-      "start": "2026-12-03T20:00:00+01:00",
-      "salesStatus": "on_sale",
-      "statusID": null,
-      "soort": "Voorstelling",
-      "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=36253&flow=return&oncompletion=return&promocode=regulier&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Forders.carre.nl%2Fhandle%3Ffrom_event%3D36253%26upsellids%3D35868%252C35869%252C35867&saleschannelid=2&skinid=1&withauthentication=no&signature=63e308f25a59b43f3d83fda0ca7e412a840961ab67674ecfeec192c0562923c3"
-     }
-    ]
-   }
-  },
   "https://carre.nl/api/render/voorstelling/severina-2027": {
    "opgehaaldOp": "2026-12-22T04:02:33.491Z",
    "data": {
@@ -1565,22 +1549,6 @@
       "statusID": "last_chance",
       "soort": "Voorstelling",
       "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=36690&flow=return&oncompletion=return&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Forders.carre.nl%2Fhandle%3Ffrom_event%3D36690%26upsellids%3D36694%252C36692&saleschannelid=2&skinid=1&withauthentication=no&signature=23d7a9bebf8e7a262dee217040a1c3e17b05a719d0bcd920d52c7d78ae4adf3d"
-     }
-    ]
-   }
-  },
-  "https://carre.nl/api/render/voorstelling/syml-metropole-orkest": {
-   "opgehaaldOp": "2026-12-03T02:14:31.494Z",
-   "data": {
-    "naam": "Metropole Orkest met SYML",
-    "events": [
-     {
-      "id": "37125",
-      "start": "2026-12-04T20:00:00+01:00",
-      "salesStatus": "on_sale",
-      "statusID": "last_chance",
-      "soort": "Voorstelling",
-      "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=37125&flow=return&oncompletion=return&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Forders.carre.nl%2Fhandle%3Ffrom_event%3D37125%26upsellids%3D37194%252C35830%252C35829%252C37195&saleschannelid=2&skinid=1&withauthentication=no&signature=d937e44ba7a8ab7543b7b8173fd6b29a87308a7e0c1083ba3fff32f0c2c93bd6"
      }
     ]
    }
@@ -1778,34 +1746,10 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/wereldkerstcircus-2627": {
-   "opgehaaldOp": "2026-12-23T04:02:51.510Z",
+   "opgehaaldOp": "2026-12-24T04:03:00.952Z",
    "data": {
     "naam": "Wereldkerstcircus",
     "events": [
-     {
-      "id": "35805",
-      "start": "2026-12-23T12:00:00+01:00",
-      "salesStatus": "on_sale",
-      "statusID": "last_chance",
-      "soort": "Voorstelling",
-      "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=35805&flow=return&oncompletion=return&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Forders.carre.nl%2Fhandle%3Ffrom_event%3D35805%26upsellids%3D36024%252C36039&saleschannelid=2&skinid=1&withauthentication=no&signature=859b9f17a9423317d5ff560d68dcc8a2fabff14982d6219cfba3782000ce2233"
-     },
-     {
-      "id": "35779",
-      "start": "2026-12-23T16:00:00+01:00",
-      "salesStatus": "on_sale",
-      "statusID": "waiting_list",
-      "soort": "Voorstelling",
-      "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=35779&flow=return&oncompletion=return&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Forders.carre.nl%2Fhandle%3Ffrom_event%3D35779%26upsellids%3D36075%252C36009%252C36054&saleschannelid=2&skinid=1&withauthentication=no&signature=1a237f65e6535edac540d8e8af72060fdc6d3ac4cc9fc4473cc6cb32fec611df"
-     },
-     {
-      "id": "35780",
-      "start": "2026-12-23T20:00:00+01:00",
-      "salesStatus": "on_sale",
-      "statusID": "last_chance",
-      "soort": "Voorstelling",
-      "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=35780&flow=return&oncompletion=return&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Forders.carre.nl%2Fhandle%3Ffrom_event%3D35780%26upsellids%3D35996%252C35972%252C36092%252C35984&saleschannelid=2&skinid=1&withauthentication=no&signature=3957f0c481a69c855517a96188d6dc86f82af5ba24a29a4a867baef3fca4f6b0"
-     },
      {
       "id": "35806",
       "start": "2026-12-24T12:00:00+01:00",
@@ -1818,7 +1762,7 @@
       "id": "35781",
       "start": "2026-12-24T16:00:00+01:00",
       "salesStatus": "on_sale",
-      "statusID": "waiting_list",
+      "statusID": "last_chance",
       "soort": "Voorstelling",
       "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=35781&flow=return&oncompletion=return&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Forders.carre.nl%2Fhandle%3Ffrom_event%3D35781%26upsellids%3D36076%252C36010%252C36055&saleschannelid=2&skinid=1&withauthentication=no&signature=ba87dde589f08dab3079774861b4cea91e186a37303c6efc91899b5addca9096"
      },
@@ -1834,7 +1778,7 @@
       "id": "35782",
       "start": "2026-12-25T16:00:00+01:00",
       "salesStatus": "on_sale",
-      "statusID": "waiting_list",
+      "statusID": "last_chance",
       "soort": "Voorstelling",
       "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=35782&flow=return&oncompletion=return&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Forders.carre.nl%2Fhandle%3Ffrom_event%3D35782%26upsellids%3D36077%252C36011%252C36056&saleschannelid=2&skinid=1&withauthentication=no&signature=e14d57eec06614224d1ac66d49057fc5fec21c42e0f67dccd5a3f1b803eedd62"
      },
@@ -2058,7 +2002,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/yentl-en-de-boer-de-dagen": {
-   "opgehaaldOp": "2026-12-17T04:03:08.444Z",
+   "opgehaaldOp": "2026-12-24T04:03:05.757Z",
    "data": {
     "naam": "Yentl en de Boer - De dagen",
     "events": [
