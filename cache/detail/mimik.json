@@ -312,20 +312,188 @@
    }
   },
   "https://www.mimik.nl/agenda/camembert-family-quiz": {
-   "opgehaaldOp": "2026-11-24T04:48:54.058Z",
+   "opgehaaldOp": "2026-12-25T04:29:41.974Z",
    "data": {
     "categorie": "Film",
     "kop": "Camembert (Family Quiz)",
     "onder": "Matthieu Rumani",
-    "eersteStart": "2026-12-24T00:00:00.0000000",
+    "eersteStart": "2026-12-25T18:40:00.0000000",
     "speeldata": [
      {
-      "datum": "2026-12-24",
-      "tijd": null,
-      "zaal": null,
-      "prijs": null,
-      "knop": null,
-      "href": null
+      "datum": "2026-12-25",
+      "tijd": "18:40",
+      "zaal": "Filmzaal 1",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10397297"
+     },
+     {
+      "datum": "2026-12-26",
+      "tijd": "13:20",
+      "zaal": "Filmzaal 1",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10397298"
+     },
+     {
+      "datum": "2026-12-26",
+      "tijd": "18:40",
+      "zaal": "Filmzaal 1",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10397300"
+     },
+     {
+      "datum": "2026-12-27",
+      "tijd": "13:20",
+      "zaal": "Filmzaal 1",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10397299"
+     },
+     {
+      "datum": "2026-12-27",
+      "tijd": "18:40",
+      "zaal": "Filmzaal 1",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10397301"
+     },
+     {
+      "datum": "2026-12-28",
+      "tijd": "13:40",
+      "zaal": "Filmzaal 3",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10397304"
+     },
+     {
+      "datum": "2026-12-28",
+      "tijd": "18:00",
+      "zaal": "Filmzaal 1",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10397303"
+     },
+     {
+      "datum": "2026-12-29",
+      "tijd": "10:30",
+      "zaal": "Filmzaal 1",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10397306"
+     },
+     {
+      "datum": "2026-12-29",
+      "tijd": "19:00",
+      "zaal": "Filmzaal 1",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10397305"
+     },
+     {
+      "datum": "2026-12-30",
+      "tijd": "10:30",
+      "zaal": "Filmzaal 4",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10397308"
+     },
+     {
+      "datum": "2026-12-30",
+      "tijd": "18:00",
+      "zaal": "Filmzaal 1",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10397307"
+     },
+     {
+      "datum": "2026-12-31",
+      "tijd": "13:00",
+      "zaal": "Filmzaal 1",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10397456"
+     },
+     {
+      "datum": "2027-01-01",
+      "tijd": "19:00",
+      "zaal": "Filmzaal 4",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10397457"
+     },
+     {
+      "datum": "2027-01-02",
+      "tijd": "14:50",
+      "zaal": "Filmzaal 4",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10397458"
+     },
+     {
+      "datum": "2027-01-02",
+      "tijd": "18:50",
+      "zaal": "Filmzaal 4",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10397459"
+     },
+     {
+      "datum": "2027-01-03",
+      "tijd": "10:30",
+      "zaal": "Filmzaal 1",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10397465"
+     },
+     {
+      "datum": "2027-01-03",
+      "tijd": "14:50",
+      "zaal": "Filmzaal 1",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10397460"
+     },
+     {
+      "datum": "2027-01-04",
+      "tijd": "10:30",
+      "zaal": "Filmzaal 1",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10397461"
+     },
+     {
+      "datum": "2027-01-05",
+      "tijd": "10:30",
+      "zaal": "Theaterzaal",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10397464"
+     },
+     {
+      "datum": "2027-01-05",
+      "tijd": "18:50",
+      "zaal": "Filmzaal 3",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10397466"
+     },
+     {
+      "datum": "2027-01-06",
+      "tijd": "13:30",
+      "zaal": "Filmzaal 3",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10397462"
+     },
+     {
+      "datum": "2027-01-06",
+      "tijd": "18:30",
+      "zaal": "Filmzaal 3",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10397463"
      }
     ]
    }
@@ -396,7 +564,7 @@
    }
   },
   "https://www.mimik.nl/agenda/clean-pete-parelvissers": {
-   "opgehaaldOp": "2026-12-18T04:26:38.452Z",
+   "opgehaaldOp": "2026-12-25T04:29:30.045Z",
    "data": {
     "categorie": "Theaterconcert",
     "kop": "Clean Pete",
@@ -415,7 +583,7 @@
    }
   },
   "https://www.mimik.nl/agenda/club-classique-abdelkader-benali": {
-   "opgehaaldOp": "2026-12-18T04:26:42.432Z",
+   "opgehaaldOp": "2026-12-25T04:29:33.918Z",
    "data": {
     "categorie": "Theaterconcert",
     "kop": "Club Classique & Abdelkader Benali",
@@ -518,7 +686,7 @@
    }
   },
   "https://www.mimik.nl/agenda/dag-van-de-korte-film-kids-2026": {
-   "opgehaaldOp": "2026-12-24T04:26:44.212Z",
+   "opgehaaldOp": "2026-12-25T04:29:27.069Z",
    "data": {
     "categorie": "Special",
     "kop": "Europees kinderprogramma Dag van de Korte Film 2026 (4+)",
@@ -537,7 +705,7 @@
    }
   },
   "https://www.mimik.nl/agenda/dawn-collective": {
-   "opgehaaldOp": "2026-12-18T04:26:50.428Z",
+   "opgehaaldOp": "2026-12-25T04:29:39.894Z",
    "data": {
     "categorie": "Theater",
     "kop": "Dawn Collective",
@@ -575,7 +743,7 @@
    }
   },
   "https://www.mimik.nl/agenda/de-facto-april": {
-   "opgehaaldOp": "2026-12-18T04:26:44.430Z",
+   "opgehaaldOp": "2026-12-25T04:29:35.922Z",
    "data": {
     "categorie": "Special",
     "kop": "De Facto",
@@ -1943,7 +2111,7 @@
    }
   },
   "https://www.mimik.nl/agenda/jaco-benckhuijsen-met-adam-quartet": {
-   "opgehaaldOp": "2026-12-18T04:26:51.439Z",
+   "opgehaaldOp": "2026-12-25T04:29:41.071Z",
    "data": {
     "categorie": "Theaterconcert",
     "kop": "Jaco Benckhuijsen met ADAM Quartet",
@@ -1981,7 +2149,7 @@
    }
   },
   "https://www.mimik.nl/agenda/johan-goossens": {
-   "opgehaaldOp": "2026-12-18T04:26:49.437Z",
+   "opgehaaldOp": "2026-12-25T04:29:39.257Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Johan Goossens",
@@ -2271,7 +2439,7 @@
    }
   },
   "https://www.mimik.nl/agenda/lazy-sunday-ontbijt": {
-   "opgehaaldOp": "2026-12-22T04:25:22.511Z",
+   "opgehaaldOp": "2026-12-25T04:29:42.860Z",
    "data": {
     "categorie": "Special",
     "kop": "Lazy Sunday Ontbijt",
@@ -2338,7 +2506,7 @@
    }
   },
   "https://www.mimik.nl/agenda/ludwig-bindervoet": {
-   "opgehaaldOp": "2026-12-18T04:26:39.432Z",
+   "opgehaaldOp": "2026-12-25T04:29:30.977Z",
    "data": {
     "categorie": "Fysiek theater",
     "kop": "Ludwig Bindervoet",
@@ -2433,7 +2601,7 @@
    }
   },
   "https://www.mimik.nl/agenda/maskermeiden-2026": {
-   "opgehaaldOp": "2026-12-24T04:26:42.217Z",
+   "opgehaaldOp": "2026-12-25T04:29:24.688Z",
    "data": {
     "categorie": "Junior",
     "kop": "Maskermeiden",
@@ -3059,7 +3227,7 @@
    }
   },
   "https://www.mimik.nl/agenda/pyjamaontbijt-dikkie-dik-3-dikkie-dik-krijgt-bezoek-3": {
-   "opgehaaldOp": "2026-12-24T04:26:45.797Z",
+   "opgehaaldOp": "2026-12-25T04:29:27.911Z",
    "data": {
     "categorie": "Junior",
     "kop": "Pyjamaontbijt + Dikkie Dik 3: Dikkie Dik krijgt bezoek (3+)",
@@ -3078,7 +3246,7 @@
    }
   },
   "https://www.mimik.nl/agenda/pyjamaontbijt-missie-muizenjacht-6": {
-   "opgehaaldOp": "2026-12-24T04:26:46.662Z",
+   "opgehaaldOp": "2026-12-25T04:29:28.912Z",
    "data": {
     "categorie": "Junior",
     "kop": "Pyjamaontbijt + Missie Muizenjacht (6+)",
@@ -3543,7 +3711,7 @@
    }
   },
   "https://www.mimik.nl/agenda/sara-kroos-gelukskoekje": {
-   "opgehaaldOp": "2026-12-18T04:26:45.431Z",
+   "opgehaaldOp": "2026-12-25T04:29:36.918Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Sara Kroos",
@@ -3555,8 +3723,8 @@
       "tijd": "20:00",
       "zaal": "Theaterzaal",
       "prijs": "€ 25,00",
-      "knop": "Uitverkocht",
-      "href": null
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10350425"
      }
     ]
    }
@@ -3581,7 +3749,7 @@
    }
   },
   "https://www.mimik.nl/agenda/sem-konijn": {
-   "opgehaaldOp": "2026-12-18T04:26:41.431Z",
+   "opgehaaldOp": "2026-12-25T04:29:32.980Z",
    "data": {
     "categorie": "Muziektheater",
     "kop": "Sem Konijn",
@@ -4056,7 +4224,7 @@
    }
   },
   "https://www.mimik.nl/agenda/theater-bellevue": {
-   "opgehaaldOp": "2026-12-18T04:26:43.438Z",
+   "opgehaaldOp": "2026-12-25T04:29:34.936Z",
    "data": {
     "categorie": "Theater",
     "kop": "Theater Bellevue",
@@ -4075,7 +4243,7 @@
    }
   },
   "https://www.mimik.nl/agenda/theater-rotterdam-de-coproducers": {
-   "opgehaaldOp": "2026-12-18T04:26:48.508Z",
+   "opgehaaldOp": "2026-12-25T04:29:38.088Z",
    "data": {
     "categorie": "Dans",
     "kop": "Theater Rotterdam | de Coproducers",
@@ -4246,7 +4414,7 @@
    }
   },
   "https://www.mimik.nl/agenda/vers-vuig-2026": {
-   "opgehaaldOp": "2026-12-24T04:26:43.778Z",
+   "opgehaaldOp": "2026-12-25T04:29:25.675Z",
    "data": {
     "categorie": "Woordkunst",
     "kop": "Vers & Vuig",
@@ -4449,7 +4617,7 @@
    }
   },
   "https://www.mimik.nl/agenda/wina-ricardo": {
-   "opgehaaldOp": "2026-12-18T04:26:40.442Z",
+   "opgehaaldOp": "2026-12-25T04:29:31.805Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Wina Ricardo",
