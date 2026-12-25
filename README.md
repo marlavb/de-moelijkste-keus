@@ -12,10 +12,10 @@ Repo: `de-moelijkste-keus`. De blokken tussen `AUTO`-markers hieronder
 worden automatisch bijgewerkt (zie [Automatisch bijgewerkt](#automatisch-bijgewerkt)).
 
 <!-- AUTO:aantallen:start -->
-- Theaters: **81** (53 ok, 13 terugval, 14 gepauzeerd, 1 leeg)
-- Voorstellingen (titel per theater): **5509**
-- Speeldata: **7661**
-- Laatste refresh: **24 december 2026, 05:27** (Amsterdamse tijd)
+- Theaters: **81** (43 ok, 23 terugval, 14 gepauzeerd, 1 leeg)
+- Voorstellingen (titel per theater): **5504**
+- Speeldata: **7648**
+- Laatste refresh: **25 december 2026, 05:29** (Amsterdamse tijd)
 <!-- AUTO:aantallen:end -->
 
 ## Functies
@@ -421,11 +421,11 @@ voorstellingen in de data). De app toont `ja` en `deels` als "Podiumpas",
 
 | Theater | Stad | Podiumpas | Status |
 |---|---|---|---|
-| Karavaan - Theater de Drukkerij | Alkmaar | ja | ok |
+| Karavaan - Theater de Drukkerij | Alkmaar | ja | terugval |
 | Bostheater | Amstelveen | nee | ok |
 | De Landing | Amstelveen | deels | ok |
 | Schouwburg Amstelveen | Amstelveen | ja | ok |
-| Amsterdams Marionetten Theater | Amsterdam | ja | ok |
+| Amsterdams Marionetten Theater | Amsterdam | ja | terugval |
 | Bijlmer Parktheater | Amsterdam | ja | terugval |
 | CC Amstel | Amsterdam | ja | ok |
 | De Kleine Komedie | Amsterdam | nee | terugval |
@@ -433,7 +433,7 @@ voorstellingen in de data). De app toont `ja` en `deels` als "Podiumpas",
 | Frascati | Amsterdam | ja | terugval |
 | Koninklijk Theater Carré | Amsterdam | nee | ok |
 | Muziekgebouw aan 't IJ | Amsterdam | ja | terugval |
-| Plein Theater | Amsterdam | nee | ok |
+| Plein Theater | Amsterdam | nee | terugval |
 | Podium Mozaïek | Amsterdam | ja | ok |
 | Scala Theater | Amsterdam | ja | ok |
 | Stadsschouwburg Amsterdam | Amsterdam | nee | ok |
@@ -458,7 +458,7 @@ voorstellingen in de data). De app toont `ja` en `deels` als "Podiumpas",
 | Zaal 3 | Den Haag | – | gepauzeerd sinds 2026-11-07 |
 | Theater Ins Blau | Leiden | ja | ok |
 | Theater Koningshof | Maassluis | ja | terugval |
-| De Muze | Noordwijk | deels | ok |
+| De Muze | Noordwijk | deels | terugval |
 | Maas theater en dans | Rotterdam | ja | ok |
 | Theater Rotterdam (TR25 Schouwburg) | Rotterdam | – | gepauzeerd sinds 2026-10-14 |
 | Theater Rotterdam (TR8 William Boothlaan) | Rotterdam | – | gepauzeerd sinds 2026-10-14 |
@@ -486,13 +486,13 @@ voorstellingen in de data). De app toont `ja` en `deels` als "Podiumpas",
 
 | Theater | Stad | Podiumpas | Status |
 |---|---|---|---|
-| Theater Heerlen | Heerlen | nee | ok |
-| Theater Kerkrade | Kerkrade | nee | ok |
+| Theater Heerlen | Heerlen | nee | terugval |
+| Theater Kerkrade | Kerkrade | nee | terugval |
 | AINSI | Maastricht | nee | ok |
 | Theater aan het Vrijthof | Maastricht | nee | ok |
 | DOK6 | Panningen | deels | ok |
 | Theater De Oranjerie | Roermond | nee | ok |
-| Toon Hermans Theater Sittard | Sittard | nee | ok |
+| Toon Hermans Theater Sittard | Sittard | nee | terugval |
 | De Maaspoort Theater & Events | Venlo | deels | ok |
 | Munttheater | Weert | nee | ok |
 
@@ -502,7 +502,7 @@ voorstellingen in de data). De app toont `ja` en `deels` als "Podiumpas",
 |---|---|---|---|
 | Theater aan de Parade | 's-Hertogenbosch | deels | ok |
 | Toonzaal Willem Twee | 's-Hertogenbosch | deels | ok |
-| Kattendans | Bergeijk | deels | ok |
+| Kattendans | Bergeijk | deels | terugval |
 | Parktheater Eindhoven | Eindhoven | – | gepauzeerd sinds 2026-10-06 |
 | Het Speelhuis | Helmond | onbekend | ok |
 | De Link | Tilburg | ja | terugval |
@@ -524,7 +524,7 @@ voorstellingen in de data). De app toont `ja` en `deels` als "Podiumpas",
 | Theater | Stad | Podiumpas | Status |
 |---|---|---|---|
 | Theater Orpheus | Apeldoorn | – | gepauzeerd sinds 2026-11-12 |
-| Huis Oostpool | Arnhem | ja | ok |
+| Huis Oostpool | Arnhem | ja | terugval |
 | Musis Arnhem | Arnhem | deels | ok |
 | Stadstheater Arnhem | Arnhem | – | leeg |
 | TAR | Arnhem | – | gepauzeerd sinds 2026-10-08 |
@@ -543,7 +543,7 @@ voorstellingen in de data). De app toont `ja` en `deels` als "Podiumpas",
 |---|---|---|---|
 | MIMIK | Deventer | ja | ok |
 | De Reggehof | Goor | ja | ok |
-| Schouwburg Hengelo | Hengelo | deels | ok |
+| Schouwburg Hengelo | Hengelo | deels | terugval |
 | Rabo Theater De Meenthe | Steenwijk | deels | terugval |
 | Schouwburg Odeon | Zwolle | deels | ok |
 | Theater de Spiegel | Zwolle | deels | ok |
