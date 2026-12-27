@@ -194,7 +194,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/cem-adrian-2027": {
-   "opgehaaldOp": "2026-12-20T04:02:58.952Z",
+   "opgehaaldOp": "2026-12-27T04:05:14.665Z",
    "data": {
     "naam": "Cem Adrian",
     "events": [
@@ -210,7 +210,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/chris-de-burgh-2027": {
-   "opgehaaldOp": "2026-12-20T04:02:59.954Z",
+   "opgehaaldOp": "2026-12-27T04:05:15.663Z",
    "data": {
     "naam": "Chris de Burgh",
     "events": [
@@ -426,7 +426,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/foil-arms-and-hog-smithereens": {
-   "opgehaaldOp": "2026-12-20T04:03:00.954Z",
+   "opgehaaldOp": "2026-12-27T04:05:16.667Z",
    "data": {
     "naam": "Foil Arms and Hog",
     "events": [
@@ -1154,7 +1154,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/lisa-ostermann-de-baas": {
-   "opgehaaldOp": "2026-12-20T04:02:56.949Z",
+   "opgehaaldOp": "2026-12-27T04:05:12.663Z",
    "data": {
     "naam": "Lisa Ostermann",
     "events": [
@@ -1162,7 +1162,7 @@
       "id": "37184",
       "start": "2027-01-18T20:00:00+01:00",
       "salesStatus": "on_sale",
-      "statusID": "waiting_list",
+      "statusID": "last_chance",
       "soort": "Voorstelling",
       "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=37184&flow=return&oncompletion=return&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Forders.carre.nl%2Fhandle%3Ffrom_event%3D37184%26upsellids%3D35877%252C35879%252C35875&saleschannelid=2&skinid=1&withauthentication=no&signature=39028fa17de759dcc902a417459b4f4df852149d8ded85da3abf56c672832d24"
      },
@@ -1170,7 +1170,7 @@
       "id": "37185",
       "start": "2027-01-19T20:00:00+01:00",
       "salesStatus": "on_sale",
-      "statusID": "waiting_list",
+      "statusID": "last_chance",
       "soort": "Voorstelling",
       "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=37185&flow=return&oncompletion=return&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Forders.carre.nl%2Fhandle%3Ffrom_event%3D37185%26upsellids%3D35878%252C35880%252C35876&saleschannelid=2&skinid=1&withauthentication=no&signature=537ea73f5fb6ab2871369bcc2551c3cd946a77f887c98a0f4d2d96e3d009e4b9"
      }
@@ -1178,7 +1178,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/loreena-mckennitt-the-mask-and-mirror-tour": {
-   "opgehaaldOp": "2026-12-20T04:02:57.956Z",
+   "opgehaaldOp": "2026-12-27T04:05:13.681Z",
    "data": {
     "naam": "Loreena McKennitt",
     "events": [
@@ -1458,7 +1458,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/rufus-wainwright-metropole-orkest": {
-   "opgehaaldOp": "2026-12-20T04:02:55.962Z",
+   "opgehaaldOp": "2026-12-27T04:05:11.672Z",
    "data": {
     "naam": "Rufus Wainwright & Metropole Orkest",
     "events": [
@@ -1714,34 +1714,10 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/wereldkerstcircus-2627": {
-   "opgehaaldOp": "2026-12-26T04:03:05.506Z",
+   "opgehaaldOp": "2026-12-27T04:05:10.909Z",
    "data": {
     "naam": "Wereldkerstcircus",
     "events": [
-     {
-      "id": "35807",
-      "start": "2026-12-26T12:00:00+01:00",
-      "salesStatus": "on_sale",
-      "statusID": "last_chance",
-      "soort": "Voorstelling",
-      "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=35807&flow=return&oncompletion=return&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Forders.carre.nl%2Fhandle%3Ffrom_event%3D35807%26upsellids%3D36027%252C36042&saleschannelid=2&skinid=1&withauthentication=no&signature=dea3799dc30b77bfa93b06a10c17fd3fdf333528c600f73d9ef7591ae9bdc093"
-     },
-     {
-      "id": "35784",
-      "start": "2026-12-26T16:00:00+01:00",
-      "salesStatus": "on_sale",
-      "statusID": "last_chance",
-      "soort": "Voorstelling",
-      "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=35784&flow=return&oncompletion=return&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Forders.carre.nl%2Fhandle%3Ffrom_event%3D35784%26upsellids%3D36078%252C36012%252C36057&saleschannelid=2&skinid=1&withauthentication=no&signature=ada87a66146a86ed772d84da51dc0b0d0775f1e4fac4e9aa8991b72c15789ed3"
-     },
-     {
-      "id": "35785",
-      "start": "2026-12-26T20:00:00+01:00",
-      "salesStatus": "on_sale",
-      "statusID": "last_chance",
-      "soort": "Voorstelling",
-      "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=35785&flow=return&oncompletion=return&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Forders.carre.nl%2Fhandle%3Ffrom_event%3D35785%26upsellids%3D35998%252C35974%252C36094%252C35986&saleschannelid=2&skinid=1&withauthentication=no&signature=dcba667e79bad6333aee52bfcd1736d648a9670f5bd0747b6c195d27eb9c14d3"
-     },
      {
       "id": "35808",
       "start": "2026-12-27T12:00:00+01:00",
