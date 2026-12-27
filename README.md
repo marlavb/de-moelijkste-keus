@@ -12,10 +12,10 @@ Repo: `de-moelijkste-keus`. De blokken tussen `AUTO`-markers hieronder
 worden automatisch bijgewerkt (zie [Automatisch bijgewerkt](#automatisch-bijgewerkt)).
 
 <!-- AUTO:aantallen:start -->
-- Theaters: **81** (51 ok, 15 terugval, 14 gepauzeerd, 1 leeg)
-- Voorstellingen (titel per theater): **5500**
-- Speeldata: **7639**
-- Laatste refresh: **26 december 2026, 05:30** (Amsterdamse tijd)
+- Theaters: **81** (53 ok, 13 terugval, 14 gepauzeerd, 1 leeg)
+- Voorstellingen (titel per theater): **5493**
+- Speeldata: **7623**
+- Laatste refresh: **27 december 2026, 05:30** (Amsterdamse tijd)
 <!-- AUTO:aantallen:end -->
 
 ## Functies
@@ -433,7 +433,7 @@ voorstellingen in de data). De app toont `ja` en `deels` als "Podiumpas",
 | Frascati | Amsterdam | ja | terugval |
 | Koninklijk Theater Carré | Amsterdam | nee | ok |
 | Muziekgebouw aan 't IJ | Amsterdam | ja | terugval |
-| Plein Theater | Amsterdam | nee | terugval |
+| Plein Theater | Amsterdam | nee | ok |
 | Podium Mozaïek | Amsterdam | ja | ok |
 | Scala Theater | Amsterdam | ja | ok |
 | Stadsschouwburg Amsterdam | Amsterdam | nee | ok |
@@ -524,7 +524,7 @@ voorstellingen in de data). De app toont `ja` en `deels` als "Podiumpas",
 | Theater | Stad | Podiumpas | Status |
 |---|---|---|---|
 | Theater Orpheus | Apeldoorn | – | gepauzeerd sinds 2026-11-12 |
-| Huis Oostpool | Arnhem | ja | terugval |
+| Huis Oostpool | Arnhem | ja | ok |
 | Musis Arnhem | Arnhem | deels | ok |
 | Stadstheater Arnhem | Arnhem | – | leeg |
 | TAR | Arnhem | – | gepauzeerd sinds 2026-10-08 |
