@@ -36,7 +36,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/al-het-blauw-van-de-hemel": {
-   "opgehaaldOp": "2026-12-22T04:24:49.258Z",
+   "opgehaaldOp": "2026-12-29T04:31:08.252Z",
    "data": {
     "speeldata": [
      {
@@ -314,6 +314,23 @@
     "prijzen": "normaal: Van € 24,50 tot € 37,50; CJP: € 32,-"
    }
   },
+  "https://www.zwolsetheaters.nl/programma/2026-2027/avondvrienden": {
+   "opgehaaldOp": "2026-12-29T04:31:17.126Z",
+   "data": {
+    "speeldata": [
+     {
+      "id": 73915,
+      "datum": "ma 01 mrt '27",
+      "tijd": "19.30 uur",
+      "prijs": "Van € 12,50 tot € 17,50",
+      "knop": "Bestellen",
+      "url": "https://apps.ticketmatic.com/widgets/zwolsetheaters/addtickets?edit=yes&event=73915&extraevents=&flow=basketwithcheckout&oncompletion=orderdetail&panels=customer%2cdelivery%2cpayment%2cvoucher&reservemoretickets=yes&returnurl=https%3a%2f%2fwww.zwolsetheaters.nl%2fprogramma%2f2026-2027%2favondvrienden&saleschannelid=10000&skinid=10000&withauthentication=no&accesskey=eeff706e435ec82af08cd751&signature=98d8a68857b73fc1012ec8b38a7f8652a160bfa7eaba5075323dd8d50944470c&l=nl"
+     }
+    ],
+    "locatie": "Schouwburg Odeon - Dommerholtzaal",
+    "prijzen": "normaal: € 17,50; jongeren t/m 35 jaar: € 12,50"
+   }
+  },
   "https://www.zwolsetheaters.nl/programma/2026-2027/baby-reindeer": {
    "opgehaaldOp": "2026-12-23T04:28:21.351Z",
    "data": {
@@ -561,7 +578,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/bokkers": {
-   "opgehaaldOp": "2026-12-22T04:24:43.417Z",
+   "opgehaaldOp": "2026-12-29T04:31:03.371Z",
    "data": {
     "speeldata": [
      {
@@ -923,7 +940,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/daniel-arends-had-ik-maar-nooit-zo-aardig-gedaan": {
-   "opgehaaldOp": "2026-12-22T04:24:57.169Z",
+   "opgehaaldOp": "2026-12-29T04:31:16.138Z",
    "data": {
     "speeldata": [
      {
@@ -1477,23 +1494,6 @@
     "prijzen": "normaal: € 23,-; CJP: € 20,-"
    }
   },
-  "https://www.zwolsetheaters.nl/programma/2026-2027/dolf-jansen": {
-   "opgehaaldOp": "2026-12-07T04:35:15.737Z",
-   "data": {
-    "speeldata": [
-     {
-      "id": 72146,
-      "datum": "di 08 dec '26",
-      "tijd": "20.00 uur",
-      "prijs": "Van € 19,50 tot € 28,50",
-      "knop": "Uitverkocht",
-      "url": ""
-     }
-    ],
-    "locatie": "Schouwburg Odeon - Hanzestrohmzaal",
-    "prijzen": "normaal: Van € 19,50 tot € 28,50; CJP: € 24,50"
-   }
-  },
   "https://www.zwolsetheaters.nl/programma/2026-2027/double-dutch-3": {
    "opgehaaldOp": "2026-12-27T04:29:22.244Z",
    "data": {
@@ -1731,7 +1731,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/fuse-en-kinan-azmeh": {
-   "opgehaaldOp": "2026-12-22T04:25:03.284Z",
+   "opgehaaldOp": "2026-12-29T04:31:23.302Z",
    "data": {
     "speeldata": [
      {
@@ -1765,7 +1765,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/grondtonen-9plus": {
-   "opgehaaldOp": "2026-12-22T04:25:06.200Z",
+   "opgehaaldOp": "2026-12-29T04:31:26.163Z",
    "data": {
     "speeldata": [
      {
@@ -1778,7 +1778,7 @@
      }
     ],
     "locatie": "Theater de Spiegel - Mateboerzaal",
-    "prijzen": "normaal: € 19,50; kinderprijs (t/m 14 jaar): € 15,-; jongeren t/m 30 jaar: € 15,-"
+    "prijzen": "normaal: € 19,50; kinderprijs (t/m 14 jaar): € 15,-; jongeren t/m 35 jaar: € 15,-"
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/harimau-3plus": {
@@ -1950,7 +1950,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/hugo-de-groot": {
-   "opgehaaldOp": "2026-12-22T04:25:04.305Z",
+   "opgehaaldOp": "2026-12-29T04:31:24.259Z",
    "data": {
     "speeldata": [
      {
@@ -1958,7 +1958,7 @@
       "datum": "wo 14 apr '27",
       "tijd": "20.00 uur",
       "prijs": "Van € 25,50 tot € 39,50",
-      "knop": "Laatste kaarten",
+      "knop": "Bestellen",
       "url": "https://apps.ticketmatic.com/widgets/zwolsetheaters/addtickets?edit=yes&event=72521&extraevents=72805%2c73801%2c73008&flow=basketwithcheckout&oncompletion=orderdetail&panels=customer%2cdelivery%2cpayment%2cvoucher&reservemoretickets=yes&returnurl=https%3a%2f%2fwww.zwolsetheaters.nl%2fprogramma%2f2026-2027%2fhugo-de-groot&saleschannelid=10000&skinid=10000&withauthentication=no&accesskey=eeff706e435ec82af08cd751&signature=3959229e68f461ffefa21e23aa6ac1cb3516154f68be2a45d29839cb209b8210&l=nl"
      }
     ],
@@ -2119,23 +2119,6 @@
     "prijzen": "normaal: € 25,-; CJP: € 22,-"
    }
   },
-  "https://www.zwolsetheaters.nl/programma/2026-2027/jantina-rump-zzuit-in-sio": {
-   "opgehaaldOp": "2026-12-07T04:35:16.715Z",
-   "data": {
-    "speeldata": [
-     {
-      "id": 72618,
-      "datum": "vr 11 dec '26",
-      "tijd": "20.00 uur",
-      "prijs": "€ 16,-",
-      "knop": "Bestellen",
-      "url": "https://tinyurl.com/y8hxp7en"
-     }
-    ],
-    "locatie": "SIO - Zwolle Zuid",
-    "prijzen": "normaal: € 16,-"
-   }
-  },
   "https://www.zwolsetheaters.nl/programma/2026-2027/jasper-van-der-veen": {
    "opgehaaldOp": "2026-12-25T04:28:48.798Z",
    "data": {
@@ -2154,7 +2137,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/jay-francis": {
-   "opgehaaldOp": "2026-12-22T04:25:10.269Z",
+   "opgehaaldOp": "2026-12-29T04:31:30.231Z",
    "data": {
     "speeldata": [
      {
@@ -2307,7 +2290,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/k3": {
-   "opgehaaldOp": "2026-12-22T04:24:44.549Z",
+   "opgehaaldOp": "2026-12-29T04:31:04.535Z",
    "data": {
     "speeldata": [
      {
@@ -2617,7 +2600,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/lebbis": {
-   "opgehaaldOp": "2026-12-22T04:24:55.285Z",
+   "opgehaaldOp": "2026-12-29T04:31:14.237Z",
    "data": {
     "speeldata": [
      {
@@ -2812,7 +2795,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/man": {
-   "opgehaaldOp": "2026-12-22T04:24:53.284Z",
+   "opgehaaldOp": "2026-12-29T04:31:12.245Z",
    "data": {
     "speeldata": [
      {
@@ -2931,7 +2914,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/mary-jane-theater-rotterdam": {
-   "opgehaaldOp": "2026-12-22T04:25:05.253Z",
+   "opgehaaldOp": "2026-12-29T04:31:25.223Z",
    "data": {
     "speeldata": [
      {
@@ -3024,7 +3007,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/michael-pilarczyk": {
-   "opgehaaldOp": "2026-12-22T04:24:56.187Z",
+   "opgehaaldOp": "2026-12-29T04:31:15.135Z",
    "data": {
     "speeldata": [
      {
@@ -3252,7 +3235,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/mylou-frencken-zzuit-in-sio": {
-   "opgehaaldOp": "2026-12-22T04:24:54.118Z",
+   "opgehaaldOp": "2026-12-29T04:31:13.099Z",
    "data": {
     "speeldata": [
      {
@@ -3286,7 +3269,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/nabil": {
-   "opgehaaldOp": "2026-12-22T04:25:02.273Z",
+   "opgehaaldOp": "2026-12-29T04:31:22.199Z",
    "data": {
     "speeldata": [
      {
@@ -3439,7 +3422,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/nichelmann-passie-voor-bach": {
-   "opgehaaldOp": "2026-12-22T04:24:52.185Z",
+   "opgehaaldOp": "2026-12-29T04:31:11.150Z",
    "data": {
     "speeldata": [
      {
@@ -3844,7 +3827,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/pinokkio-7plus": {
-   "opgehaaldOp": "2026-12-22T04:25:01.278Z",
+   "opgehaaldOp": "2026-12-29T04:31:21.249Z",
    "data": {
     "speeldata": [
      {
@@ -3903,7 +3886,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/prins-panter-8plus": {
-   "opgehaaldOp": "2026-12-22T04:25:00.196Z",
+   "opgehaaldOp": "2026-12-29T04:31:20.126Z",
    "data": {
     "speeldata": [
      {
@@ -3996,7 +3979,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/reflections-het-nationale-ballet": {
-   "opgehaaldOp": "2026-12-22T04:25:07.285Z",
+   "opgehaaldOp": "2026-12-29T04:31:27.245Z",
    "data": {
     "speeldata": [
      {
@@ -4030,7 +4013,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/remember-my-name-serie": {
-   "opgehaaldOp": "2026-12-22T04:24:48.065Z",
+   "opgehaaldOp": "2026-12-29T04:31:07.035Z",
    "data": {
     "speeldata": [
      {
@@ -4115,7 +4098,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/richard-iii-het-nationale-theater": {
-   "opgehaaldOp": "2026-12-22T04:25:09.281Z",
+   "opgehaaldOp": "2026-12-29T04:31:29.257Z",
    "data": {
     "speeldata": [
      {
@@ -4200,7 +4183,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/ronald-goedemondt": {
-   "opgehaaldOp": "2026-12-22T04:24:50.262Z",
+   "opgehaaldOp": "2026-12-29T04:31:09.244Z",
    "data": {
     "speeldata": [
      {
@@ -4217,7 +4200,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/rowwen-heze": {
-   "opgehaaldOp": "2026-12-22T04:24:58.257Z",
+   "opgehaaldOp": "2026-12-29T04:31:18.238Z",
    "data": {
     "speeldata": [
      {
@@ -4540,7 +4523,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/ssstoer": {
-   "opgehaaldOp": "2026-12-22T04:24:42.252Z",
+   "opgehaaldOp": "2026-12-29T04:31:02.216Z",
    "data": {
     "speeldata": [
      {
@@ -4802,7 +4785,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/the-dutch-eagles": {
-   "opgehaaldOp": "2026-12-22T04:24:51.263Z",
+   "opgehaaldOp": "2026-12-29T04:31:10.253Z",
    "data": {
     "speeldata": [
      {
@@ -4836,7 +4819,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/the-illusionists-met-hans-klok": {
-   "opgehaaldOp": "2026-12-22T04:24:40.514Z",
+   "opgehaaldOp": "2026-12-29T04:31:00.556Z",
    "data": {
     "speeldata": [
      {
@@ -5004,7 +4987,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/thijs-kemperink": {
-   "opgehaaldOp": "2026-12-22T04:24:59.260Z",
+   "opgehaaldOp": "2026-12-29T04:31:19.234Z",
    "data": {
     "speeldata": [
      {
@@ -5249,7 +5232,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/van-vleuten-en-van-muiswinkel": {
-   "opgehaaldOp": "2026-12-22T04:25:11.301Z",
+   "opgehaaldOp": "2026-12-29T04:31:31.266Z",
    "data": {
     "speeldata": [
      {
@@ -5449,7 +5432,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/waanzinnige-boomhut-van-78-verdiepingen": {
-   "opgehaaldOp": "2026-12-22T04:24:41.252Z",
+   "opgehaaldOp": "2026-12-29T04:31:01.210Z",
    "data": {
     "speeldata": [
      {
@@ -5474,7 +5457,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/weg-ermee": {
-   "opgehaaldOp": "2026-12-22T04:25:08.272Z",
+   "opgehaaldOp": "2026-12-29T04:31:28.282Z",
    "data": {
     "speeldata": [
      {
@@ -5550,7 +5533,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/wonderste-weetjes-pubquiz-6plus": {
-   "opgehaaldOp": "2026-12-22T04:24:46.151Z",
+   "opgehaaldOp": "2026-12-29T04:31:05.108Z",
    "data": {
     "speeldata": [
      {
@@ -5567,7 +5550,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/wondersteboven-bingofeest-4-tm-12-jaar": {
-   "opgehaaldOp": "2026-12-22T04:24:47.073Z",
+   "opgehaaldOp": "2026-12-29T04:31:06.027Z",
    "data": {
     "speeldata": [
      {
@@ -5726,7 +5709,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/zo-gospel-choir": {
-   "opgehaaldOp": "2026-12-22T04:25:12.317Z",
+   "opgehaaldOp": "2026-12-29T04:31:32.271Z",
    "data": {
     "speeldata": [
      {
