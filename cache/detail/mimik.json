@@ -762,7 +762,7 @@
    }
   },
   "https://www.mimik.nl/agenda/de-dansers": {
-   "opgehaaldOp": "2026-12-23T04:29:07.020Z",
+   "opgehaaldOp": "2026-12-30T04:27:46.808Z",
    "data": {
     "categorie": "Dans",
     "kop": "De Dansers",
@@ -878,7 +878,7 @@
    }
   },
   "https://www.mimik.nl/agenda/de-ronde-deroo": {
-   "opgehaaldOp": "2026-12-23T04:29:04.659Z",
+   "opgehaaldOp": "2026-12-30T04:27:44.801Z",
    "data": {
     "categorie": "Theater",
     "kop": "De Ronde / Deroo",
@@ -954,21 +954,13 @@
    }
   },
   "https://www.mimik.nl/agenda/dikkie-dik-3-dikkie-dik-krijgt-bezoek-3": {
-   "opgehaaldOp": "2026-12-29T04:31:37.985Z",
+   "opgehaaldOp": "2026-12-30T04:27:40.808Z",
    "data": {
     "categorie": "Junior",
     "kop": "Dikkie Dik 3: Dikkie Dik krijgt bezoek (3+)",
     "onder": "Joost van den Bosch",
-    "eersteStart": "2026-12-29T13:00:00.0000000",
+    "eersteStart": "2026-12-30T10:50:00.0000000",
     "speeldata": [
-     {
-      "datum": "2026-12-29",
-      "tijd": "13:00",
-      "zaal": "Filmzaal 2",
-      "prijs": "€ 9,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10395146"
-     },
      {
       "datum": "2026-12-30",
       "tijd": "10:50",
@@ -1331,7 +1323,7 @@
    }
   },
   "https://www.mimik.nl/agenda/eva-van-manen": {
-   "opgehaaldOp": "2026-12-23T04:29:07.730Z",
+   "opgehaaldOp": "2026-12-30T04:27:47.825Z",
    "data": {
     "categorie": "Theaterconcert",
     "kop": "Eva van Manen",
@@ -2329,7 +2321,7 @@
    }
   },
   "https://www.mimik.nl/agenda/kim-karssen-10044665": {
-   "opgehaaldOp": "2026-12-23T04:29:02.685Z",
+   "opgehaaldOp": "2026-12-30T04:27:42.831Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Kim Karssen",
@@ -2765,7 +2757,7 @@
    }
   },
   "https://www.mimik.nl/agenda/mimik-xs-februari": {
-   "opgehaaldOp": "2026-12-23T04:29:08.827Z",
+   "opgehaaldOp": "2026-12-30T04:27:48.787Z",
    "data": {
     "categorie": "Theater",
     "kop": "MIMIK XS | februari",
@@ -2893,7 +2885,7 @@
    }
   },
   "https://www.mimik.nl/agenda/missie-muizenjacht-6": {
-   "opgehaaldOp": "2026-12-29T04:31:38.851Z",
+   "opgehaaldOp": "2026-12-30T04:27:41.807Z",
    "data": {
     "categorie": "Junior",
     "kop": "Missie Muizenjacht (6+)",
@@ -3923,7 +3915,7 @@
    }
   },
   "https://www.mimik.nl/agenda/studio-figur-dawn-collective": {
-   "opgehaaldOp": "2026-12-29T04:31:36.717Z",
+   "opgehaaldOp": "2026-12-30T04:27:39.665Z",
    "data": {
     "categorie": "Junior",
     "kop": "Studio Figur - Dawn Collective",
@@ -4056,7 +4048,7 @@
    }
   },
   "https://www.mimik.nl/agenda/tg-tiefschnee": {
-   "opgehaaldOp": "2026-12-23T04:29:05.682Z",
+   "opgehaaldOp": "2026-12-30T04:27:45.806Z",
    "data": {
     "categorie": "Theater",
     "kop": "TG Tiefschnee",
@@ -4556,7 +4548,7 @@
    }
   },
   "https://www.mimik.nl/agenda/van-die-mensen": {
-   "opgehaaldOp": "2026-12-23T04:29:03.684Z",
+   "opgehaaldOp": "2026-12-30T04:27:43.816Z",
    "data": {
     "categorie": "Muziektheater",
     "kop": "Van Die Mensen",
