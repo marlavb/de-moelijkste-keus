@@ -12,10 +12,10 @@ Repo: `de-moelijkste-keus`. De blokken tussen `AUTO`-markers hieronder
 worden automatisch bijgewerkt (zie [Automatisch bijgewerkt](#automatisch-bijgewerkt)).
 
 <!-- AUTO:aantallen:start -->
-- Theaters: **81** (52 ok, 14 terugval, 14 gepauzeerd, 1 leeg)
-- Voorstellingen (titel per theater): **5439**
-- Speeldata: **7475**
-- Laatste refresh: **30 december 2026, 05:27** (Amsterdamse tijd)
+- Theaters: **81** (51 ok, 15 terugval, 14 gepauzeerd, 1 leeg)
+- Voorstellingen (titel per theater): **5404**
+- Speeldata: **7390**
+- Laatste refresh: **31 december 2026, 05:24** (Amsterdamse tijd)
 <!-- AUTO:aantallen:end -->
 
 ## Functies
@@ -462,7 +462,7 @@ voorstellingen in de data). De app toont `ja` en `deels` als "Podiumpas",
 | Maas theater en dans | Rotterdam | ja | ok |
 | Theater Rotterdam (TR25 Schouwburg) | Rotterdam | – | gepauzeerd sinds 2026-10-14 |
 | Theater Rotterdam (TR8 William Boothlaan) | Rotterdam | – | gepauzeerd sinds 2026-10-14 |
-| Theater de Stoep | Spijkenisse | deels | ok |
+| Theater de Stoep | Spijkenisse | deels | terugval |
 | Stadsgehoorzaal | Vlaardingen | deels | ok |
 
 **Utrecht** (5)
