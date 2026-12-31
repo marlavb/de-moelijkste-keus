@@ -167,7 +167,7 @@
    }
   },
   "https://www.mimik.nl/agenda/bambie-speelt-bambi": {
-   "opgehaaldOp": "2026-12-24T04:26:52.334Z",
+   "opgehaaldOp": "2026-12-31T04:24:13.659Z",
    "data": {
     "categorie": "Fysiek theater",
     "kop": "Bambie speelt Bambi",
@@ -916,7 +916,7 @@
    }
   },
   "https://www.mimik.nl/agenda/deventer-boekenbal-2027": {
-   "opgehaaldOp": "2026-12-24T04:26:57.467Z",
+   "opgehaaldOp": "2026-12-31T04:24:17.688Z",
    "data": {
     "categorie": "Woordkunst",
     "kop": "Deventer Boekenbal",
@@ -954,21 +954,13 @@
    }
   },
   "https://www.mimik.nl/agenda/dikkie-dik-3-dikkie-dik-krijgt-bezoek-3": {
-   "opgehaaldOp": "2026-12-30T04:27:40.808Z",
+   "opgehaaldOp": "2026-12-31T04:24:06.651Z",
    "data": {
     "categorie": "Junior",
     "kop": "Dikkie Dik 3: Dikkie Dik krijgt bezoek (3+)",
     "onder": "Joost van den Bosch",
-    "eersteStart": "2026-12-30T10:50:00.0000000",
+    "eersteStart": "2026-12-31T10:40:00.0000000",
     "speeldata": [
-     {
-      "datum": "2026-12-30",
-      "tijd": "10:50",
-      "zaal": "Filmzaal 2",
-      "prijs": "€ 9,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10395145"
-     },
      {
       "datum": "2026-12-31",
       "tijd": "10:40",
@@ -1029,7 +1021,7 @@
    }
   },
   "https://www.mimik.nl/agenda/dood-paard-tjernobyl": {
-   "opgehaaldOp": "2026-12-24T04:26:48.840Z",
+   "opgehaaldOp": "2026-12-31T04:24:09.658Z",
    "data": {
     "categorie": "Theater",
     "kop": "Dood Paard",
@@ -1209,7 +1201,7 @@
    }
   },
   "https://www.mimik.nl/agenda/elias-de-bruyne": {
-   "opgehaaldOp": "2026-12-24T04:26:53.324Z",
+   "opgehaaldOp": "2026-12-31T04:24:14.647Z",
    "data": {
     "categorie": "Fysiek theater",
     "kop": "Elias de Bruyne",
@@ -2004,7 +1996,7 @@
    }
   },
   "https://www.mimik.nl/agenda/flip-noorman": {
-   "opgehaaldOp": "2026-12-24T04:26:54.220Z",
+   "opgehaaldOp": "2026-12-31T04:24:15.665Z",
    "data": {
     "categorie": "Theaterconcert",
     "kop": "Flip Noorman",
@@ -2093,7 +2085,7 @@
    }
   },
   "https://www.mimik.nl/agenda/gabbro-in-gabbro-as-we-walk": {
-   "opgehaaldOp": "2026-12-24T04:26:56.411Z",
+   "opgehaaldOp": "2026-12-31T04:24:16.739Z",
    "data": {
     "categorie": "Special",
     "kop": "Gabbro in Gabbro / As We Walk",
@@ -2164,25 +2156,6 @@
       "prijs": "€ 10,00",
       "knop": "Tickets",
       "href": "https://www.mimik.nl/tickets?programId=10350380"
-     }
-    ]
-   }
-  },
-  "https://www.mimik.nl/agenda/incendies-re-release": {
-   "opgehaaldOp": "2026-12-02T04:38:28.857Z",
-   "data": {
-    "categorie": "Klassieker",
-    "kop": "Incendies (re-release)",
-    "onder": "Denis Villeneuve",
-    "eersteStart": "2026-12-17T00:00:00.0000000",
-    "speeldata": [
-     {
-      "datum": "2026-12-17",
-      "tijd": null,
-      "zaal": null,
-      "prijs": null,
-      "knop": null,
-      "href": null
      }
     ]
    }
@@ -2340,7 +2313,7 @@
    }
   },
   "https://www.mimik.nl/agenda/kim-schuddeboom": {
-   "opgehaaldOp": "2026-12-24T04:26:49.684Z",
+   "opgehaaldOp": "2026-12-31T04:24:10.667Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Kim Schuddeboom",
@@ -2681,7 +2654,7 @@
    }
   },
   "https://www.mimik.nl/agenda/millennium-jazz-orchestra-april-27": {
-   "opgehaaldOp": "2026-12-24T04:26:50.573Z",
+   "opgehaaldOp": "2026-12-31T04:24:11.572Z",
    "data": {
     "categorie": "Theaterconcert",
     "kop": "Millennium Jazz Orchestra | april",
@@ -2762,6 +2735,25 @@
     "categorie": "Theater",
     "kop": "MIMIK XS | februari",
     "onder": "Februari",
+    "eersteStart": "2027-02-26T20:00:00.0000000",
+    "speeldata": [
+     {
+      "datum": "2027-02-26",
+      "tijd": "20:00",
+      "zaal": "Theaterzaal",
+      "prijs": "€ 10,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10355933"
+     }
+    ]
+   }
+  },
+  "https://www.mimik.nl/agenda/mimik-xs-johanneke-ter-stege": {
+   "opgehaaldOp": "2026-12-31T04:24:08.632Z",
+   "data": {
+    "categorie": "Theater",
+    "kop": "MIMIK XS | Johanneke ter Stege",
+    "onder": "Bewijs van bestaan",
     "eersteStart": "2027-02-26T20:00:00.0000000",
     "speeldata": [
      {
@@ -2885,21 +2877,13 @@
    }
   },
   "https://www.mimik.nl/agenda/missie-muizenjacht-6": {
-   "opgehaaldOp": "2026-12-30T04:27:41.807Z",
+   "opgehaaldOp": "2026-12-31T04:24:07.551Z",
    "data": {
     "categorie": "Junior",
     "kop": "Missie Muizenjacht (6+)",
     "onder": "Henrik Martin Dahlsbakken",
-    "eersteStart": "2026-12-30T11:00:00.0000000",
+    "eersteStart": "2026-12-31T13:20:00.0000000",
     "speeldata": [
-     {
-      "datum": "2026-12-30",
-      "tijd": "11:00",
-      "zaal": "Filmzaal 3",
-      "prijs": "€ 9,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10396365"
-     },
      {
       "datum": "2026-12-31",
       "tijd": "13:20",
@@ -3049,7 +3033,7 @@
    }
   },
   "https://www.mimik.nl/agenda/orkaterde-nieuwkomers-dolorosa": {
-   "opgehaaldOp": "2026-12-24T04:26:51.332Z",
+   "opgehaaldOp": "2026-12-31T04:24:12.656Z",
    "data": {
     "categorie": "Muziektheater",
     "kop": "Orkater/De Nieuwkomers",
@@ -3915,7 +3899,7 @@
    }
   },
   "https://www.mimik.nl/agenda/studio-figur-dawn-collective": {
-   "opgehaaldOp": "2026-12-30T04:27:39.665Z",
+   "opgehaaldOp": "2026-12-31T04:24:05.635Z",
    "data": {
     "categorie": "Junior",
     "kop": "Studio Figur - Dawn Collective",
@@ -3927,8 +3911,8 @@
       "tijd": "15:00",
       "zaal": "Theaterzaal",
       "prijs": "€ 0,00",
-      "knop": "Uitverkocht",
-      "href": null
+      "knop": "Reserveer",
+      "href": "https://www.mimik.nl/tickets?programId=10350461"
      }
     ]
    }

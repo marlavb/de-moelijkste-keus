@@ -83,7 +83,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/abba-the-music/": {
-   "opgehaaldOp": "2026-12-29T04:28:14.148Z",
+   "opgehaaldOp": "2026-12-31T04:21:29.793Z",
    "data": {
     "titel": "ABBA The Music",
     "onder": "From Waterloo to Dancing Queen",
@@ -275,28 +275,25 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/beach-boys-best-reprise/": {
-   "opgehaaldOp": "2026-12-29T04:28:15.145Z",
+   "opgehaaldOp": "2026-12-31T04:21:27.858Z",
    "data": {
     "titel": "Beach Boys' Best (Reprise)",
     "onder": "Legendary Albums Live",
-    "genres": [],
-    "zaal": "BDUmedia Grote Zaal",
-    "prijs": "Normaal € 38,50",
+    "genres": [
+     "muziek"
+    ],
+    "zaal": null,
+    "prijs": null,
     "rijen": [
      {
-      "datum": "di. 29-12-2026 | 20:00 - 22:10",
-      "knop": "Wachtlijst",
-      "href": "https://apps.ticketmatic.com/widgets/schaffelaartheater/addtickets?l=NL&returnurl=https%3a%2f%2fschaffelaartheater.nl%2fagenda%2f&skinid=1&event=12181&flow=basketwithcheckout&reservemoretickets=yes&saleschannelid=2&extraevents=&edit=yes&oncompletion=orderdetail&accesskey=4a7d51a228f1d9cdda0cf251&signature=3d766a10e8d3342b2aefc74d217b541e664b67154b12f9b25f4a666c243a056c"
+      "datum": null,
+      "knop": null,
+      "href": null
      },
      {
-      "datum": "wo. 30-12-2026 | 20:00 - 22:10",
-      "knop": "Wachtlijst",
-      "href": "https://apps.ticketmatic.com/widgets/schaffelaartheater/addtickets?l=NL&returnurl=https%3a%2f%2fschaffelaartheater.nl%2fagenda%2f&skinid=1&event=12183&flow=basketwithcheckout&reservemoretickets=yes&saleschannelid=2&extraevents=&edit=yes&oncompletion=orderdetail&accesskey=4a7d51a228f1d9cdda0cf251&signature=4eeb08da547dcaaeb916faefd4643308e23510a9b1ba47e2e1a4d1e2d3b79f4d"
-     },
-     {
-      "datum": "do. 20-05-2027 | 20:00 - 22:10",
-      "knop": "Kaarten",
-      "href": "https://apps.ticketmatic.com/widgets/schaffelaartheater/addtickets?l=NL&returnurl=https%3a%2f%2fschaffelaartheater.nl%2fagenda%2f&skinid=1&event=12342&flow=basketwithcheckout&reservemoretickets=yes&saleschannelid=2&extraevents=&edit=yes&oncompletion=orderdetail&accesskey=4a7d51a228f1d9cdda0cf251&signature=75e1fcfb999b98a3594c8ca522d7bd80dd715af9c16a3879f7a55cd332c67b1d"
+      "datum": null,
+      "knop": null,
+      "href": null
      }
     ]
    }
@@ -345,7 +342,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/bee-gees-by-maincourse-2026-1/": {
-   "opgehaaldOp": "2026-12-24T04:24:11.672Z",
+   "opgehaaldOp": "2026-12-31T04:21:40.659Z",
    "data": {
     "titel": "Bee Gees by MainCourse - 2026",
     "onder": "You should be dancing (Reprise)",
@@ -1369,7 +1366,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/feestelijke-seizoensopening-26-27/": {
-   "opgehaaldOp": "2026-12-24T04:24:08.733Z",
+   "opgehaaldOp": "2026-12-31T04:21:37.761Z",
    "data": {
     "titel": "Feestelijke Seizoensopening 26|27",
     "onder": null,
@@ -1692,7 +1689,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/horeca-arrangement-bij-sing-en-swing-mamma-mia/": {
-   "opgehaaldOp": "2026-12-24T04:24:09.652Z",
+   "opgehaaldOp": "2026-12-31T04:21:38.730Z",
    "data": {
     "titel": "Horeca arrangement bij Sing en swing Mamma Mia",
     "onder": null,
@@ -1865,7 +1862,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/johnny-de-mol/": {
-   "opgehaaldOp": "2026-12-29T04:28:57.079Z",
+   "opgehaaldOp": "2026-12-31T04:21:32.846Z",
    "data": {
     "titel": "Johnny de Mol",
     "onder": "Goed dat jij bestaat!",
@@ -2036,7 +2033,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/kor-hoebe/": {
-   "opgehaaldOp": "2026-12-27T04:27:27.429Z",
+   "opgehaaldOp": "2026-12-31T04:21:25.643Z",
    "data": {
     "titel": "Kor Hoebe",
     "onder": "Korrelatie",
@@ -2044,7 +2041,7 @@
      "cabaret"
     ],
     "zaal": "BDUmedia Grote Zaal",
-    "prijs": "Normaal € 31,50",
+    "prijs": "Normaal € 27,50",
     "rijen": [
      {
       "datum": "di. 14-09-2027 | 20:00",
@@ -2196,7 +2193,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/martijn-koning/": {
-   "opgehaaldOp": "2026-12-29T04:28:42.035Z",
+   "opgehaaldOp": "2026-12-31T04:21:31.818Z",
    "data": {
     "titel": "Martijn Koning",
     "onder": "Overprikkeld",
@@ -2305,7 +2302,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/milene-van-der-smissen-de-schnabbelkoningin/": {
-   "opgehaaldOp": "2026-12-29T04:29:02.090Z",
+   "opgehaaldOp": "2026-12-31T04:21:33.797Z",
    "data": {
     "titel": "Milène van der Smissen - De Schnabbelkoningin",
     "onder": "Nationaal Theaterweekend",
@@ -2345,7 +2342,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/moeders-of-loeders/": {
-   "opgehaaldOp": "2026-12-24T04:24:04.609Z",
+   "opgehaaldOp": "2026-12-31T04:21:35.647Z",
    "data": {
     "titel": "Moeders of Loeders",
     "onder": "Terug in het theater!",
@@ -2620,7 +2617,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/ontroerende-adagio-s/": {
-   "opgehaaldOp": "2026-12-24T04:24:07.772Z",
+   "opgehaaldOp": "2026-12-31T04:21:36.791Z",
    "data": {
     "titel": "Ontroerende Adagio's",
     "onder": "Koffieconcert",
@@ -2644,7 +2641,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/opera-highlights/": {
-   "opgehaaldOp": "2026-12-24T04:24:10.754Z",
+   "opgehaaldOp": "2026-12-31T04:21:39.776Z",
    "data": {
     "titel": "Opera Highlights",
     "onder": "Koffieconcert",
@@ -2720,13 +2717,13 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/peter-pannekoek/": {
-   "opgehaaldOp": "2026-12-30T04:24:35.865Z",
+   "opgehaaldOp": "2026-12-31T04:21:24.646Z",
    "data": {
     "titel": "Peter Pannekoek",
     "onder": "Demonen (Try-Out)",
     "genres": [],
     "zaal": "BDUmedia Grote Zaal",
-    "prijs": "Entree € 29,50 Normaal € 29,50",
+    "prijs": "Normaal € 29,50 Entree € 29,50",
     "rijen": [
      {
       "datum": "do. 15-04-2027 | 20:00",
@@ -3013,7 +3010,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/roel-jos-maalderink/": {
-   "opgehaaldOp": "2026-12-30T04:24:37.846Z",
+   "opgehaaldOp": "2026-12-31T04:21:26.643Z",
    "data": {
     "titel": "Roel & Jos Maalderink",
     "onder": "Verbroedering",
@@ -3233,7 +3230,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/tbs-met-job-knoester/": {
-   "opgehaaldOp": "2026-12-29T04:29:03.946Z",
+   "opgehaaldOp": "2026-12-31T04:21:34.632Z",
    "data": {
     "titel": "TBS met Job Knoester",
     "onder": null,
@@ -3379,7 +3376,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/the-johnny-cash-experience/": {
-   "opgehaaldOp": "2026-12-29T04:28:21.027Z",
+   "opgehaaldOp": "2026-12-31T04:21:30.793Z",
    "data": {
     "titel": "The Johnny Cash Experience",
     "onder": "The Story of The Man in Black",
@@ -3700,7 +3697,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/valentina-toth/": {
-   "opgehaaldOp": "2026-12-29T04:28:04.063Z",
+   "opgehaaldOp": "2026-12-31T04:21:28.761Z",
    "data": {
     "titel": "Valentina Tóth",
     "onder": "Revue Revanche",
