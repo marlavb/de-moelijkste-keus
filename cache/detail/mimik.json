@@ -105,44 +105,28 @@
    }
   },
   "https://www.mimik.nl/agenda/amelie-25th-anniversary": {
-   "opgehaaldOp": "2026-12-01T04:40:47.462Z",
+   "opgehaaldOp": "2027-01-01T04:26:53.030Z",
    "data": {
     "categorie": "Klassieker",
     "kop": "Amélie – 25th Anniversary",
-    "onder": "Jean-Pierre Jeunet",
-    "eersteStart": "2026-12-04T12:30:00.0000000",
+    "onder": "LAATSTE WEEK",
+    "eersteStart": "2027-01-01T20:30:00.0000000",
     "speeldata": [
      {
-      "datum": "2026-12-04",
-      "tijd": "12:30",
+      "datum": "2027-01-01",
+      "tijd": "20:30",
       "zaal": "Filmzaal 2",
       "prijs": "€ 13,00",
       "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10393652"
+      "href": "https://www.mimik.nl/tickets?programId=10397444"
      },
      {
-      "datum": "2026-12-05",
-      "tijd": "18:50",
-      "zaal": "Filmzaal 2",
+      "datum": "2027-01-06",
+      "tijd": "14:00",
+      "zaal": "Theaterzaal",
       "prijs": "€ 13,00",
       "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10393653"
-     },
-     {
-      "datum": "2026-12-06",
-      "tijd": "16:10",
-      "zaal": "Filmzaal 1",
-      "prijs": "€ 13,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10393651"
-     },
-     {
-      "datum": "2026-12-09",
-      "tijd": "12:30",
-      "zaal": "Filmzaal 2",
-      "prijs": "€ 13,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10393654"
+      "href": "https://www.mimik.nl/tickets?programId=10397445"
      }
     ]
    }
@@ -602,7 +586,7 @@
    }
   },
   "https://www.mimik.nl/agenda/clean-pete-parelvissers": {
-   "opgehaaldOp": "2026-12-25T04:29:30.045Z",
+   "opgehaaldOp": "2027-01-01T04:26:40.010Z",
    "data": {
     "categorie": "Theaterconcert",
     "kop": "Clean Pete",
@@ -621,7 +605,7 @@
    }
   },
   "https://www.mimik.nl/agenda/club-classique-abdelkader-benali": {
-   "opgehaaldOp": "2026-12-25T04:29:33.918Z",
+   "opgehaaldOp": "2027-01-01T04:26:44.120Z",
    "data": {
     "categorie": "Theaterconcert",
     "kop": "Club Classique & Abdelkader Benali",
@@ -743,7 +727,7 @@
    }
   },
   "https://www.mimik.nl/agenda/dawn-collective": {
-   "opgehaaldOp": "2026-12-25T04:29:39.894Z",
+   "opgehaaldOp": "2027-01-01T04:26:49.967Z",
    "data": {
     "categorie": "Theater",
     "kop": "Dawn Collective",
@@ -800,7 +784,7 @@
    }
   },
   "https://www.mimik.nl/agenda/de-facto-april": {
-   "opgehaaldOp": "2026-12-25T04:29:35.922Z",
+   "opgehaaldOp": "2027-01-01T04:26:45.979Z",
    "data": {
     "categorie": "Special",
     "kop": "De Facto",
@@ -954,21 +938,13 @@
    }
   },
   "https://www.mimik.nl/agenda/dikkie-dik-3-dikkie-dik-krijgt-bezoek-3": {
-   "opgehaaldOp": "2026-12-31T04:24:06.651Z",
+   "opgehaaldOp": "2027-01-01T04:26:37.228Z",
    "data": {
     "categorie": "Junior",
     "kop": "Dikkie Dik 3: Dikkie Dik krijgt bezoek (3+)",
     "onder": "Joost van den Bosch",
-    "eersteStart": "2026-12-31T10:40:00.0000000",
+    "eersteStart": "2027-01-01T14:00:00.0000000",
     "speeldata": [
-     {
-      "datum": "2026-12-31",
-      "tijd": "10:40",
-      "zaal": "Filmzaal 2",
-      "prijs": "€ 9,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10395111"
-     },
      {
       "datum": "2027-01-01",
       "tijd": "14:00",
@@ -2160,6 +2136,25 @@
     ]
    }
   },
+  "https://www.mimik.nl/agenda/iffr-preview-tender-loving-care": {
+   "opgehaaldOp": "2027-01-01T04:26:39.250Z",
+   "data": {
+    "categorie": "Film",
+    "kop": "IFFR Preview: Tender Loving Care",
+    "onder": "Mike Leigh",
+    "eersteStart": "2027-01-13T00:00:00.0000000",
+    "speeldata": [
+     {
+      "datum": "2027-01-13",
+      "tijd": null,
+      "zaal": null,
+      "prijs": null,
+      "knop": null,
+      "href": null
+     }
+    ]
+   }
+  },
   "https://www.mimik.nl/agenda/ink": {
    "opgehaaldOp": "2026-12-11T04:30:23.917Z",
    "data": {
@@ -2180,7 +2175,7 @@
    }
   },
   "https://www.mimik.nl/agenda/jaco-benckhuijsen-met-adam-quartet": {
-   "opgehaaldOp": "2026-12-25T04:29:41.071Z",
+   "opgehaaldOp": "2027-01-01T04:26:51.055Z",
    "data": {
     "categorie": "Theaterconcert",
     "kop": "Jaco Benckhuijsen met ADAM Quartet",
@@ -2218,7 +2213,7 @@
    }
   },
   "https://www.mimik.nl/agenda/johan-goossens": {
-   "opgehaaldOp": "2026-12-25T04:29:39.257Z",
+   "opgehaaldOp": "2027-01-01T04:26:49.129Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Johan Goossens",
@@ -2454,7 +2449,7 @@
    }
   },
   "https://www.mimik.nl/agenda/lazy-sunday-ontbijt": {
-   "opgehaaldOp": "2026-12-25T04:29:42.860Z",
+   "opgehaaldOp": "2027-01-01T04:26:51.869Z",
    "data": {
     "categorie": "Special",
     "kop": "Lazy Sunday Ontbijt",
@@ -2521,7 +2516,7 @@
    }
   },
   "https://www.mimik.nl/agenda/ludwig-bindervoet": {
-   "opgehaaldOp": "2026-12-25T04:29:30.977Z",
+   "opgehaaldOp": "2027-01-01T04:26:41.134Z",
    "data": {
     "categorie": "Fysiek theater",
     "kop": "Ludwig Bindervoet",
@@ -2877,21 +2872,13 @@
    }
   },
   "https://www.mimik.nl/agenda/missie-muizenjacht-6": {
-   "opgehaaldOp": "2026-12-31T04:24:07.551Z",
+   "opgehaaldOp": "2027-01-01T04:26:38.022Z",
    "data": {
     "categorie": "Junior",
     "kop": "Missie Muizenjacht (6+)",
-    "onder": "Henrik Martin Dahlsbakken",
-    "eersteStart": "2026-12-31T13:20:00.0000000",
+    "onder": "LAATSTE WEEK",
+    "eersteStart": "2027-01-02T13:20:00.0000000",
     "speeldata": [
-     {
-      "datum": "2026-12-31",
-      "tijd": "13:20",
-      "zaal": "Filmzaal 3",
-      "prijs": "€ 9,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10396366"
-     },
      {
       "datum": "2027-01-02",
       "tijd": "13:20",
@@ -3190,7 +3177,7 @@
    }
   },
   "https://www.mimik.nl/agenda/pieter-verelst": {
-   "opgehaaldOp": "2026-12-27T04:30:16.343Z",
+   "opgehaaldOp": "2027-01-01T04:26:36.304Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Pieter Verelst",
@@ -3723,7 +3710,7 @@
    }
   },
   "https://www.mimik.nl/agenda/sara-kroos-gelukskoekje": {
-   "opgehaaldOp": "2026-12-25T04:29:36.918Z",
+   "opgehaaldOp": "2027-01-01T04:26:47.123Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Sara Kroos",
@@ -3761,7 +3748,7 @@
    }
   },
   "https://www.mimik.nl/agenda/sem-konijn": {
-   "opgehaaldOp": "2026-12-25T04:29:32.980Z",
+   "opgehaaldOp": "2027-01-01T04:26:43.009Z",
    "data": {
     "categorie": "Muziektheater",
     "kop": "Sem Konijn",
@@ -3899,7 +3886,7 @@
    }
   },
   "https://www.mimik.nl/agenda/studio-figur-dawn-collective": {
-   "opgehaaldOp": "2026-12-31T04:24:05.635Z",
+   "opgehaaldOp": "2027-01-01T04:26:34.957Z",
    "data": {
     "categorie": "Junior",
     "kop": "Studio Figur - Dawn Collective",
@@ -3911,8 +3898,8 @@
       "tijd": "15:00",
       "zaal": "Theaterzaal",
       "prijs": "€ 0,00",
-      "knop": "Reserveer",
-      "href": "https://www.mimik.nl/tickets?programId=10350461"
+      "knop": "Uitverkocht",
+      "href": null
      }
     ]
    }
@@ -4338,7 +4325,7 @@
    }
   },
   "https://www.mimik.nl/agenda/theater-bellevue": {
-   "opgehaaldOp": "2026-12-25T04:29:34.936Z",
+   "opgehaaldOp": "2027-01-01T04:26:45.129Z",
    "data": {
     "categorie": "Theater",
     "kop": "Theater Bellevue",
@@ -4357,7 +4344,7 @@
    }
   },
   "https://www.mimik.nl/agenda/theater-rotterdam-de-coproducers": {
-   "opgehaaldOp": "2026-12-25T04:29:38.088Z",
+   "opgehaaldOp": "2027-01-01T04:26:48.302Z",
    "data": {
     "categorie": "Dans",
     "kop": "Theater Rotterdam | de Coproducers",
@@ -4813,7 +4800,7 @@
    }
   },
   "https://www.mimik.nl/agenda/wina-ricardo": {
-   "opgehaaldOp": "2026-12-25T04:29:31.805Z",
+   "opgehaaldOp": "2027-01-01T04:26:42.051Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Wina Ricardo",
