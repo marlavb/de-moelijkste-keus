@@ -112,7 +112,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/alleen-maar-lieve-jongens-8plus": {
-   "opgehaaldOp": "2026-12-26T04:29:54.706Z",
+   "opgehaaldOp": "2027-01-02T04:24:48.555Z",
    "data": {
     "speeldata": [
      {
@@ -129,7 +129,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/amsterdam-burlesque-revue": {
-   "opgehaaldOp": "2026-12-26T04:30:01.718Z",
+   "opgehaaldOp": "2027-01-02T04:24:55.630Z",
    "data": {
     "speeldata": [
      {
@@ -163,7 +163,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/amsterdam-sinfonietta-ish-dance-collective": {
-   "opgehaaldOp": "2026-12-26T04:29:41.696Z",
+   "opgehaaldOp": "2027-01-02T04:24:34.676Z",
    "data": {
     "speeldata": [
      {
@@ -175,7 +175,7 @@
       "url": "https://apps.ticketmatic.com/widgets/zwolsetheaters/addtickets?edit=yes&event=72439&extraevents=72677%2c73907%2c72855&flow=basketwithcheckout&oncompletion=orderdetail&panels=customer%2cdelivery%2cpayment%2cvoucher&reservemoretickets=yes&returnurl=https%3a%2f%2fwww.zwolsetheaters.nl%2fprogramma%2f2026-2027%2famsterdam-sinfonietta-ish-dance-collective&saleschannelid=10000&skinid=10000&withauthentication=no&accesskey=eeff706e435ec82af08cd751&signature=c25610bfa21bd7b915849a51f4ee12dcf1e4eaaa8f05f989418a9cab0bb016f9&l=nl"
      }
     ],
-    "locatie": "Theater de Spiegel - Mateboerzaal",
+    "locatie": "Theater de Spiegel - Schagenzaal",
     "prijzen": "normaal: Van € 25,- tot € 39,50; jongeren t/m 35 jaar: € 15,-"
    }
   },
@@ -197,7 +197,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/anastasia-zwols-muziektheater": {
-   "opgehaaldOp": "2026-12-26T04:29:28.768Z",
+   "opgehaaldOp": "2027-01-02T04:24:23.739Z",
    "data": {
     "speeldata": [
      {
@@ -230,7 +230,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/anton-de-kom-mijn-vader": {
-   "opgehaaldOp": "2026-12-26T04:29:58.928Z",
+   "opgehaaldOp": "2027-01-02T04:24:52.873Z",
    "data": {
     "speeldata": [
      {
@@ -349,7 +349,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/banger-dan-ik-7plus": {
-   "opgehaaldOp": "2026-12-26T04:29:33.605Z",
+   "opgehaaldOp": "2027-01-02T04:24:26.549Z",
    "data": {
     "speeldata": [
      {
@@ -357,7 +357,7 @@
       "datum": "za 02 jan '27",
       "tijd": "13.45 uur",
       "prijs": "€ 14,50",
-      "knop": "Bestellen",
+      "knop": "Laatste kaarten",
       "url": "https://apps.ticketmatic.com/widgets/zwolsetheaters/addtickets?edit=yes&event=72406&extraevents=&flow=basketwithcheckout&oncompletion=orderdetail&panels=customer%2cdelivery%2cpayment%2cvoucher&reservemoretickets=yes&returnurl=https%3a%2f%2fwww.zwolsetheaters.nl%2fprogramma%2f2026-2027%2fbanger-dan-ik-7plus&saleschannelid=10000&skinid=10000&withauthentication=no&accesskey=eeff706e435ec82af08cd751&signature=5b473d8e6f2dd6d2aaadd66f41ec87b3953e19b585e7635b9e097974c667d6b3&l=nl"
      }
     ],
@@ -400,7 +400,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/beatrice-de-graaf-en-rik-peels": {
-   "opgehaaldOp": "2026-12-26T04:29:59.609Z",
+   "opgehaaldOp": "2027-01-02T04:24:53.544Z",
    "data": {
     "speeldata": [
      {
@@ -434,7 +434,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/behind-the-wall-conny-janssen-danst": {
-   "opgehaaldOp": "2026-12-26T04:29:50.694Z",
+   "opgehaaldOp": "2027-01-02T04:24:44.663Z",
    "data": {
     "speeldata": [
      {
@@ -446,7 +446,7 @@
       "url": "https://apps.ticketmatic.com/widgets/zwolsetheaters/addtickets?edit=yes&event=72559&extraevents=72691%2c72271%2c72892&flow=basketwithcheckout&oncompletion=orderdetail&panels=customer%2cdelivery%2cpayment%2cvoucher&reservemoretickets=yes&returnurl=https%3a%2f%2fwww.zwolsetheaters.nl%2fprogramma%2f2026-2027%2fbehind-the-wall-conny-janssen-danst&saleschannelid=10000&skinid=10000&withauthentication=no&accesskey=eeff706e435ec82af08cd751&signature=853c149d04bc7cf552841d05bca0aa92b00b3ae72ee1eb705fc0a7b69723c0c4&l=nl"
      }
     ],
-    "locatie": "Theater de Spiegel - Mateboerzaal",
+    "locatie": "Theater de Spiegel - Schagenzaal",
     "prijzen": "normaal: Van € 19,50 tot € 30,-; CJP: € 25,50"
    }
   },
@@ -536,7 +536,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/blackbox-3": {
-   "opgehaaldOp": "2026-12-30T04:27:19.418Z",
+   "opgehaaldOp": "2027-01-02T04:24:40.499Z",
    "data": {
     "speeldata": [
      {
@@ -604,7 +604,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/bleren-onder-de-peperbusse": {
-   "opgehaaldOp": "2026-12-26T04:29:36.635Z",
+   "opgehaaldOp": "2027-01-02T04:24:29.610Z",
    "data": {
     "speeldata": [
      {
@@ -705,7 +705,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/britta-maria": {
-   "opgehaaldOp": "2026-12-26T04:29:38.691Z",
+   "opgehaaldOp": "2027-01-02T04:24:31.627Z",
    "data": {
     "speeldata": [
      {
@@ -756,7 +756,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/burger-koekoek-zzuit-in-sio": {
-   "opgehaaldOp": "2026-12-26T04:29:35.563Z",
+   "opgehaaldOp": "2027-01-02T04:24:28.528Z",
    "data": {
     "speeldata": [
      {
@@ -832,7 +832,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/cats": {
-   "opgehaaldOp": "2026-12-26T04:29:31.181Z",
+   "opgehaaldOp": "2027-01-02T04:24:26.184Z",
    "data": {
     "speeldata": [
      {
@@ -856,7 +856,7 @@
       "datum": "vr 28 mei '27",
       "tijd": "20.00 uur",
       "prijs": "Van € 49,- tot € 99,-",
-      "knop": "Bestellen",
+      "knop": "Laatste kaarten",
       "url": "https://apps.ticketmatic.com/widgets/zwolsetheaters/addtickets?edit=yes&event=71967&extraevents=71980%2c71985&flow=basketwithcheckout&oncompletion=orderdetail&panels=customer%2cdelivery%2cpayment%2cvoucher&reservemoretickets=yes&returnurl=https%3a%2f%2fwww.zwolsetheaters.nl%2fprogramma%2f2026-2027%2fcats&saleschannelid=10000&skinid=10000&withauthentication=no&accesskey=eeff706e435ec82af08cd751&signature=c81554f75ac42cff82210261ad8ca3cc86b66f2273c66eed9fa88a55a0e0c686&l=nl"
      },
      {
@@ -884,7 +884,7 @@
       "url": "https://apps.ticketmatic.com/widgets/zwolsetheaters/addtickets?edit=yes&event=71969&extraevents=72904%2c71982&flow=basketwithcheckout&oncompletion=orderdetail&panels=customer%2cdelivery%2cpayment%2cvoucher&reservemoretickets=yes&returnurl=https%3a%2f%2fwww.zwolsetheaters.nl%2fprogramma%2f2026-2027%2fcats&saleschannelid=10000&skinid=10000&withauthentication=no&accesskey=eeff706e435ec82af08cd751&signature=5421473bb39f5f156e44e13f04f5d3a85470a844085fcc852632cff057eae84d&l=nl"
      }
     ],
-    "locatie": "Theater de Spiegel - Mateboerzaal",
+    "locatie": "Theater de Spiegel - Schagenzaal",
     "prijzen": "normaal: Van € 49,- tot € 104,-; CJP: Van € 79,50 tot € 85,-"
    }
   },
@@ -991,7 +991,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/damian-the-live-band": {
-   "opgehaaldOp": "2026-12-26T04:29:49.648Z",
+   "opgehaaldOp": "2027-01-02T04:24:43.614Z",
    "data": {
     "speeldata": [
      {
@@ -1042,7 +1042,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/daniel-arends-high-class-bitch": {
-   "opgehaaldOp": "2026-12-26T04:29:42.670Z",
+   "opgehaaldOp": "2027-01-02T04:24:35.641Z",
    "data": {
     "speeldata": [
      {
@@ -1054,7 +1054,7 @@
       "url": "https://apps.ticketmatic.com/widgets/zwolsetheaters/addtickets?edit=yes&event=72053&extraevents=72063&flow=basketwithcheckout&oncompletion=orderdetail&panels=customer%2cdelivery%2cpayment%2cvoucher&reservemoretickets=yes&returnurl=https%3a%2f%2fwww.zwolsetheaters.nl%2fprogramma%2f2026-2027%2fdaniel-arends-high-class-bitch&saleschannelid=10000&skinid=10000&withauthentication=no&accesskey=eeff706e435ec82af08cd751&signature=82a255506a7cef793879c757c10978a55853c53212f5f6ba9abc379a3ac8d142&l=nl"
      }
     ],
-    "locatie": "Theater de Spiegel - Mateboerzaal",
+    "locatie": "Theater de Spiegel - Schagenzaal",
     "prijzen": "normaal: Van € 20,50 tot € 31,-; CJP: € 26,50"
    }
   },
@@ -1245,7 +1245,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/de-matthaeus-phion": {
-   "opgehaaldOp": "2026-12-26T04:29:47.685Z",
+   "opgehaaldOp": "2027-01-02T04:24:41.631Z",
    "data": {
     "speeldata": [
      {
@@ -1257,7 +1257,7 @@
       "url": "https://apps.ticketmatic.com/widgets/zwolsetheaters/addtickets?edit=yes&event=72303&extraevents=72884%2c72687&flow=basketwithcheckout&oncompletion=orderdetail&panels=customer%2cdelivery%2cpayment%2cvoucher&reservemoretickets=yes&returnurl=https%3a%2f%2fwww.zwolsetheaters.nl%2fprogramma%2f2026-2027%2fde-matthaeus-phion&saleschannelid=10000&skinid=10000&withauthentication=no&accesskey=eeff706e435ec82af08cd751&signature=d4d552fa84593548ce21acf08b588f7e82eb97f2ad9db16010672edcca4ac0bf&l=nl"
      }
     ],
-    "locatie": "Theater de Spiegel - Mateboerzaal",
+    "locatie": "Theater de Spiegel - Schagenzaal",
     "prijzen": "normaal: Van € 26,50 tot € 57,50; jongeren t/m 30 jaar: € 15,-"
    }
   },
@@ -1530,7 +1530,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/djangan": {
-   "opgehaaldOp": "2026-12-26T04:29:53.713Z",
+   "opgehaaldOp": "2027-01-02T04:24:47.680Z",
    "data": {
     "speeldata": [
      {
@@ -1622,7 +1622,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/efteling-vertelt-baron-1898": {
-   "opgehaaldOp": "2026-12-26T04:29:24.584Z",
+   "opgehaaldOp": "2027-01-02T04:24:19.573Z",
    "data": {
     "speeldata": [
      {
@@ -1647,7 +1647,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/eigenlijk-viggo-waas-ea": {
-   "opgehaaldOp": "2026-12-26T04:29:57.709Z",
+   "opgehaaldOp": "2027-01-02T04:24:51.629Z",
    "data": {
     "speeldata": [
      {
@@ -1749,7 +1749,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/francois-joubert-caillet-en-philippe-grisvard-organisatie-oude-muziek": {
-   "opgehaaldOp": "2026-12-26T04:29:39.608Z",
+   "opgehaaldOp": "2027-01-02T04:24:32.528Z",
    "data": {
     "speeldata": [
      {
@@ -2223,7 +2223,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/jimmy-nelson": {
-   "opgehaaldOp": "2026-12-26T04:29:44.711Z",
+   "opgehaaldOp": "2027-01-02T04:24:37.642Z",
    "data": {
     "speeldata": [
      {
@@ -2231,11 +2231,11 @@
       "datum": "za 27 feb '27",
       "tijd": "20.00 uur",
       "prijs": "Van € 25,- tot € 39,50",
-      "knop": "Bestellen",
+      "knop": "Laatste kaarten",
       "url": "https://apps.ticketmatic.com/widgets/zwolsetheaters/addtickets?edit=yes&event=72440&extraevents=72679%2c72857&flow=basketwithcheckout&oncompletion=orderdetail&panels=customer%2cdelivery%2cpayment%2cvoucher&reservemoretickets=yes&returnurl=https%3a%2f%2fwww.zwolsetheaters.nl%2fprogramma%2f2026-2027%2fjimmy-nelson&saleschannelid=10000&skinid=10000&withauthentication=no&accesskey=eeff706e435ec82af08cd751&signature=0d998cc848e236d33075e2e0c798d26d4a4dac89b797268e78a5f6be79e44792&l=nl"
      }
     ],
-    "locatie": "Theater de Spiegel - Mateboerzaal",
+    "locatie": "Theater de Spiegel - Schagenzaal",
     "prijzen": "normaal: Van € 25,- tot € 39,50"
    }
   },
@@ -2274,7 +2274,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/joosen-en-de-jager": {
-   "opgehaaldOp": "2026-12-26T04:29:48.690Z",
+   "opgehaaldOp": "2027-01-02T04:24:42.634Z",
    "data": {
     "speeldata": [
      {
@@ -2325,7 +2325,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/juliet": {
-   "opgehaaldOp": "2026-12-26T04:29:56.687Z",
+   "opgehaaldOp": "2027-01-02T04:24:50.669Z",
    "data": {
     "speeldata": [
      {
@@ -2593,7 +2593,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/kylian-introdans": {
-   "opgehaaldOp": "2026-12-26T04:29:26.712Z",
+   "opgehaaldOp": "2027-01-02T04:24:21.731Z",
    "data": {
     "speeldata": [
      {
@@ -2613,7 +2613,7 @@
       "url": "https://apps.ticketmatic.com/widgets/zwolsetheaters/addtickets?edit=yes&event=72568&extraevents=72124%2c72881%2c72684&flow=basketwithcheckout&oncompletion=orderdetail&panels=customer%2cdelivery%2cpayment%2cvoucher&reservemoretickets=yes&returnurl=https%3a%2f%2fwww.zwolsetheaters.nl%2fprogramma%2f2026-2027%2fkylian-introdans&saleschannelid=10000&skinid=10000&withauthentication=no&accesskey=eeff706e435ec82af08cd751&signature=00a5a094b4309ca316fd9392459b70e6885c7639b2de832f7e81300f53453e52&l=nl"
      }
     ],
-    "locatie": "Theater de Spiegel - Mateboerzaal",
+    "locatie": "Theater de Spiegel - Schagenzaal",
     "prijzen": "normaal: Van € 22,- tot € 33,50; CJP: € 28,50"
    }
   },
@@ -2915,7 +2915,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/marije-bruinsma": {
-   "opgehaaldOp": "2026-12-26T04:29:46.551Z",
+   "opgehaaldOp": "2027-01-02T04:24:39.484Z",
    "data": {
     "speeldata": [
      {
@@ -2983,7 +2983,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/maya-show-1plus": {
-   "opgehaaldOp": "2026-12-26T04:29:27.573Z",
+   "opgehaaldOp": "2027-01-02T04:24:22.566Z",
    "data": {
     "speeldata": [
      {
@@ -3008,7 +3008,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/meester-mark": {
-   "opgehaaldOp": "2026-12-26T04:29:52.684Z",
+   "opgehaaldOp": "2027-01-02T04:24:46.639Z",
    "data": {
     "speeldata": [
      {
@@ -3406,7 +3406,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/neil-yount-tribute-band-zzuit-in-sio": {
-   "opgehaaldOp": "2026-12-26T04:29:55.571Z",
+   "opgehaaldOp": "2027-01-02T04:24:49.555Z",
    "data": {
     "speeldata": [
      {
@@ -3593,7 +3593,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/nu-is-het-nog-rustig-8plus-theater-artemis": {
-   "opgehaaldOp": "2026-12-26T04:29:34.721Z",
+   "opgehaaldOp": "2027-01-02T04:24:27.688Z",
    "data": {
     "speeldata": [
      {
@@ -3605,7 +3605,7 @@
       "url": "https://apps.ticketmatic.com/widgets/zwolsetheaters/addtickets?edit=yes&event=72611&extraevents=73706&flow=basketwithcheckout&oncompletion=orderdetail&panels=customer%2cdelivery%2cpayment%2cvoucher&reservemoretickets=yes&returnurl=https%3a%2f%2fwww.zwolsetheaters.nl%2fprogramma%2f2026-2027%2fnu-is-het-nog-rustig-8plus-theater-artemis&saleschannelid=10000&skinid=10000&withauthentication=no&accesskey=eeff706e435ec82af08cd751&signature=a9a0cef56a8c6bc8da522ccdd9c9fe000f79d7efc5a0ebb0f33c802e44aba5cb&l=nl"
      }
     ],
-    "locatie": "Theater de Spiegel - Mateboerzaal",
+    "locatie": "Theater de Spiegel - Schagenzaal",
     "prijzen": "normaal: € 19,50; kinderprijs (t/m 14 jaar): € 15,-; jongeren t/m 35 jaar: € 15,-"
    }
   },
@@ -3660,7 +3660,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/op-zoek-naar-bezoek-4plus": {
-   "opgehaaldOp": "2026-12-26T04:29:29.570Z",
+   "opgehaaldOp": "2027-01-02T04:24:24.548Z",
    "data": {
     "speeldata": [
      {
@@ -3828,7 +3828,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/pieter-jouke": {
-   "opgehaaldOp": "2026-12-26T04:29:40.677Z",
+   "opgehaaldOp": "2027-01-02T04:24:33.612Z",
    "data": {
     "speeldata": [
      {
@@ -3938,7 +3938,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/ratas-del-viejo-mundo-organisatie-oude-muziek": {
-   "opgehaaldOp": "2026-12-26T04:29:51.619Z",
+   "opgehaaldOp": "2027-01-02T04:24:45.535Z",
    "data": {
     "speeldata": [
      {
@@ -4235,7 +4235,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/roxeanne-hazes": {
-   "opgehaaldOp": "2026-12-26T04:29:43.697Z",
+   "opgehaaldOp": "2027-01-02T04:24:36.607Z",
    "data": {
     "speeldata": [
      {
@@ -4269,7 +4269,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/sadettin-k": {
-   "opgehaaldOp": "2026-12-26T04:29:37.724Z",
+   "opgehaaldOp": "2027-01-02T04:24:30.717Z",
    "data": {
     "speeldata": [
      {
@@ -4820,7 +4820,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/the-dutch-tenors": {
-   "opgehaaldOp": "2026-12-26T04:29:45.747Z",
+   "opgehaaldOp": "2027-01-02T04:24:38.672Z",
    "data": {
     "speeldata": [
      {
@@ -4832,7 +4832,7 @@
       "url": "https://apps.ticketmatic.com/widgets/zwolsetheaters/addtickets?edit=yes&event=72292&extraevents=72682%2c72876&flow=basketwithcheckout&oncompletion=orderdetail&panels=customer%2cdelivery%2cpayment%2cvoucher&reservemoretickets=yes&returnurl=https%3a%2f%2fwww.zwolsetheaters.nl%2fprogramma%2f2026-2027%2fthe-dutch-tenors&saleschannelid=10000&skinid=10000&withauthentication=no&accesskey=eeff706e435ec82af08cd751&signature=2a648acced342f0b2ad0fbfbe60719afc4e6b9225b66f25879c6c365ef0b9bcb&l=nl"
      }
     ],
-    "locatie": "Theater de Spiegel - Mateboerzaal",
+    "locatie": "Theater de Spiegel - Schagenzaal",
     "prijzen": "normaal: Van € 26,- tot € 39,50; CJP: € 33,50"
    }
   },
@@ -4904,7 +4904,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/the-sunshine-boys": {
-   "opgehaaldOp": "2026-12-26T04:29:25.732Z",
+   "opgehaaldOp": "2027-01-02T04:24:20.727Z",
    "data": {
     "speeldata": [
      {
@@ -4912,7 +4912,7 @@
       "datum": "di 26 jan '27",
       "tijd": "20.00 uur",
       "prijs": "Van € 25,50 tot € 39,50",
-      "knop": "Bestellen",
+      "knop": "Laatste kaarten",
       "url": "https://apps.ticketmatic.com/widgets/zwolsetheaters/addtickets?edit=yes&event=72210&extraevents=72669%2c72843&flow=basketwithcheckout&oncompletion=orderdetail&panels=customer%2cdelivery%2cpayment%2cvoucher&reservemoretickets=yes&returnurl=https%3a%2f%2fwww.zwolsetheaters.nl%2fprogramma%2f2026-2027%2fthe-sunshine-boys&saleschannelid=10000&skinid=10000&withauthentication=no&accesskey=eeff706e435ec82af08cd751&signature=eede7c019166f8407426249ea6ee629a13f4d360a6587758ef921aedbe45b3cf&l=nl"
      },
      {
@@ -4924,7 +4924,7 @@
       "url": "https://apps.ticketmatic.com/widgets/zwolsetheaters/addtickets?edit=yes&event=72211&extraevents=72670%2c72129%2c72844&flow=basketwithcheckout&oncompletion=orderdetail&panels=customer%2cdelivery%2cpayment%2cvoucher&reservemoretickets=yes&returnurl=https%3a%2f%2fwww.zwolsetheaters.nl%2fprogramma%2f2026-2027%2fthe-sunshine-boys&saleschannelid=10000&skinid=10000&withauthentication=no&accesskey=eeff706e435ec82af08cd751&signature=0d67109008191a3af7547aad29b1ad736e1456eff38ef202e4907c4edddeb00b&l=nl"
      }
     ],
-    "locatie": "Theater de Spiegel - Mateboerzaal",
+    "locatie": "Theater de Spiegel - Schagenzaal",
     "prijzen": "normaal: Van € 25,50 tot € 39,50; CJP: € 33,50"
    }
   },
@@ -5267,33 +5267,9 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2026-2027/ver-wondersteboven-podium": {
-   "opgehaaldOp": "2026-12-26T04:29:31.486Z",
+   "opgehaaldOp": "2027-01-02T04:24:18.368Z",
    "data": {
     "speeldata": [
-     {
-      "id": 73852,
-      "datum": "ma 28 dec '26",
-      "tijd": "10.30 uur",
-      "prijs": null,
-      "knop": "Gratis",
-      "url": ""
-     },
-     {
-      "id": 73860,
-      "datum": "di 29 dec '26",
-      "tijd": "10.30 uur",
-      "prijs": null,
-      "knop": "Gratis",
-      "url": ""
-     },
-     {
-      "id": 73861,
-      "datum": "wo 30 dec '26",
-      "tijd": "10.30 uur",
-      "prijs": null,
-      "knop": "Gratis",
-      "url": ""
-     },
      {
       "id": 73862,
       "datum": "za 02 jan '27",
@@ -5692,23 +5668,6 @@
     "prijzen": "normaal: € 4,50"
    }
   },
-  "https://www.zwolsetheaters.nl/programma/2026-2027/your-playlist": {
-   "opgehaaldOp": "2026-12-11T04:29:30.033Z",
-   "data": {
-    "speeldata": [
-     {
-      "id": 72944,
-      "datum": "za 12 dec '26",
-      "tijd": "20.00 uur",
-      "prijs": "Van € 20,- tot € 30,-",
-      "knop": "Laatste kaarten",
-      "url": "https://apps.ticketmatic.com/widgets/zwolsetheaters/addtickets?edit=yes&event=72944&extraevents=73047%2c73048&flow=basketwithcheckout&oncompletion=orderdetail&panels=customer%2cdelivery%2cpayment%2cvoucher&reservemoretickets=yes&returnurl=https%3a%2f%2fwww.zwolsetheaters.nl%2fprogramma%2f2026-2027%2fyour-playlist&saleschannelid=10000&skinid=10000&withauthentication=no&accesskey=eeff706e435ec82af08cd751&signature=1970cea6d3696487076e5e044fc5650770dc09599576c0a72b55fc7f15e33d97&l=nl"
-     }
-    ],
-    "locatie": "Theater de Spiegel - Mateboerzaal",
-    "prijzen": "normaal: Van € 20,- tot € 30,-"
-   }
-  },
   "https://www.zwolsetheaters.nl/programma/2026-2027/yunas-aktas": {
    "opgehaaldOp": "2026-12-30T04:27:32.447Z",
    "data": {
@@ -5836,7 +5795,7 @@
    }
   },
   "https://www.zwolsetheaters.nl/programma/2027-2028/esther-van-der-voort": {
-   "opgehaaldOp": "2026-12-26T04:30:00.586Z",
+   "opgehaaldOp": "2027-01-02T04:24:54.532Z",
    "data": {
     "speeldata": [
      {
@@ -5848,7 +5807,7 @@
       "url": "https://apps.ticketmatic.com/widgets/zwolsetheaters/addtickets?edit=yes&event=73858&extraevents=&flow=basketwithcheckout&oncompletion=orderdetail&panels=customer%2cdelivery%2cpayment%2cvoucher&reservemoretickets=yes&returnurl=https%3a%2f%2fwww.zwolsetheaters.nl%2fprogramma%2f2027-2028%2festher-van-der-voort&saleschannelid=10000&skinid=10000&withauthentication=no&accesskey=eeff706e435ec82af08cd751&signature=a538a32d54eaa68028b97f29fdf5203954ad4dedea55340378fa0b8ad720e3bf&l=nl"
      }
     ],
-    "locatie": "Theater de Spiegel - Mateboerzaal",
+    "locatie": "Theater de Spiegel - Schagenzaal",
     "prijzen": "normaal: Van € 14,50 tot € 29,50; CJP: € 25,-"
    }
   },

@@ -2,7 +2,7 @@
  "theaterId": "schaffelaar",
  "items": {
   "https://schaffelaartheater.nl/agenda/3js/": {
-   "opgehaaldOp": "2026-12-29T04:28:05.072Z",
+   "opgehaaldOp": "2027-01-02T04:22:26.484Z",
    "data": {
     "titel": "3JS",
     "onder": "20 jaar 3JS",
@@ -531,7 +531,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/buddy-vedder-shelley-bos-al-het-blauw-van-de-hemel/": {
-   "opgehaaldOp": "2026-12-29T04:29:09.933Z",
+   "opgehaaldOp": "2027-01-02T04:22:34.349Z",
    "data": {
     "titel": "Al het blauw van de hemel",
     "onder": "Buddy Vedder & Shelley Bos",
@@ -646,7 +646,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/coming-on-strong/": {
-   "opgehaaldOp": "2026-12-26T04:27:33.294Z",
+   "opgehaaldOp": "2027-01-02T04:22:37.742Z",
    "data": {
     "titel": "Coming on Strong!",
     "onder": "Onze Earring",
@@ -720,7 +720,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/daan-van-der-hoeven/": {
-   "opgehaaldOp": "2026-12-29T04:28:11.059Z",
+   "opgehaaldOp": "2027-01-02T04:22:27.496Z",
    "data": {
     "titel": "Daan van der Hoeven",
     "onder": "Mensenmens",
@@ -732,7 +732,7 @@
     "rijen": [
      {
       "datum": "vr. 08-01-2027 | 20:00",
-      "knop": "Kaarten",
+      "knop": "Laatste kaarten",
       "href": "https://apps.ticketmatic.com/widgets/schaffelaartheater/addtickets?l=NL&returnurl=https%3a%2f%2fschaffelaartheater.nl%2fagenda%2f&skinid=1&event=12195&flow=basketwithcheckout&reservemoretickets=yes&saleschannelid=2&extraevents=&edit=yes&oncompletion=orderdetail&accesskey=4a7d51a228f1d9cdda0cf251&signature=cf78eb5f760b63b0b93e318da1e07d2dcad470bf7cf35bb0570e84e607b7cddc"
      }
     ]
@@ -764,7 +764,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/dance-floor/": {
-   "opgehaaldOp": "2026-12-26T04:27:34.607Z",
+   "opgehaaldOp": "2027-01-02T04:22:38.374Z",
    "data": {
     "titel": "Dance Floor",
     "onder": "TIME!",
@@ -788,7 +788,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/dance-studio-imove/": {
-   "opgehaaldOp": "2026-12-26T04:27:35.647Z",
+   "opgehaaldOp": "2027-01-02T04:22:39.075Z",
    "data": {
     "titel": "Dance Studio Imove",
     "onder": "Dancing through decades",
@@ -873,7 +873,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/de-grote-jaren-80-show/": {
-   "opgehaaldOp": "2026-12-29T04:28:33.281Z",
+   "opgehaaldOp": "2027-01-02T04:22:31.480Z",
    "data": {
     "titel": "De Grote Jaren 80 Show!",
     "onder": "Angela Groothuizen en Erik van der Hoff",
@@ -1011,7 +1011,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/de-ridder-zonder-billen-3/": {
-   "opgehaaldOp": "2026-12-29T04:28:53.138Z",
+   "opgehaaldOp": "2027-01-02T04:22:32.509Z",
    "data": {
     "titel": "De ridder zonder billen (3+)",
     "onder": null,
@@ -1811,7 +1811,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/jandino/": {
-   "opgehaaldOp": "2026-12-29T04:28:18.048Z",
+   "opgehaaldOp": "2027-01-02T04:22:29.451Z",
    "data": {
     "titel": "Jandino",
     "onder": "De Grote Jubileumshow",
@@ -2136,7 +2136,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/maarten-van-rossem/": {
-   "opgehaaldOp": "2026-12-29T04:29:05.939Z",
+   "opgehaaldOp": "2027-01-02T04:22:33.323Z",
    "data": {
     "titel": "Maarten van Rossem",
     "onder": "Theaterlezing",
@@ -2717,7 +2717,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/peter-pannekoek/": {
-   "opgehaaldOp": "2027-01-01T04:23:49.856Z",
+   "opgehaaldOp": "2027-01-02T04:22:24.316Z",
    "data": {
     "titel": "Peter Pannekoek",
     "onder": "Demonen (Try-Out)",
@@ -2809,7 +2809,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/quinn-en-aaron/": {
-   "opgehaaldOp": "2026-12-29T04:28:20.044Z",
+   "opgehaaldOp": "2027-01-02T04:22:30.461Z",
    "data": {
     "titel": "Quinn en Aaron",
     "onder": "Shorts De Theatershow",
@@ -2866,7 +2866,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/rhythm-of-the-dance/": {
-   "opgehaaldOp": "2026-12-26T04:27:36.776Z",
+   "opgehaaldOp": "2027-01-02T04:22:40.254Z",
    "data": {
     "titel": "Rhythm of the Dance",
     "onder": "The Christmas Show",
@@ -2988,7 +2988,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/roel-jos-maalderink-verplaatst/": {
-   "opgehaaldOp": "2026-12-26T04:27:32.683Z",
+   "opgehaaldOp": "2027-01-02T04:22:36.348Z",
    "data": {
     "titel": "Roel & Jos Maalderink - Verplaatst",
     "onder": null,
@@ -3010,7 +3010,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/roel-jos-maalderink/": {
-   "opgehaaldOp": "2027-01-01T04:23:50.810Z",
+   "opgehaaldOp": "2027-01-02T04:22:25.326Z",
    "data": {
     "titel": "Roel & Jos Maalderink",
     "onder": "Verbroedering",
@@ -3113,7 +3113,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/sherlock-holmes-deel-2/": {
-   "opgehaaldOp": "2026-12-26T04:27:30.663Z",
+   "opgehaaldOp": "2027-01-02T04:22:35.323Z",
    "data": {
     "titel": "Sherlock Holmes deel 2",
     "onder": null,
@@ -3572,7 +3572,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/toneelgroep-wik/": {
-   "opgehaaldOp": "2026-12-29T04:28:17.119Z",
+   "opgehaaldOp": "2027-01-02T04:22:28.518Z",
    "data": {
     "titel": "Toneelgroep WIK",
     "onder": null,
@@ -3594,7 +3594,7 @@
    }
   },
   "https://schaffelaartheater.nl/agenda/top-2000-live/": {
-   "opgehaaldOp": "2026-12-29T04:28:29.058Z",
+   "opgehaaldOp": "2027-01-02T04:22:23.475Z",
    "data": {
     "titel": "Top 2000 Live",
     "onder": "Listen to the Music",
@@ -3606,7 +3606,7 @@
     "rijen": [
      {
       "datum": "do. 14-01-2027 | 20:00",
-      "knop": "Uitverkocht",
+      "knop": "Wachtlijst",
       "href": "https://apps.ticketmatic.com/widgets/schaffelaartheater/addtickets?l=NL&returnurl=https%3a%2f%2fschaffelaartheater.nl%2fagenda%2f&skinid=1&event=12190&flow=basketwithcheckout&reservemoretickets=yes&saleschannelid=2&extraevents=&edit=yes&oncompletion=orderdetail&accesskey=4a7d51a228f1d9cdda0cf251&signature=983e7cdcd558ff923eaf056605e1b4881d77718a6e9ea77ca1873d760da06550"
      }
     ]

@@ -624,7 +624,7 @@
    }
   },
   "https://www.mimik.nl/agenda/club-lam-dolle-mina": {
-   "opgehaaldOp": "2026-12-26T04:30:14.084Z",
+   "opgehaaldOp": "2027-01-02T04:25:07.830Z",
    "data": {
     "categorie": "Theater",
     "kop": "Club Lam",
@@ -662,7 +662,7 @@
    }
   },
   "https://www.mimik.nl/agenda/compagnie-red-yellow-blue": {
-   "opgehaaldOp": "2026-12-26T04:30:20.218Z",
+   "opgehaaldOp": "2027-01-02T04:25:13.727Z",
    "data": {
     "categorie": "Theater",
     "kop": "Compagnie Red Yellow & Blue",
@@ -919,7 +919,7 @@
    }
   },
   "https://www.mimik.nl/agenda/dial-q-filmquiz-2027": {
-   "opgehaaldOp": "2026-12-02T04:38:24.831Z",
+   "opgehaaldOp": "2027-01-02T04:25:02.490Z",
    "data": {
     "categorie": "Quiz",
     "kop": "Dial Q Filmquiz",
@@ -938,21 +938,13 @@
    }
   },
   "https://www.mimik.nl/agenda/dikkie-dik-3-dikkie-dik-krijgt-bezoek-3": {
-   "opgehaaldOp": "2027-01-01T04:26:37.228Z",
+   "opgehaaldOp": "2027-01-02T04:25:01.041Z",
    "data": {
     "categorie": "Junior",
     "kop": "Dikkie Dik 3: Dikkie Dik krijgt bezoek (3+)",
     "onder": "Joost van den Bosch",
-    "eersteStart": "2027-01-01T14:00:00.0000000",
+    "eersteStart": "2027-01-02T10:40:00.0000000",
     "speeldata": [
-     {
-      "datum": "2027-01-01",
-      "tijd": "14:00",
-      "zaal": "Filmzaal 3",
-      "prijs": "€ 9,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10395112"
-     },
      {
       "datum": "2027-01-02",
       "tijd": "10:40",
@@ -1016,7 +1008,7 @@
    }
   },
   "https://www.mimik.nl/agenda/dorine-wiersma": {
-   "opgehaaldOp": "2026-12-26T04:30:16.264Z",
+   "opgehaaldOp": "2027-01-02T04:25:09.905Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Dorine Wiersma",
@@ -1196,7 +1188,7 @@
    }
   },
   "https://www.mimik.nl/agenda/ellen-ten-damme": {
-   "opgehaaldOp": "2026-12-26T04:30:11.133Z",
+   "opgehaaldOp": "2027-01-02T04:25:04.842Z",
    "data": {
     "categorie": "Theaterconcert",
     "kop": "Ellen ten Damme",
@@ -1234,7 +1226,7 @@
    }
   },
   "https://www.mimik.nl/agenda/emma-buysse-luna-joosten-guyland": {
-   "opgehaaldOp": "2026-12-26T04:30:17.131Z",
+   "opgehaaldOp": "2027-01-02T04:25:10.847Z",
    "data": {
     "categorie": "Theater",
     "kop": "Emma Buysse & Luna Joosten",
@@ -1253,7 +1245,7 @@
    }
   },
   "https://www.mimik.nl/agenda/eric-vloeimans": {
-   "opgehaaldOp": "2026-12-26T04:30:15.078Z",
+   "opgehaaldOp": "2027-01-02T04:25:08.827Z",
    "data": {
     "categorie": "Theaterconcert",
     "kop": "Eric Vloeimans",
@@ -1816,10 +1808,10 @@
    }
   },
   "https://www.mimik.nl/agenda/filmcursus-de-stijl": {
-   "opgehaaldOp": "2026-12-02T04:38:26.867Z",
+   "opgehaaldOp": "2027-01-02T04:25:17.824Z",
    "data": {
     "categorie": "Filmcursus",
-    "kop": "Filmcursus: De stijl",
+    "kop": "Filmcursus: De Stijl",
     "onder": "door filmjournalist Kevin Toma",
     "eersteStart": "2027-03-03T00:00:00.0000000",
     "speeldata": [
@@ -1830,6 +1822,38 @@
       "prijs": null,
       "knop": null,
       "href": null
+     },
+     {
+      "datum": "2027-03-03",
+      "tijd": "19:30",
+      "zaal": "Filmzaal 4",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10392246"
+     },
+     {
+      "datum": "2027-03-17",
+      "tijd": "19:30",
+      "zaal": "Filmzaal 4",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10392247"
+     },
+     {
+      "datum": "2027-03-31",
+      "tijd": "19:30",
+      "zaal": "Filmzaal 4",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10392248"
+     },
+     {
+      "datum": "2027-04-07",
+      "tijd": "19:30",
+      "zaal": "Filmzaal 4",
+      "prijs": "€ 13,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10392249"
      }
     ]
    }
@@ -2193,25 +2217,6 @@
     ]
    }
   },
-  "https://www.mimik.nl/agenda/jip-smit": {
-   "opgehaaldOp": "2026-12-11T04:30:21.871Z",
-   "data": {
-    "categorie": "Theater",
-    "kop": "Jip Smit",
-    "onder": "Motherland 3",
-    "eersteStart": "2026-12-11T20:00:00.0000000",
-    "speeldata": [
-     {
-      "datum": "2026-12-11",
-      "tijd": "20:00",
-      "zaal": "Theaterzaal",
-      "prijs": "€ 21,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10382935"
-     }
-    ]
-   }
-  },
   "https://www.mimik.nl/agenda/johan-goossens": {
    "opgehaaldOp": "2027-01-01T04:26:49.129Z",
    "data": {
@@ -2232,7 +2237,7 @@
    }
   },
   "https://www.mimik.nl/agenda/kamagurka": {
-   "opgehaaldOp": "2026-12-26T04:30:13.092Z",
+   "opgehaaldOp": "2027-01-02T04:25:06.846Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Kamagurka",
@@ -2327,7 +2332,7 @@
    }
   },
   "https://www.mimik.nl/agenda/klein-amsterdam-producties": {
-   "opgehaaldOp": "2026-12-26T04:30:21.103Z",
+   "opgehaaldOp": "2027-01-02T04:25:14.741Z",
    "data": {
     "categorie": "Junior",
     "kop": "Klein Amsterdam Producties",
@@ -2554,20 +2559,28 @@
    }
   },
   "https://www.mimik.nl/agenda/magische-jungle-5": {
-   "opgehaaldOp": "2026-12-03T02:47:40.216Z",
+   "opgehaaldOp": "2027-01-02T04:25:15.864Z",
    "data": {
-    "categorie": "Film, Junior",
+    "categorie": "Junior",
     "kop": "Magische Jungle (5+)",
     "onder": null,
-    "eersteStart": "2026-12-16T00:00:00.0000000",
+    "eersteStart": "2027-01-02T12:10:00.0000000",
     "speeldata": [
      {
-      "datum": "2026-12-16",
-      "tijd": null,
-      "zaal": null,
-      "prijs": null,
-      "knop": null,
-      "href": null
+      "datum": "2027-01-02",
+      "tijd": "12:10",
+      "zaal": "Filmzaal 2",
+      "prijs": "€ 9,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10395119"
+     },
+     {
+      "datum": "2027-01-03",
+      "tijd": "12:10",
+      "zaal": "Filmzaal 2",
+      "prijs": "€ 9,00",
+      "knop": "Tickets",
+      "href": "https://www.mimik.nl/tickets?programId=10395120"
      }
     ]
    }
@@ -2630,7 +2643,7 @@
    }
   },
   "https://www.mimik.nl/agenda/metropolis-live-muzikaal-begeleid-door-kevin-toma": {
-   "opgehaaldOp": "2026-12-02T04:38:25.840Z",
+   "opgehaaldOp": "2027-01-02T04:25:16.714Z",
    "data": {
     "categorie": "Film",
     "kop": "Metropolis live muzikaal begeleid door Kevin Toma",
@@ -2872,7 +2885,7 @@
    }
   },
   "https://www.mimik.nl/agenda/missie-muizenjacht-6": {
-   "opgehaaldOp": "2027-01-01T04:26:38.022Z",
+   "opgehaaldOp": "2027-01-02T04:25:02.275Z",
    "data": {
     "categorie": "Junior",
     "kop": "Missie Muizenjacht (6+)",
@@ -3177,7 +3190,7 @@
    }
   },
   "https://www.mimik.nl/agenda/pieter-verelst": {
-   "opgehaaldOp": "2027-01-01T04:26:36.304Z",
+   "opgehaaldOp": "2027-01-02T04:24:59.952Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Pieter Verelst",
@@ -3196,7 +3209,7 @@
    }
   },
   "https://www.mimik.nl/agenda/poezieboys-theatergroep-echo": {
-   "opgehaaldOp": "2026-12-26T04:30:12.082Z",
+   "opgehaaldOp": "2027-01-02T04:25:05.835Z",
    "data": {
     "categorie": "Woordkunst",
     "kop": "Poezieboys & theatergroep ECHO",
@@ -3322,25 +3335,6 @@
     ]
    }
   },
-  "https://www.mimik.nl/agenda/rbo-2627-carmen": {
-   "opgehaaldOp": "2026-12-11T04:30:47.755Z",
-   "data": {
-    "categorie": "Royal Ballet and Opera",
-    "kop": "RBO 26/27: Carmen",
-    "onder": "LAATSTE WEEK",
-    "eersteStart": "2026-12-16T10:30:00.0000000",
-    "speeldata": [
-     {
-      "datum": "2026-12-16",
-      "tijd": "10:30",
-      "zaal": "Filmzaal 2",
-      "prijs": "€ 17,50",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10380665"
-     }
-    ]
-   }
-  },
   "https://www.mimik.nl/agenda/rbo-2627-cosi-fan-tutte": {
    "opgehaaldOp": "2026-12-11T04:30:50.613Z",
    "data": {
@@ -3388,81 +3382,6 @@
       "prijs": "€ 17,50",
       "knop": "Tickets",
       "href": "https://www.mimik.nl/tickets?programId=10380692"
-     }
-    ]
-   }
-  },
-  "https://www.mimik.nl/agenda/rbo-2627-de-notenkraker": {
-   "opgehaaldOp": "2026-12-11T04:30:48.760Z",
-   "data": {
-    "categorie": "Royal Ballet and Opera",
-    "kop": "RBO 26/27: De Notenkraker",
-    "onder": null,
-    "eersteStart": "2026-12-20T00:00:00.0000000",
-    "speeldata": [
-     {
-      "datum": "2026-12-20",
-      "tijd": null,
-      "zaal": null,
-      "prijs": null,
-      "knop": null,
-      "href": null
-     },
-     {
-      "datum": "2026-12-20",
-      "tijd": "10:40",
-      "zaal": "Filmzaal 3",
-      "prijs": "€ 17,50",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10380666"
-     },
-     {
-      "datum": "2026-12-21",
-      "tijd": "10:40",
-      "zaal": "Filmzaal 2",
-      "prijs": "€ 17,50",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10380667"
-     },
-     {
-      "datum": "2026-12-22",
-      "tijd": "10:40",
-      "zaal": "Filmzaal 2",
-      "prijs": "€ 17,50",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10380668"
-     },
-     {
-      "datum": "2026-12-23",
-      "tijd": "10:40",
-      "zaal": "Filmzaal 2",
-      "prijs": "€ 17,50",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10380669"
-     },
-     {
-      "datum": "2026-12-24",
-      "tijd": "14:00",
-      "zaal": "Filmzaal 2",
-      "prijs": "€ 17,50",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10380670"
-     },
-     {
-      "datum": "2026-12-25",
-      "tijd": "14:00",
-      "zaal": "Filmzaal 2",
-      "prijs": "€ 17,50",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10380671"
-     },
-     {
-      "datum": "2026-12-26",
-      "tijd": "10:40",
-      "zaal": "Filmzaal 3",
-      "prijs": "€ 17,50",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10380672"
      }
     ]
    }
@@ -3886,7 +3805,7 @@
    }
   },
   "https://www.mimik.nl/agenda/studio-figur-dawn-collective": {
-   "opgehaaldOp": "2027-01-01T04:26:34.957Z",
+   "opgehaaldOp": "2027-01-02T04:24:58.531Z",
    "data": {
     "categorie": "Junior",
     "kop": "Studio Figur - Dawn Collective",
@@ -3943,7 +3862,7 @@
    }
   },
   "https://www.mimik.nl/agenda/ta-joela": {
-   "opgehaaldOp": "2026-12-26T04:30:18.097Z",
+   "opgehaaldOp": "2027-01-02T04:25:11.744Z",
    "data": {
     "categorie": "Theater",
     "kop": "Ta Joela",
@@ -4000,7 +3919,7 @@
    }
   },
   "https://www.mimik.nl/agenda/tent-van-het-oosten-mei": {
-   "opgehaaldOp": "2026-12-26T04:30:19.092Z",
+   "opgehaaldOp": "2027-01-02T04:25:12.744Z",
    "data": {
     "categorie": "Theaterconcert",
     "kop": "Tent van het Oosten | mei",
@@ -4614,7 +4533,7 @@
    }
   },
   "https://www.mimik.nl/agenda/viggo-waas-eddie-b-wahr": {
-   "opgehaaldOp": "2026-12-26T04:30:10.070Z",
+   "opgehaaldOp": "2027-01-02T04:25:03.820Z",
    "data": {
     "categorie": "Cabaret",
     "kop": "Viggo Waas & Eddie B. Wahr",
@@ -4725,25 +4644,6 @@
       "prijs": "€ 13,00",
       "knop": "Tickets",
       "href": "https://www.mimik.nl/tickets?programId=10394936"
-     }
-    ]
-   }
-  },
-  "https://www.mimik.nl/agenda/wicker": {
-   "opgehaaldOp": "2026-12-11T04:30:56.731Z",
-   "data": {
-    "categorie": "Film",
-    "kop": "Wicker",
-    "onder": "LAATSTE WEEK",
-    "eersteStart": "2026-12-14T12:50:00.0000000",
-    "speeldata": [
-     {
-      "datum": "2026-12-14",
-      "tijd": "12:50",
-      "zaal": "Filmzaal 2",
-      "prijs": "€ 13,00",
-      "knop": "Tickets",
-      "href": "https://www.mimik.nl/tickets?programId=10394937"
      }
     ]
    }

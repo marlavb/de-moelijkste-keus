@@ -26,7 +26,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/agnes-obel": {
-   "opgehaaldOp": "2026-12-26T04:03:15.324Z",
+   "opgehaaldOp": "2027-01-02T04:02:47.441Z",
    "data": {
     "naam": "Agnes Obel",
     "events": [
@@ -58,7 +58,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/ashton-brothers": {
-   "opgehaaldOp": "2026-12-26T04:03:10.310Z",
+   "opgehaaldOp": "2027-01-02T04:02:42.455Z",
    "data": {
     "naam": "Ashton Brothers",
     "events": [
@@ -106,7 +106,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/bianca-del-rio-2027": {
-   "opgehaaldOp": "2026-12-26T04:03:11.310Z",
+   "opgehaaldOp": "2027-01-02T04:02:43.439Z",
    "data": {
     "naam": "Bianca Del Rio",
     "events": [
@@ -122,7 +122,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/billy-ocean-2027": {
-   "opgehaaldOp": "2026-12-26T04:03:16.322Z",
+   "opgehaaldOp": "2027-01-02T04:02:48.453Z",
    "data": {
     "naam": "Billy Ocean",
     "events": [
@@ -138,7 +138,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/blancowhite": {
-   "opgehaaldOp": "2026-12-26T04:03:09.315Z",
+   "opgehaaldOp": "2027-01-02T04:02:41.436Z",
    "data": {
     "naam": "Blanco White",
     "events": [
@@ -170,7 +170,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/brabo-leone": {
-   "opgehaaldOp": "2026-12-26T04:03:17.318Z",
+   "opgehaaldOp": "2027-01-02T04:02:49.448Z",
    "data": {
     "naam": "Brabo Leone",
     "events": [
@@ -250,7 +250,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/de-proefkeuken-en-de-wc-van-tijd": {
-   "opgehaaldOp": "2026-12-26T04:03:08.317Z",
+   "opgehaaldOp": "2027-01-02T04:02:40.451Z",
    "data": {
     "naam": "Proefkeuken",
     "events": [
@@ -290,7 +290,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/dolf-jansen-schaamteloos": {
-   "opgehaaldOp": "2026-12-31T04:02:42.144Z",
+   "opgehaaldOp": "2027-01-02T04:02:37.435Z",
    "data": {
     "naam": "Dolf Jansen",
     "events": [
@@ -306,7 +306,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/een-groter-verhaal": {
-   "opgehaaldOp": "2026-12-26T04:03:14.314Z",
+   "opgehaaldOp": "2027-01-02T04:02:46.438Z",
    "data": {
     "naam": "Een groter verhaal",
     "events": [
@@ -314,7 +314,7 @@
       "id": "37225",
       "start": "2027-09-11T20:00:00+02:00",
       "salesStatus": "on_sale",
-      "statusID": null,
+      "statusID": "last_chance",
       "soort": "Voorstelling",
       "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=37225&flow=return&oncompletion=return&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Forders.carre.nl%2Fhandle%3Ffrom_event%3D37225%26upsellids%3D37227%252C37228%252C37226&saleschannelid=2&skinid=1&withauthentication=no&signature=82e7eaf7232b0a9c5a796ef779b446569f5e7ae994b1223a8e95f3d2d7677890"
      }
@@ -394,7 +394,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/evita": {
-   "opgehaaldOp": "2026-12-26T04:03:06.311Z",
+   "opgehaaldOp": "2027-01-02T04:02:38.436Z",
    "data": {
     "naam": "Evita",
     "events": [
@@ -402,7 +402,7 @@
       "id": "36509",
       "start": "2027-01-11T20:00:00+01:00",
       "salesStatus": "on_sale",
-      "statusID": null,
+      "statusID": "last_chance",
       "soort": "Voorstelling",
       "salesUrl": "https://apps.ticketmatic.com/widgets/carre/addtickets?accesskey=45a90548bf45e9e949aaf57d&edit=yes&event=36509&flow=return&oncompletion=return&requiredfields=customertitle&reservemoretickets=yes&returnurl=https%3A%2F%2Forders.carre.nl%2Fhandle%3Ffrom_event%3D36509%26upsellids%3D35090%252C37198%252C37197%252C35091&saleschannelid=2&skinid=1&withauthentication=no&signature=249e074701881c405b62ba21414238a0ea8cc02c7c8c33de0a0050d6895ef30e"
      }
@@ -1394,7 +1394,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/rayen-panday": {
-   "opgehaaldOp": "2026-12-26T04:03:13.325Z",
+   "opgehaaldOp": "2027-01-02T04:02:45.441Z",
    "data": {
     "naam": "Rayen Panday",
     "events": [
@@ -1410,7 +1410,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/rhythm-flow-ish": {
-   "opgehaaldOp": "2026-12-26T04:03:12.314Z",
+   "opgehaaldOp": "2027-01-02T04:02:44.447Z",
    "data": {
     "naam": "ISH - Rhythm & Flow",
     "events": [
@@ -1458,7 +1458,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/rufus-wainwright-metropole-orkest": {
-   "opgehaaldOp": "2027-01-01T04:02:57.239Z",
+   "opgehaaldOp": "2027-01-02T04:02:36.440Z",
    "data": {
     "naam": "Rufus Wainwright & Metropole Orkest",
     "events": [
@@ -1474,7 +1474,7 @@
    }
   },
   "https://carre.nl/api/render/voorstelling/ruth-jacott": {
-   "opgehaaldOp": "2026-12-26T04:03:07.310Z",
+   "opgehaaldOp": "2027-01-02T04:02:39.437Z",
    "data": {
     "naam": "Ruth Jacott",
     "events": [
