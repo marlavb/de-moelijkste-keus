@@ -12,10 +12,10 @@ Repo: `de-moelijkste-keus`. De blokken tussen `AUTO`-markers hieronder
 worden automatisch bijgewerkt (zie [Automatisch bijgewerkt](#automatisch-bijgewerkt)).
 
 <!-- AUTO:aantallen:start -->
-- Theaters: **81** (46 ok, 20 terugval, 14 gepauzeerd, 1 leeg)
-- Voorstellingen (titel per theater): **5405**
-- Speeldata: **7383**
-- Laatste refresh: **1 januari 2027, 05:26** (Amsterdamse tijd)
+- Theaters: **81** (52 ok, 14 terugval, 14 gepauzeerd, 1 leeg)
+- Voorstellingen (titel per theater): **5403**
+- Speeldata: **7382**
+- Laatste refresh: **2 januari 2027, 05:25** (Amsterdamse tijd)
 <!-- AUTO:aantallen:end -->
 
 ## Functies
@@ -421,7 +421,7 @@ voorstellingen in de data). De app toont `ja` en `deels` als "Podiumpas",
 
 | Theater | Stad | Podiumpas | Status |
 |---|---|---|---|
-| Karavaan - Theater de Drukkerij | Alkmaar | ja | terugval |
+| Karavaan - Theater de Drukkerij | Alkmaar | ja | ok |
 | Bostheater | Amstelveen | nee | ok |
 | De Landing | Amstelveen | deels | ok |
 | Schouwburg Amstelveen | Amstelveen | ja | ok |
@@ -486,13 +486,13 @@ voorstellingen in de data). De app toont `ja` en `deels` als "Podiumpas",
 
 | Theater | Stad | Podiumpas | Status |
 |---|---|---|---|
-| Theater Heerlen | Heerlen | nee | terugval |
-| Theater Kerkrade | Kerkrade | nee | terugval |
+| Theater Heerlen | Heerlen | nee | ok |
+| Theater Kerkrade | Kerkrade | nee | ok |
 | AINSI | Maastricht | nee | ok |
 | Theater aan het Vrijthof | Maastricht | nee | ok |
 | DOK6 | Panningen | deels | ok |
 | Theater De Oranjerie | Roermond | nee | ok |
-| Toon Hermans Theater Sittard | Sittard | nee | terugval |
+| Toon Hermans Theater Sittard | Sittard | nee | ok |
 | De Maaspoort Theater & Events | Venlo | deels | ok |
 | Munttheater | Weert | nee | ok |
 
@@ -524,7 +524,7 @@ voorstellingen in de data). De app toont `ja` en `deels` als "Podiumpas",
 | Theater | Stad | Podiumpas | Status |
 |---|---|---|---|
 | Theater Orpheus | Apeldoorn | – | gepauzeerd sinds 2026-11-12 |
-| Huis Oostpool | Arnhem | ja | terugval |
+| Huis Oostpool | Arnhem | ja | ok |
 | Musis Arnhem | Arnhem | deels | ok |
 | Stadstheater Arnhem | Arnhem | – | leeg |
 | TAR | Arnhem | – | gepauzeerd sinds 2026-10-08 |
@@ -543,7 +543,7 @@ voorstellingen in de data). De app toont `ja` en `deels` als "Podiumpas",
 |---|---|---|---|
 | MIMIK | Deventer | ja | ok |
 | De Reggehof | Goor | ja | ok |
-| Schouwburg Hengelo | Hengelo | deels | terugval |
+| Schouwburg Hengelo | Hengelo | deels | ok |
 | Rabo Theater De Meenthe | Steenwijk | deels | terugval |
 | Schouwburg Odeon | Zwolle | deels | ok |
 | Theater de Spiegel | Zwolle | deels | ok |
